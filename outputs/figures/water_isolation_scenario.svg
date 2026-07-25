@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="650">
+<rect width="100%" height="100%" fill="#F8F7F4"/>
+<text x="45" y="30" font-family="Arial" font-size="21" font-weight="bold">Water-Main Isolation Scenario</text>
+<line x1="253.8" y1="605.0" x2="253.8" y2="459.2" stroke="#84A6C8" stroke-width="4"/>
+<line x1="253.8" y1="459.2" x2="253.8" y2="319.2" stroke="#84A6C8" stroke-width="4"/>
+<line x1="253.8" y1="319.2" x2="253.8" y2="179.2" stroke="#84A6C8" stroke-width="4"/>
+<line x1="253.8" y1="179.2" x2="253.8" y2="45.0" stroke="#84A6C8" stroke-width="4"/>
+<line x1="456.3" y1="605.0" x2="456.3" y2="459.2" stroke="#84A6C8" stroke-width="4"/>
+<line x1="456.3" y1="459.2" x2="456.3" y2="319.2" stroke="#84A6C8" stroke-width="4"/>
+<line x1="456.3" y1="319.2" x2="456.3" y2="179.2" stroke="#84A6C8" stroke-width="4"/>
+<line x1="456.3" y1="179.2" x2="456.3" y2="45.0" stroke="#84A6C8" stroke-width="4"/>
+<line x1="658.8" y1="605.0" x2="658.8" y2="459.2" stroke="#84A6C8" stroke-width="4"/>
+<line x1="658.8" y1="459.2" x2="658.8" y2="319.2" stroke="#84A6C8" stroke-width="4"/>
+<line x1="658.8" y1="319.2" x2="658.8" y2="179.2" stroke="#84A6C8" stroke-width="4"/>
+<line x1="658.8" y1="179.2" x2="658.8" y2="45.0" stroke="#84A6C8" stroke-width="4"/>
+<line x1="45.0" y1="459.2" x2="253.8" y2="459.2" stroke="#84A6C8" stroke-width="4"/>
+<line x1="253.8" y1="459.2" x2="456.3" y2="459.2" stroke="#84A6C8" stroke-width="4"/>
+<line x1="456.3" y1="459.2" x2="658.8" y2="459.2" stroke="#84A6C8" stroke-width="4"/>
+<line x1="658.8" y1="459.2" x2="855.0" y2="459.2" stroke="#84A6C8" stroke-width="4"/>
+<line x1="45.0" y1="319.2" x2="253.8" y2="319.2" stroke="#F4A261" stroke-width="4"/>
+<line x1="253.8" y1="319.2" x2="456.3" y2="319.2" stroke="#D62828" stroke-width="7"/>
+<line x1="456.3" y1="319.2" x2="658.8" y2="319.2" stroke="#84A6C8" stroke-width="4"/>
+<line x1="658.8" y1="319.2" x2="855.0" y2="319.2" stroke="#84A6C8" stroke-width="4"/>
+<line x1="45.0" y1="179.2" x2="253.8" y2="179.2" stroke="#84A6C8" stroke-width="4"/>
+<line x1="253.8" y1="179.2" x2="456.3" y2="179.2" stroke="#84A6C8" stroke-width="4"/>
+<line x1="456.3" y1="179.2" x2="658.8" y2="179.2" stroke="#84A6C8" stroke-width="4"/>
+<line x1="658.8" y1="179.2" x2="855.0" y2="179.2" stroke="#84A6C8" stroke-width="4"/>
+<circle cx="253.8" cy="319.2" r="9" fill="#FFFFFF" stroke="#6A040F" stroke-width="4"/>
+<circle cx="456.3" cy="319.2" r="9" fill="#FFFFFF" stroke="#6A040F" stroke-width="4"/>
+</svg>

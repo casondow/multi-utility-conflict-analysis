@@ -1,0 +1,654 @@
+{
+  "type": "FeatureCollection",
+  "name": "water_network_edges",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.9901,
+            33.9512
+          ],
+          [
+            -83.9901,
+            33.9537
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "WE-0001",
+        "parent_asset_id": "WM-0001",
+        "segment_number": 1,
+        "from_node": "WN-0001",
+        "to_node": "WN-0005",
+        "status": "active",
+        "diameter_in": 6,
+        "material": "cast_iron",
+        "install_year": 2005
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.9901,
+            33.9537
+          ],
+          [
+            -83.9901,
+            33.9561
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "WE-0002",
+        "parent_asset_id": "WM-0001",
+        "segment_number": 2,
+        "from_node": "WN-0005",
+        "to_node": "WN-0010",
+        "status": "active",
+        "diameter_in": 6,
+        "material": "cast_iron",
+        "install_year": 2005
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.9901,
+            33.9561
+          ],
+          [
+            -83.9901,
+            33.9585
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "WE-0003",
+        "parent_asset_id": "WM-0001",
+        "segment_number": 3,
+        "from_node": "WN-0010",
+        "to_node": "WN-0015",
+        "status": "active",
+        "diameter_in": 6,
+        "material": "cast_iron",
+        "install_year": 2005
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.9901,
+            33.9585
+          ],
+          [
+            -83.9901,
+            33.9608
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "WE-0004",
+        "parent_asset_id": "WM-0001",
+        "segment_number": 4,
+        "from_node": "WN-0015",
+        "to_node": "WN-0019",
+        "status": "active",
+        "diameter_in": 6,
+        "material": "cast_iron",
+        "install_year": 2005
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.9869,
+            33.9512
+          ],
+          [
+            -83.9869,
+            33.9537
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "WE-0005",
+        "parent_asset_id": "WM-0002",
+        "segment_number": 1,
+        "from_node": "WN-0002",
+        "to_node": "WN-0006",
+        "status": "active",
+        "diameter_in": 8,
+        "material": "ductile_iron",
+        "install_year": 1982
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.9869,
+            33.9537
+          ],
+          [
+            -83.9869,
+            33.9561
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "WE-0006",
+        "parent_asset_id": "WM-0002",
+        "segment_number": 2,
+        "from_node": "WN-0006",
+        "to_node": "WN-0011",
+        "status": "active",
+        "diameter_in": 8,
+        "material": "ductile_iron",
+        "install_year": 1982
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.9869,
+            33.9561
+          ],
+          [
+            -83.9869,
+            33.9585
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "WE-0007",
+        "parent_asset_id": "WM-0002",
+        "segment_number": 3,
+        "from_node": "WN-0011",
+        "to_node": "WN-0016",
+        "status": "active",
+        "diameter_in": 8,
+        "material": "ductile_iron",
+        "install_year": 1982
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.9869,
+            33.9585
+          ],
+          [
+            -83.9869,
+            33.9608
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "WE-0008",
+        "parent_asset_id": "WM-0002",
+        "segment_number": 4,
+        "from_node": "WN-0016",
+        "to_node": "WN-0020",
+        "status": "active",
+        "diameter_in": 8,
+        "material": "ductile_iron",
+        "install_year": 1982
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.9837,
+            33.9512
+          ],
+          [
+            -83.9837,
+            33.9537
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "WE-0009",
+        "parent_asset_id": "WM-0003",
+        "segment_number": 1,
+        "from_node": "WN-0003",
+        "to_node": "WN-0007",
+        "status": "active",
+        "diameter_in": 6,
+        "material": "cast_iron",
+        "install_year": 2012
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.9837,
+            33.9537
+          ],
+          [
+            -83.9837,
+            33.9561
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "WE-0010",
+        "parent_asset_id": "WM-0003",
+        "segment_number": 2,
+        "from_node": "WN-0007",
+        "to_node": "WN-0012",
+        "status": "active",
+        "diameter_in": 6,
+        "material": "cast_iron",
+        "install_year": 2012
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.9837,
+            33.9561
+          ],
+          [
+            -83.9837,
+            33.9585
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "WE-0011",
+        "parent_asset_id": "WM-0003",
+        "segment_number": 3,
+        "from_node": "WN-0012",
+        "to_node": "WN-0017",
+        "status": "active",
+        "diameter_in": 6,
+        "material": "cast_iron",
+        "install_year": 2012
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.9837,
+            33.9585
+          ],
+          [
+            -83.9837,
+            33.9608
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "WE-0012",
+        "parent_asset_id": "WM-0003",
+        "segment_number": 4,
+        "from_node": "WN-0017",
+        "to_node": "WN-0021",
+        "status": "active",
+        "diameter_in": 6,
+        "material": "cast_iron",
+        "install_year": 2012
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.9934,
+            33.9537
+          ],
+          [
+            -83.9901,
+            33.9537
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "WE-0013",
+        "parent_asset_id": "WM-0004",
+        "segment_number": 1,
+        "from_node": "WN-0004",
+        "to_node": "WN-0005",
+        "status": "active",
+        "diameter_in": 6,
+        "material": "ductile_iron",
+        "install_year": 1992
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.9901,
+            33.9537
+          ],
+          [
+            -83.9869,
+            33.9537
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "WE-0014",
+        "parent_asset_id": "WM-0004",
+        "segment_number": 2,
+        "from_node": "WN-0005",
+        "to_node": "WN-0006",
+        "status": "active",
+        "diameter_in": 6,
+        "material": "ductile_iron",
+        "install_year": 1992
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.9869,
+            33.9537
+          ],
+          [
+            -83.9837,
+            33.9537
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "WE-0015",
+        "parent_asset_id": "WM-0004",
+        "segment_number": 3,
+        "from_node": "WN-0006",
+        "to_node": "WN-0007",
+        "status": "active",
+        "diameter_in": 6,
+        "material": "ductile_iron",
+        "install_year": 1992
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.9837,
+            33.9537
+          ],
+          [
+            -83.9806,
+            33.9537
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "WE-0016",
+        "parent_asset_id": "WM-0004",
+        "segment_number": 4,
+        "from_node": "WN-0007",
+        "to_node": "WN-0008",
+        "status": "active",
+        "diameter_in": 6,
+        "material": "ductile_iron",
+        "install_year": 1992
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.9934,
+            33.9561
+          ],
+          [
+            -83.9901,
+            33.9561
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "WE-0017",
+        "parent_asset_id": "WM-0005",
+        "segment_number": 1,
+        "from_node": "WN-0009",
+        "to_node": "WN-0010",
+        "status": "active",
+        "diameter_in": 6,
+        "material": "cast_iron",
+        "install_year": 1978
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.9901,
+            33.9561
+          ],
+          [
+            -83.9869,
+            33.9561
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "WE-0018",
+        "parent_asset_id": "WM-0005",
+        "segment_number": 2,
+        "from_node": "WN-0010",
+        "to_node": "WN-0011",
+        "status": "active",
+        "diameter_in": 6,
+        "material": "cast_iron",
+        "install_year": 1978
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.9869,
+            33.9561
+          ],
+          [
+            -83.9837,
+            33.9561
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "WE-0019",
+        "parent_asset_id": "WM-0005",
+        "segment_number": 3,
+        "from_node": "WN-0011",
+        "to_node": "WN-0012",
+        "status": "active",
+        "diameter_in": 6,
+        "material": "cast_iron",
+        "install_year": 1978
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.9837,
+            33.9561
+          ],
+          [
+            -83.9806,
+            33.9561
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "WE-0020",
+        "parent_asset_id": "WM-0005",
+        "segment_number": 4,
+        "from_node": "WN-0012",
+        "to_node": "WN-0013",
+        "status": "active",
+        "diameter_in": 6,
+        "material": "cast_iron",
+        "install_year": 1978
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.9934,
+            33.9585
+          ],
+          [
+            -83.9901,
+            33.9585
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "WE-0021",
+        "parent_asset_id": "WM-0006",
+        "segment_number": 1,
+        "from_node": "WN-0014",
+        "to_node": "WN-0015",
+        "status": "active",
+        "diameter_in": 8,
+        "material": "pvc",
+        "install_year": 1977
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.9901,
+            33.9585
+          ],
+          [
+            -83.9869,
+            33.9585
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "WE-0022",
+        "parent_asset_id": "WM-0006",
+        "segment_number": 2,
+        "from_node": "WN-0015",
+        "to_node": "WN-0016",
+        "status": "active",
+        "diameter_in": 8,
+        "material": "pvc",
+        "install_year": 1977
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.9869,
+            33.9585
+          ],
+          [
+            -83.9837,
+            33.9585
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "WE-0023",
+        "parent_asset_id": "WM-0006",
+        "segment_number": 3,
+        "from_node": "WN-0016",
+        "to_node": "WN-0017",
+        "status": "active",
+        "diameter_in": 8,
+        "material": "pvc",
+        "install_year": 1977
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.9837,
+            33.9585
+          ],
+          [
+            -83.9806,
+            33.9585
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "WE-0024",
+        "parent_asset_id": "WM-0006",
+        "segment_number": 4,
+        "from_node": "WN-0017",
+        "to_node": "WN-0018",
+        "status": "active",
+        "diameter_in": 8,
+        "material": "pvc",
+        "install_year": 1977
+      }
+    }
+  ]
+}

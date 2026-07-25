@@ -1,0 +1,384 @@
+{
+  "type": "FeatureCollection",
+  "name": "excavation_screening_results",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.9903,
+            33.9512
+          ],
+          [
+            -83.9903,
+            33.960800000000006
+          ]
+        ]
+      },
+      "properties": {
+        "asset_id": "GM-0001",
+        "utility": "gas",
+        "street_name": "Oak Avenue",
+        "status": "active",
+        "install_year": 2002,
+        "condition": "fair",
+        "diameter_in": 2,
+        "material": "polyethylene",
+        "pressure_class": "distribution",
+        "distance_m": 263.2,
+        "direct_intersection": false,
+        "screening_result": "outside_screening_distance",
+        "planning_priority": "routine",
+        "planning_action": "retain for map context"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.9871,
+            33.9512
+          ],
+          [
+            -83.9871,
+            33.960800000000006
+          ]
+        ]
+      },
+      "properties": {
+        "asset_id": "GM-0002",
+        "utility": "gas",
+        "street_name": "Central Avenue",
+        "status": "active",
+        "install_year": 2009,
+        "condition": "poor",
+        "diameter_in": 4,
+        "material": "steel",
+        "pressure_class": "distribution",
+        "distance_m": 0.0,
+        "direct_intersection": true,
+        "screening_result": "direct_conflict",
+        "planning_priority": "critical",
+        "planning_action": "utility locate and owner coordination required before excavation"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.98389999999999,
+            33.9512
+          ],
+          [
+            -83.98389999999999,
+            33.960800000000006
+          ]
+        ]
+      },
+      "properties": {
+        "asset_id": "GM-0003",
+        "utility": "gas",
+        "street_name": "Pine Avenue",
+        "status": "active",
+        "install_year": 1974,
+        "condition": "fair",
+        "diameter_in": 4,
+        "material": "polyethylene",
+        "pressure_class": "distribution",
+        "distance_m": 244.7,
+        "direct_intersection": false,
+        "screening_result": "outside_screening_distance",
+        "planning_priority": "routine",
+        "planning_action": "retain for map context"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.99340000000001,
+            33.9535
+          ],
+          [
+            -83.98059999999998,
+            33.9535
+          ]
+        ]
+      },
+      "properties": {
+        "asset_id": "GM-0004",
+        "utility": "gas",
+        "street_name": "100 Block Street",
+        "status": "active",
+        "install_year": 1970,
+        "condition": "poor",
+        "diameter_in": 2,
+        "material": "steel",
+        "pressure_class": "distribution",
+        "distance_m": 237.7,
+        "direct_intersection": false,
+        "screening_result": "outside_screening_distance",
+        "planning_priority": "routine",
+        "planning_action": "retain for map context"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.99340000000001,
+            33.9559
+          ],
+          [
+            -83.98059999999998,
+            33.9559
+          ]
+        ]
+      },
+      "properties": {
+        "asset_id": "GM-0005",
+        "utility": "gas",
+        "street_name": "200 Block Street",
+        "status": "active",
+        "install_year": 2019,
+        "condition": "fair",
+        "diameter_in": 6,
+        "material": "steel",
+        "pressure_class": "distribution",
+        "distance_m": 0.0,
+        "direct_intersection": true,
+        "screening_result": "direct_conflict",
+        "planning_priority": "critical",
+        "planning_action": "utility locate and owner coordination required before excavation"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.99340000000001,
+            33.9583
+          ],
+          [
+            -83.98059999999998,
+            33.9583
+          ]
+        ]
+      },
+      "properties": {
+        "asset_id": "GM-0006",
+        "utility": "gas",
+        "street_name": "300 Block Street",
+        "status": "active",
+        "install_year": 2016,
+        "condition": "good",
+        "diameter_in": 6,
+        "material": "steel",
+        "pressure_class": "distribution",
+        "distance_m": 215.6,
+        "direct_intersection": false,
+        "screening_result": "outside_screening_distance",
+        "planning_priority": "routine",
+        "planning_action": "retain for map context"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.98998,
+            33.9512
+          ],
+          [
+            -83.98998,
+            33.960800000000006
+          ]
+        ]
+      },
+      "properties": {
+        "asset_id": "EL-0001",
+        "utility": "electric",
+        "street_name": "Oak Avenue",
+        "status": "active",
+        "install_year": 1999,
+        "condition": "good",
+        "placement": "underground",
+        "voltage_class": "primary_distribution",
+        "distance_m": 233.6,
+        "direct_intersection": false,
+        "screening_result": "outside_screening_distance",
+        "planning_priority": "routine",
+        "planning_action": "retain for map context"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.98678,
+            33.9512
+          ],
+          [
+            -83.98678,
+            33.960800000000006
+          ]
+        ]
+      },
+      "properties": {
+        "asset_id": "EL-0002",
+        "utility": "electric",
+        "street_name": "Central Avenue",
+        "status": "active",
+        "install_year": 1989,
+        "condition": "good",
+        "placement": "underground",
+        "voltage_class": "primary_distribution",
+        "distance_m": 0.0,
+        "direct_intersection": true,
+        "screening_result": "direct_conflict",
+        "planning_priority": "critical",
+        "planning_action": "utility locate and owner coordination required before excavation"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.98357999999999,
+            33.9512
+          ],
+          [
+            -83.98357999999999,
+            33.960800000000006
+          ]
+        ]
+      },
+      "properties": {
+        "asset_id": "EL-0003",
+        "utility": "electric",
+        "street_name": "Pine Avenue",
+        "status": "active",
+        "install_year": 2000,
+        "condition": "fair",
+        "placement": "underground",
+        "voltage_class": "primary_distribution",
+        "distance_m": 274.2,
+        "direct_intersection": false,
+        "screening_result": "outside_screening_distance",
+        "planning_priority": "routine",
+        "planning_action": "retain for map context"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.99340000000001,
+            33.95382
+          ],
+          [
+            -83.98059999999998,
+            33.95382
+          ]
+        ]
+      },
+      "properties": {
+        "asset_id": "EL-0004",
+        "utility": "electric",
+        "street_name": "100 Block Street",
+        "status": "active",
+        "install_year": 2018,
+        "condition": "fair",
+        "placement": "underground",
+        "voltage_class": "primary_distribution",
+        "distance_m": 202.3,
+        "direct_intersection": false,
+        "screening_result": "outside_screening_distance",
+        "planning_priority": "routine",
+        "planning_action": "retain for map context"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.99340000000001,
+            33.95622
+          ],
+          [
+            -83.98059999999998,
+            33.95622
+          ]
+        ]
+      },
+      "properties": {
+        "asset_id": "EL-0005",
+        "utility": "electric",
+        "street_name": "200 Block Street",
+        "status": "active",
+        "install_year": 2001,
+        "condition": "fair",
+        "placement": "underground",
+        "voltage_class": "primary_distribution",
+        "distance_m": 0.0,
+        "direct_intersection": true,
+        "screening_result": "direct_conflict",
+        "planning_priority": "critical",
+        "planning_action": "utility locate and owner coordination required before excavation"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.99340000000001,
+            33.95862
+          ],
+          [
+            -83.98059999999998,
+            33.95862
+          ]
+        ]
+      },
+      "properties": {
+        "asset_id": "EL-0006",
+        "utility": "electric",
+        "street_name": "300 Block Street",
+        "status": "active",
+        "install_year": 2010,
+        "condition": "good",
+        "placement": "underground",
+        "voltage_class": "primary_distribution",
+        "distance_m": 250.9,
+        "direct_intersection": false,
+        "screening_result": "outside_screening_distance",
+        "planning_priority": "routine",
+        "planning_action": "retain for map context"
+      }
+    }
+  ]
+}

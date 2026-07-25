@@ -1,0 +1,132 @@
+{
+  "type": "FeatureCollection",
+  "name": "excavation_conflict_assets",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.9871,
+            33.9512
+          ],
+          [
+            -83.9871,
+            33.960800000000006
+          ]
+        ]
+      },
+      "properties": {
+        "asset_id": "GM-0002",
+        "utility": "gas",
+        "street_name": "Central Avenue",
+        "status": "active",
+        "install_year": 2009,
+        "condition": "poor",
+        "diameter_in": 4,
+        "material": "steel",
+        "pressure_class": "distribution",
+        "distance_m": 0.0,
+        "direct_intersection": true,
+        "screening_result": "direct_conflict",
+        "planning_priority": "critical",
+        "planning_action": "utility locate and owner coordination required before excavation"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.99340000000001,
+            33.9559
+          ],
+          [
+            -83.98059999999998,
+            33.9559
+          ]
+        ]
+      },
+      "properties": {
+        "asset_id": "GM-0005",
+        "utility": "gas",
+        "street_name": "200 Block Street",
+        "status": "active",
+        "install_year": 2019,
+        "condition": "fair",
+        "diameter_in": 6,
+        "material": "steel",
+        "pressure_class": "distribution",
+        "distance_m": 0.0,
+        "direct_intersection": true,
+        "screening_result": "direct_conflict",
+        "planning_priority": "critical",
+        "planning_action": "utility locate and owner coordination required before excavation"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.98678,
+            33.9512
+          ],
+          [
+            -83.98678,
+            33.960800000000006
+          ]
+        ]
+      },
+      "properties": {
+        "asset_id": "EL-0002",
+        "utility": "electric",
+        "street_name": "Central Avenue",
+        "status": "active",
+        "install_year": 1989,
+        "condition": "good",
+        "placement": "underground",
+        "voltage_class": "primary_distribution",
+        "distance_m": 0.0,
+        "direct_intersection": true,
+        "screening_result": "direct_conflict",
+        "planning_priority": "critical",
+        "planning_action": "utility locate and owner coordination required before excavation"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.99340000000001,
+            33.95622
+          ],
+          [
+            -83.98059999999998,
+            33.95622
+          ]
+        ]
+      },
+      "properties": {
+        "asset_id": "EL-0005",
+        "utility": "electric",
+        "street_name": "200 Block Street",
+        "status": "active",
+        "install_year": 2001,
+        "condition": "fair",
+        "placement": "underground",
+        "voltage_class": "primary_distribution",
+        "distance_m": 0.0,
+        "direct_intersection": true,
+        "screening_result": "direct_conflict",
+        "planning_priority": "critical",
+        "planning_action": "utility locate and owner coordination required before excavation"
+      }
+    }
+  ]
+}

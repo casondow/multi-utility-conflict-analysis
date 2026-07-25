@@ -1,0 +1,820 @@
+{
+  "surface": "dashboard",
+  "manifest": {
+    "version": 1,
+    "surface": "dashboard",
+    "title": "Multi-Utility Operations & Excavation Risk",
+    "description": "Synthetic utility-management portfolio dashboard.",
+    "generatedAt": "2026-07-25T15:10:43+00:00",
+    "sources": [
+      {
+        "id": "src_ranked",
+        "label": "Ranked synthetic work orders",
+        "path": "outputs/tables/ranked_work_orders.csv",
+        "query": {
+          "description": "Notebook 06 work-order scoring output.",
+          "engine": "duckdb",
+          "sql": "SELECT * FROM read_csv_auto('outputs/tables/ranked_work_orders.csv');",
+          "language": "sql",
+          "tables_used": [
+            "outputs/tables/ranked_work_orders.csv"
+          ],
+          "metric_definitions": [
+            "Priority score = 45% likelihood + 35% consequence + 20% coordination.",
+            "Likelihood combines asset age, material, and modeled break history.",
+            "Consequence combines synthetic customers, critical facilities, and diameter."
+          ]
+        }
+      },
+      {
+        "id": "src_isolation",
+        "label": "Valve-isolation scenario",
+        "path": "outputs/tables/water_isolation_summary.csv",
+        "query": {
+          "description": "Notebook 04 least-disruptive isolation result.",
+          "engine": "duckdb",
+          "sql": "SELECT * FROM read_csv_auto('outputs/tables/water_isolation_summary.csv');",
+          "language": "sql",
+          "tables_used": [
+            "outputs/tables/water_isolation_summary.csv"
+          ],
+          "metric_definitions": [
+            "Affected customers are deterministic synthetic connections on isolated edges.",
+            "Valve closures are the selected least-disruptive feasible closure set."
+          ]
+        }
+      },
+      {
+        "id": "src_conflicts",
+        "label": "Excavation coordination list",
+        "path": "outputs/tables/excavation_coordination_list.csv",
+        "query": {
+          "description": "Notebook 05 gas and electric excavation screening output.",
+          "engine": "duckdb",
+          "sql": "SELECT * FROM read_csv_auto('outputs/tables/excavation_coordination_list.csv');",
+          "language": "sql",
+          "tables_used": [
+            "outputs/tables/excavation_coordination_list.csv"
+          ],
+          "filters": [
+            "distance_m <= 15 meter portfolio screening distance"
+          ],
+          "metric_definitions": [
+            "A direct conflict has mapped distance 0 meters from the synthetic work footprint."
+          ]
+        }
+      },
+      {
+        "id": "src_network",
+        "label": "Water connectivity summary",
+        "path": "outputs/tables/water_connectivity_summary.csv",
+        "query": {
+          "description": "Notebook 03 graph topology summary.",
+          "engine": "duckdb",
+          "sql": "SELECT * FROM read_csv_auto('outputs/tables/water_connectivity_summary.csv');",
+          "language": "sql",
+          "tables_used": [
+            "outputs/tables/water_connectivity_summary.csv"
+          ],
+          "metric_definitions": [
+            "Network edges are water-main segments split at endpoints and connected junctions."
+          ]
+        }
+      }
+    ],
+    "cards": [
+      {
+        "id": "card_priority",
+        "dataset": "kpis",
+        "description": "Highest composite score in the 24-item synthetic backlog.",
+        "sourceId": "src_ranked",
+        "metrics": [
+          {
+            "label": "Top priority score",
+            "field": "priority_score",
+            "format": "number"
+          }
+        ]
+      },
+      {
+        "id": "card_customers",
+        "dataset": "kpis",
+        "description": "Synthetic customer connections affected by the recommended isolation.",
+        "sourceId": "src_isolation",
+        "metrics": [
+          {
+            "label": "Customers affected",
+            "field": "affected_customers",
+            "format": "number"
+          }
+        ]
+      },
+      {
+        "id": "card_conflicts",
+        "dataset": "kpis",
+        "description": "Gas and electric assets intersecting the planned excavation.",
+        "sourceId": "src_conflicts",
+        "metrics": [
+          {
+            "label": "Direct conflicts",
+            "field": "direct_conflicts",
+            "format": "number"
+          }
+        ]
+      },
+      {
+        "id": "card_valves",
+        "dataset": "kpis",
+        "description": "Valves in the least-disruptive closure set.",
+        "sourceId": "src_isolation",
+        "metrics": [
+          {
+            "label": "Valves to close",
+            "field": "valve_closures",
+            "format": "number"
+          }
+        ]
+      },
+      {
+        "id": "card_edges",
+        "dataset": "kpis",
+        "description": "Analysis edges in the validated water graph.",
+        "sourceId": "src_network",
+        "metrics": [
+          {
+            "label": "Water network edges",
+            "field": "network_edges",
+            "format": "number"
+          }
+        ]
+      }
+    ],
+    "charts": [
+      {
+        "id": "chart_priority",
+        "title": "Top 10 Work Orders by Priority Score",
+        "subtitle": "Synthetic composite score, 0\u2013100; sorted by rank.",
+        "intent": "comparison",
+        "question": "Which repairs rank highest?",
+        "rationale": "Horizontal bars support exact comparison across ordered work orders.",
+        "type": "horizontalBar",
+        "dataset": "priority_top10",
+        "sourceId": "src_ranked",
+        "encodings": {
+          "x": {
+            "field": "edge_id",
+            "type": "nominal",
+            "label": "Water edge"
+          },
+          "y": {
+            "field": "priority_score",
+            "type": "quantitative",
+            "format": "number",
+            "label": "Priority score"
+          },
+          "tooltip": [
+            {
+              "field": "work_order_id",
+              "type": "text",
+              "label": "Work order"
+            },
+            {
+              "field": "priority_class",
+              "type": "text",
+              "label": "Class"
+            },
+            {
+              "field": "likelihood_score",
+              "type": "quantitative",
+              "label": "Likelihood"
+            },
+            {
+              "field": "consequence_score",
+              "type": "quantitative",
+              "label": "Consequence"
+            }
+          ]
+        },
+        "layout": "full",
+        "maxRows": 10,
+        "valueFormat": "number"
+      },
+      {
+        "id": "chart_components",
+        "title": "WE-0018 Priority Components",
+        "subtitle": "Component scores before weighting, 0\u2013100.",
+        "intent": "comparison",
+        "question": "Why does the scenario repair rank first?",
+        "rationale": "A component comparison exposes the score drivers.",
+        "type": "horizontalBar",
+        "dataset": "score_components",
+        "sourceId": "src_ranked",
+        "encodings": {
+          "x": {
+            "field": "component",
+            "type": "nominal",
+            "label": "Component"
+          },
+          "y": {
+            "field": "score",
+            "type": "quantitative",
+            "format": "number",
+            "label": "Score"
+          }
+        },
+        "layout": "half",
+        "valueFormat": "number"
+      },
+      {
+        "id": "chart_conflicts",
+        "title": "Direct Conflicts by Utility",
+        "subtitle": "Assets intersecting the synthetic excavation footprint.",
+        "intent": "comparison",
+        "question": "Which utilities require coordination?",
+        "rationale": "Two category bars show the coordination burden directly.",
+        "type": "bar",
+        "dataset": "conflict_summary",
+        "sourceId": "src_conflicts",
+        "encodings": {
+          "x": {
+            "field": "utility",
+            "type": "nominal",
+            "label": "Utility"
+          },
+          "y": {
+            "field": "asset_count",
+            "type": "quantitative",
+            "format": "number",
+            "label": "Conflicting assets"
+          }
+        },
+        "layout": "half",
+        "valueFormat": "number"
+      }
+    ],
+    "tables": [
+      {
+        "id": "table_work_orders",
+        "title": "Ranked Work-Order Backlog",
+        "subtitle": "Top 15 synthetic water-edge work orders.",
+        "dataset": "work_order_detail",
+        "sourceId": "src_ranked",
+        "defaultSort": {
+          "field": "priority_rank",
+          "direction": "asc"
+        },
+        "density": "dense",
+        "layout": "full",
+        "columns": [
+          {
+            "field": "priority_rank",
+            "label": "Rank",
+            "format": "number"
+          },
+          {
+            "field": "work_order_id",
+            "label": "Work order",
+            "type": "text"
+          },
+          {
+            "field": "edge_id",
+            "label": "Edge",
+            "type": "text"
+          },
+          {
+            "field": "priority_score",
+            "label": "Priority",
+            "format": "number"
+          },
+          {
+            "field": "priority_class",
+            "label": "Class",
+            "type": "text"
+          },
+          {
+            "field": "likelihood_score",
+            "label": "Likelihood",
+            "format": "number"
+          },
+          {
+            "field": "consequence_score",
+            "label": "Consequence",
+            "format": "number"
+          },
+          {
+            "field": "coordination_score",
+            "label": "Coordination",
+            "format": "number"
+          }
+        ]
+      },
+      {
+        "id": "table_conflicts",
+        "title": "Pre-Excavation Coordination List",
+        "subtitle": "Generalized assets within the synthetic screening area.",
+        "dataset": "conflict_detail",
+        "sourceId": "src_conflicts",
+        "defaultSort": {
+          "field": "utility",
+          "direction": "asc"
+        },
+        "density": "dense",
+        "layout": "full",
+        "columns": [
+          {
+            "field": "asset_id",
+            "label": "Asset",
+            "type": "text"
+          },
+          {
+            "field": "utility",
+            "label": "Utility",
+            "type": "text"
+          },
+          {
+            "field": "street_name",
+            "label": "Corridor",
+            "type": "text"
+          },
+          {
+            "field": "distance_m",
+            "label": "Distance (m)",
+            "format": "number"
+          },
+          {
+            "field": "screening_result",
+            "label": "Result",
+            "type": "text"
+          },
+          {
+            "field": "planning_priority",
+            "label": "Priority",
+            "type": "text"
+          }
+        ]
+      }
+    ],
+    "blocks": [
+      {
+        "id": "intro",
+        "type": "markdown",
+        "body": "A synthetic incident-response dashboard demonstrating network tracing, service-impact analysis, cross-utility coordination, and risk-based work prioritization.",
+        "layout": "full"
+      },
+      {
+        "id": "metric_strip",
+        "type": "metric-strip",
+        "cardIds": [
+          "card_priority",
+          "card_customers",
+          "card_conflicts",
+          "card_valves",
+          "card_edges"
+        ],
+        "layout": "full"
+      },
+      {
+        "id": "priority_chart_block",
+        "type": "chart",
+        "chartId": "chart_priority",
+        "layout": "full"
+      },
+      {
+        "id": "component_chart_block",
+        "type": "chart",
+        "chartId": "chart_components",
+        "layout": "half"
+      },
+      {
+        "id": "conflict_chart_block",
+        "type": "chart",
+        "chartId": "chart_conflicts",
+        "layout": "half"
+      },
+      {
+        "id": "work_order_table_block",
+        "type": "table",
+        "tableId": "table_work_orders",
+        "layout": "full"
+      },
+      {
+        "id": "conflict_table_block",
+        "type": "table",
+        "tableId": "table_conflicts",
+        "layout": "full"
+      },
+      {
+        "id": "methodology",
+        "type": "markdown",
+        "sourceId": "src_ranked",
+        "body": "## Methodology\n\nPriority combines 45% likelihood, 35% consequence, and 20% coordination complexity. Results are synthetic portfolio evidence\u2014not engineering predictions, excavation authorization, or operating instructions.",
+        "layout": "full"
+      }
+    ]
+  },
+  "snapshot": {
+    "version": 1,
+    "generatedAt": "2026-07-25T15:10:43+00:00",
+    "status": "fixture",
+    "datasets": {
+      "kpis": [
+        {
+          "priority_score": 76.4,
+          "affected_customers": 31,
+          "direct_conflicts": 4,
+          "valve_closures": 2,
+          "network_edges": 24
+        }
+      ],
+      "priority_top10": [
+        {
+          "edge_id": "WE-0018",
+          "work_order_id": "WO-0018",
+          "priority_rank": 1,
+          "priority_score": 76.4,
+          "priority_class": "emergency",
+          "likelihood_score": 82.5,
+          "consequence_score": 55.0,
+          "coordination_score": 100.0
+        },
+        {
+          "edge_id": "WE-0006",
+          "work_order_id": "WO-0006",
+          "priority_rank": 2,
+          "priority_score": 47.7,
+          "priority_class": "medium",
+          "likelihood_score": 56.8,
+          "consequence_score": 63.2,
+          "coordination_score": 0.0
+        },
+        {
+          "edge_id": "WE-0019",
+          "work_order_id": "WO-0019",
+          "priority_rank": 3,
+          "priority_score": 47.5,
+          "priority_class": "medium",
+          "likelihood_score": 73.8,
+          "consequence_score": 40.9,
+          "coordination_score": 0.0
+        },
+        {
+          "edge_id": "WE-0013",
+          "work_order_id": "WO-0013",
+          "priority_rank": 4,
+          "priority_score": 46.4,
+          "priority_class": "medium",
+          "likelihood_score": 64.2,
+          "consequence_score": 50.0,
+          "coordination_score": 0.0
+        },
+        {
+          "edge_id": "WE-0005",
+          "work_order_id": "WO-0005",
+          "priority_rank": 5,
+          "priority_score": 45.4,
+          "priority_class": "medium",
+          "likelihood_score": 64.2,
+          "consequence_score": 47.2,
+          "coordination_score": 0.0
+        },
+        {
+          "edge_id": "WE-0009",
+          "work_order_id": "WO-0009",
+          "priority_rank": 6,
+          "priority_score": 45.0,
+          "priority_class": "medium",
+          "likelihood_score": 70.0,
+          "consequence_score": 38.6,
+          "coordination_score": 0.0
+        },
+        {
+          "edge_id": "WE-0022",
+          "work_order_id": "WO-0022",
+          "priority_rank": 7,
+          "priority_score": 45.0,
+          "priority_class": "medium",
+          "likelihood_score": 56.2,
+          "consequence_score": 56.4,
+          "coordination_score": 0.0
+        },
+        {
+          "edge_id": "WE-0017",
+          "work_order_id": "WO-0017",
+          "priority_rank": 8,
+          "priority_score": 43.7,
+          "priority_class": "medium",
+          "likelihood_score": 90.0,
+          "consequence_score": 9.1,
+          "coordination_score": 0.0
+        },
+        {
+          "edge_id": "WE-0021",
+          "work_order_id": "WO-0021",
+          "priority_rank": 9,
+          "priority_score": 42.8,
+          "priority_class": "medium",
+          "likelihood_score": 63.8,
+          "consequence_score": 40.4,
+          "coordination_score": 0.0
+        },
+        {
+          "edge_id": "WE-0003",
+          "work_order_id": "WO-0003",
+          "priority_rank": 10,
+          "priority_score": 40.9,
+          "priority_class": "medium",
+          "likelihood_score": 53.8,
+          "consequence_score": 47.8,
+          "coordination_score": 0.0
+        }
+      ],
+      "score_components": [
+        {
+          "component": "Likelihood",
+          "score": 82.5
+        },
+        {
+          "component": "Consequence",
+          "score": 55.0
+        },
+        {
+          "component": "Coordination",
+          "score": 100.0
+        }
+      ],
+      "conflict_summary": [
+        {
+          "utility": "electric",
+          "asset_count": 2
+        },
+        {
+          "utility": "gas",
+          "asset_count": 2
+        }
+      ],
+      "work_order_detail": [
+        {
+          "priority_rank": 1,
+          "work_order_id": "WO-0018",
+          "edge_id": "WE-0018",
+          "priority_score": 76.4,
+          "priority_class": "emergency",
+          "likelihood_score": 82.5,
+          "consequence_score": 55.0,
+          "coordination_score": 100.0
+        },
+        {
+          "priority_rank": 2,
+          "work_order_id": "WO-0006",
+          "edge_id": "WE-0006",
+          "priority_score": 47.7,
+          "priority_class": "medium",
+          "likelihood_score": 56.8,
+          "consequence_score": 63.2,
+          "coordination_score": 0.0
+        },
+        {
+          "priority_rank": 3,
+          "work_order_id": "WO-0019",
+          "edge_id": "WE-0019",
+          "priority_score": 47.5,
+          "priority_class": "medium",
+          "likelihood_score": 73.8,
+          "consequence_score": 40.9,
+          "coordination_score": 0.0
+        },
+        {
+          "priority_rank": 4,
+          "work_order_id": "WO-0013",
+          "edge_id": "WE-0013",
+          "priority_score": 46.4,
+          "priority_class": "medium",
+          "likelihood_score": 64.2,
+          "consequence_score": 50.0,
+          "coordination_score": 0.0
+        },
+        {
+          "priority_rank": 5,
+          "work_order_id": "WO-0005",
+          "edge_id": "WE-0005",
+          "priority_score": 45.4,
+          "priority_class": "medium",
+          "likelihood_score": 64.2,
+          "consequence_score": 47.2,
+          "coordination_score": 0.0
+        },
+        {
+          "priority_rank": 6,
+          "work_order_id": "WO-0009",
+          "edge_id": "WE-0009",
+          "priority_score": 45.0,
+          "priority_class": "medium",
+          "likelihood_score": 70.0,
+          "consequence_score": 38.6,
+          "coordination_score": 0.0
+        },
+        {
+          "priority_rank": 7,
+          "work_order_id": "WO-0022",
+          "edge_id": "WE-0022",
+          "priority_score": 45.0,
+          "priority_class": "medium",
+          "likelihood_score": 56.2,
+          "consequence_score": 56.4,
+          "coordination_score": 0.0
+        },
+        {
+          "priority_rank": 8,
+          "work_order_id": "WO-0017",
+          "edge_id": "WE-0017",
+          "priority_score": 43.7,
+          "priority_class": "medium",
+          "likelihood_score": 90.0,
+          "consequence_score": 9.1,
+          "coordination_score": 0.0
+        },
+        {
+          "priority_rank": 9,
+          "work_order_id": "WO-0021",
+          "edge_id": "WE-0021",
+          "priority_score": 42.8,
+          "priority_class": "medium",
+          "likelihood_score": 63.8,
+          "consequence_score": 40.4,
+          "coordination_score": 0.0
+        },
+        {
+          "priority_rank": 10,
+          "work_order_id": "WO-0003",
+          "edge_id": "WE-0003",
+          "priority_score": 40.9,
+          "priority_class": "medium",
+          "likelihood_score": 53.8,
+          "consequence_score": 47.8,
+          "coordination_score": 0.0
+        },
+        {
+          "priority_rank": 11,
+          "work_order_id": "WO-0002",
+          "edge_id": "WE-0002",
+          "priority_score": 39.3,
+          "priority_class": "routine",
+          "likelihood_score": 62.5,
+          "consequence_score": 31.8,
+          "coordination_score": 0.0
+        },
+        {
+          "priority_rank": 12,
+          "work_order_id": "WO-0001",
+          "edge_id": "WE-0001",
+          "priority_score": 37.1,
+          "priority_class": "routine",
+          "likelihood_score": 70.0,
+          "consequence_score": 15.9,
+          "coordination_score": 0.0
+        },
+        {
+          "priority_rank": 13,
+          "work_order_id": "WO-0016",
+          "edge_id": "WE-0016",
+          "priority_score": 33.5,
+          "priority_class": "routine",
+          "likelihood_score": 39.2,
+          "consequence_score": 45.4,
+          "coordination_score": 0.0
+        },
+        {
+          "priority_rank": 14,
+          "work_order_id": "WO-0008",
+          "edge_id": "WE-0008",
+          "priority_score": 32.6,
+          "priority_class": "routine",
+          "likelihood_score": 39.2,
+          "consequence_score": 42.8,
+          "coordination_score": 0.0
+        },
+        {
+          "priority_rank": 15,
+          "work_order_id": "WO-0012",
+          "edge_id": "WE-0012",
+          "priority_score": 32.2,
+          "priority_class": "routine",
+          "likelihood_score": 45.0,
+          "consequence_score": 34.1,
+          "coordination_score": 0.0
+        }
+      ],
+      "conflict_detail": [
+        {
+          "asset_id": "EL-0002",
+          "utility": "electric",
+          "street_name": "Central Avenue",
+          "distance_m": 0.0,
+          "screening_result": "direct_conflict",
+          "planning_priority": "critical"
+        },
+        {
+          "asset_id": "EL-0005",
+          "utility": "electric",
+          "street_name": "200 Block Street",
+          "distance_m": 0.0,
+          "screening_result": "direct_conflict",
+          "planning_priority": "critical"
+        },
+        {
+          "asset_id": "GM-0002",
+          "utility": "gas",
+          "street_name": "Central Avenue",
+          "distance_m": 0.0,
+          "screening_result": "direct_conflict",
+          "planning_priority": "critical"
+        },
+        {
+          "asset_id": "GM-0005",
+          "utility": "gas",
+          "street_name": "200 Block Street",
+          "distance_m": 0.0,
+          "screening_result": "direct_conflict",
+          "planning_priority": "critical"
+        }
+      ]
+    },
+    "accessIssues": []
+  },
+  "sources": [
+    {
+      "id": "src_ranked",
+      "label": "Ranked synthetic work orders",
+      "path": "outputs/tables/ranked_work_orders.csv",
+      "query": {
+        "description": "Notebook 06 work-order scoring output.",
+        "engine": "duckdb",
+        "sql": "SELECT * FROM read_csv_auto('outputs/tables/ranked_work_orders.csv');",
+        "language": "sql",
+        "tables_used": [
+          "outputs/tables/ranked_work_orders.csv"
+        ],
+        "metric_definitions": [
+          "Priority score = 45% likelihood + 35% consequence + 20% coordination.",
+          "Likelihood combines asset age, material, and modeled break history.",
+          "Consequence combines synthetic customers, critical facilities, and diameter."
+        ]
+      }
+    },
+    {
+      "id": "src_isolation",
+      "label": "Valve-isolation scenario",
+      "path": "outputs/tables/water_isolation_summary.csv",
+      "query": {
+        "description": "Notebook 04 least-disruptive isolation result.",
+        "engine": "duckdb",
+        "sql": "SELECT * FROM read_csv_auto('outputs/tables/water_isolation_summary.csv');",
+        "language": "sql",
+        "tables_used": [
+          "outputs/tables/water_isolation_summary.csv"
+        ],
+        "metric_definitions": [
+          "Affected customers are deterministic synthetic connections on isolated edges.",
+          "Valve closures are the selected least-disruptive feasible closure set."
+        ]
+      }
+    },
+    {
+      "id": "src_conflicts",
+      "label": "Excavation coordination list",
+      "path": "outputs/tables/excavation_coordination_list.csv",
+      "query": {
+        "description": "Notebook 05 gas and electric excavation screening output.",
+        "engine": "duckdb",
+        "sql": "SELECT * FROM read_csv_auto('outputs/tables/excavation_coordination_list.csv');",
+        "language": "sql",
+        "tables_used": [
+          "outputs/tables/excavation_coordination_list.csv"
+        ],
+        "filters": [
+          "distance_m <= 15 meter portfolio screening distance"
+        ],
+        "metric_definitions": [
+          "A direct conflict has mapped distance 0 meters from the synthetic work footprint."
+        ]
+      }
+    },
+    {
+      "id": "src_network",
+      "label": "Water connectivity summary",
+      "path": "outputs/tables/water_connectivity_summary.csv",
+      "query": {
+        "description": "Notebook 03 graph topology summary.",
+        "engine": "duckdb",
+        "sql": "SELECT * FROM read_csv_auto('outputs/tables/water_connectivity_summary.csv');",
+        "language": "sql",
+        "tables_used": [
+          "outputs/tables/water_connectivity_summary.csv"
+        ],
+        "metric_definitions": [
+          "Network edges are water-main segments split at endpoints and connected junctions."
+        ]
+      }
+    }
+  ]
+}

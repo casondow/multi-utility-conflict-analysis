@@ -1,0 +1,40 @@
+{
+  "type": "FeatureCollection",
+  "name": "recommended_valve_closures",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9901,
+          33.9561
+        ]
+      },
+      "properties": {
+        "node_id": "WN-0010",
+        "node_role": "valve",
+        "valve_id": "WV-0002",
+        "degree": 4,
+        "recommended_action": "close"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9869,
+          33.9561
+        ]
+      },
+      "properties": {
+        "node_id": "WN-0011",
+        "node_role": "valve",
+        "valve_id": "WV-0005",
+        "degree": 4,
+        "recommended_action": "close"
+      }
+    }
+  ]
+}

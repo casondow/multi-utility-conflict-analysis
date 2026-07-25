@@ -1,0 +1,207 @@
+{
+  "type": "FeatureCollection",
+  "name": "utility_devices",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9901,
+          33.953700000000005
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0001",
+        "asset_type": "water_valve",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2021
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9901,
+          33.956100000000006
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0002",
+        "asset_type": "water_valve",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9901,
+          33.95850000000001
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0003",
+        "asset_type": "water_valve",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2022
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.98689999999999,
+          33.953700000000005
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0004",
+        "asset_type": "water_valve",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2023
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.98689999999999,
+          33.956100000000006
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0005",
+        "asset_type": "water_valve",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2021
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.98689999999999,
+          33.95850000000001
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0006",
+        "asset_type": "water_valve",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2022
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.98369999999998,
+          33.953700000000005
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0007",
+        "asset_type": "water_valve",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2021
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.98369999999998,
+          33.956100000000006
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0008",
+        "asset_type": "water_valve",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2024
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.98369999999998,
+          33.95850000000001
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0009",
+        "asset_type": "water_valve",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2023
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.98998,
+          33.95382
+        ]
+      },
+      "properties": {
+        "asset_id": "TX-0001",
+        "asset_type": "transformer",
+        "status": "active",
+        "capacity_kva": 50
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.98678,
+          33.95622
+        ]
+      },
+      "properties": {
+        "asset_id": "TX-0002",
+        "asset_type": "transformer",
+        "status": "active",
+        "capacity_kva": 75
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.98357999999999,
+          33.95862
+        ]
+      },
+      "properties": {
+        "asset_id": "TX-0003",
+        "asset_type": "transformer",
+        "status": "active",
+        "capacity_kva": 50
+      }
+    }
+  ]
+}

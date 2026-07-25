@@ -1,0 +1,342 @@
+{
+  "type": "FeatureCollection",
+  "name": "water_network_nodes",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9901,
+          33.9512
+        ]
+      },
+      "properties": {
+        "node_id": "WN-0001",
+        "node_role": "endpoint",
+        "valve_id": null,
+        "degree": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9869,
+          33.9512
+        ]
+      },
+      "properties": {
+        "node_id": "WN-0002",
+        "node_role": "endpoint",
+        "valve_id": null,
+        "degree": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9837,
+          33.9512
+        ]
+      },
+      "properties": {
+        "node_id": "WN-0003",
+        "node_role": "endpoint",
+        "valve_id": null,
+        "degree": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9934,
+          33.9537
+        ]
+      },
+      "properties": {
+        "node_id": "WN-0004",
+        "node_role": "endpoint",
+        "valve_id": null,
+        "degree": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9901,
+          33.9537
+        ]
+      },
+      "properties": {
+        "node_id": "WN-0005",
+        "node_role": "valve",
+        "valve_id": "WV-0001",
+        "degree": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9869,
+          33.9537
+        ]
+      },
+      "properties": {
+        "node_id": "WN-0006",
+        "node_role": "valve",
+        "valve_id": "WV-0004",
+        "degree": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9837,
+          33.9537
+        ]
+      },
+      "properties": {
+        "node_id": "WN-0007",
+        "node_role": "valve",
+        "valve_id": "WV-0007",
+        "degree": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9806,
+          33.9537
+        ]
+      },
+      "properties": {
+        "node_id": "WN-0008",
+        "node_role": "endpoint",
+        "valve_id": null,
+        "degree": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9934,
+          33.9561
+        ]
+      },
+      "properties": {
+        "node_id": "WN-0009",
+        "node_role": "endpoint",
+        "valve_id": null,
+        "degree": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9901,
+          33.9561
+        ]
+      },
+      "properties": {
+        "node_id": "WN-0010",
+        "node_role": "valve",
+        "valve_id": "WV-0002",
+        "degree": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9869,
+          33.9561
+        ]
+      },
+      "properties": {
+        "node_id": "WN-0011",
+        "node_role": "valve",
+        "valve_id": "WV-0005",
+        "degree": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9837,
+          33.9561
+        ]
+      },
+      "properties": {
+        "node_id": "WN-0012",
+        "node_role": "valve",
+        "valve_id": "WV-0008",
+        "degree": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9806,
+          33.9561
+        ]
+      },
+      "properties": {
+        "node_id": "WN-0013",
+        "node_role": "endpoint",
+        "valve_id": null,
+        "degree": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9934,
+          33.9585
+        ]
+      },
+      "properties": {
+        "node_id": "WN-0014",
+        "node_role": "endpoint",
+        "valve_id": null,
+        "degree": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9901,
+          33.9585
+        ]
+      },
+      "properties": {
+        "node_id": "WN-0015",
+        "node_role": "valve",
+        "valve_id": "WV-0003",
+        "degree": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9869,
+          33.9585
+        ]
+      },
+      "properties": {
+        "node_id": "WN-0016",
+        "node_role": "valve",
+        "valve_id": "WV-0006",
+        "degree": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9837,
+          33.9585
+        ]
+      },
+      "properties": {
+        "node_id": "WN-0017",
+        "node_role": "valve",
+        "valve_id": "WV-0009",
+        "degree": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9806,
+          33.9585
+        ]
+      },
+      "properties": {
+        "node_id": "WN-0018",
+        "node_role": "endpoint",
+        "valve_id": null,
+        "degree": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9901,
+          33.9608
+        ]
+      },
+      "properties": {
+        "node_id": "WN-0019",
+        "node_role": "endpoint",
+        "valve_id": null,
+        "degree": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9869,
+          33.9608
+        ]
+      },
+      "properties": {
+        "node_id": "WN-0020",
+        "node_role": "source",
+        "valve_id": null,
+        "degree": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9837,
+          33.9608
+        ]
+      },
+      "properties": {
+        "node_id": "WN-0021",
+        "node_role": "endpoint",
+        "valve_id": null,
+        "degree": 1
+      }
+    }
+  ]
+}
