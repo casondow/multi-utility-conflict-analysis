@@ -1,0 +1,7 @@
+check,passed
+all gas and electric assets were evaluated,True
+all calculated distances are nonnegative,True
+four direct conflicts were identified,True
+two gas conflicts were identified,True
+two electric conflicts were identified,True
+every screened asset has a planning action,True

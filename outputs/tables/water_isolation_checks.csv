@@ -1,0 +1,6 @@
+check,passed
+failed edge exists,True
+all recommended closures are valves,True
+failed edge is isolated from supply,True
+supply node remains active,True
+unaffected edges remain supplied,True

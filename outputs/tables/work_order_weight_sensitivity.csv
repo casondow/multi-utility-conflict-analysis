@@ -1,0 +1,4 @@
+weight_scenario,top_edge,top_score
+balanced,WE-0018,76.4
+condition_focused,WE-0018,78.2
+service_focused,WE-0018,72.2

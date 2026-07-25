@@ -1,0 +1,2 @@
+failed_edge,parent_asset_id,source_node,closure_node_ids,closure_valve_ids,affected_edge_count,affected_customer_count,critical_facilities
+WE-0018,WM-0005,WN-0020,WN-0010|WN-0011,WV-0002|WV-0005,2,31,community_clinic
