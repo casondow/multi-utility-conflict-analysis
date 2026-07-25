@@ -1,0 +1,3 @@
+scenario,valve_count,affected_edges,affected_customers
+fewest valve operations,1,23,434
+least service disruption,2,2,31

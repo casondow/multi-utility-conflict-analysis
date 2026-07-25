@@ -1,0 +1,1319 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive synthetic multi-utility GIS portfolio demonstrating network isolation, excavation conflicts, and work-order prioritization.">
+  <meta name="color-scheme" content="light dark">
+  <title>Multi-Utility GIS Operations Portfolio</title>
+  <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+  <style>
+    :root {
+      --bg: #f3f6f7;
+      --surface: #ffffff;
+      --surface-soft: #edf2f3;
+      --ink: #17242b;
+      --muted: #5c6d76;
+      --border: #d9e2e5;
+      --navy: #123443;
+      --teal: #087f8c;
+      --teal-soft: #d9f0f1;
+      --water: #1d70b8;
+      --gas: #e27932;
+      --electric: #c79516;
+      --danger: #c73f3f;
+      --supplied: #78a9cf;
+      --routine: #789889;
+      --medium: #c79516;
+      --high: #df7539;
+      --emergency: #b72e3c;
+      --shadow: 0 12px 32px rgba(18, 52, 67, 0.09);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 8% 0%, rgba(8, 127, 140, 0.08), transparent 28rem),
+        var(--bg);
+    }
+
+    button, a, input { font: inherit; }
+
+    a { color: var(--teal); }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.8rem clamp(1rem, 4vw, 4rem);
+      color: #fff;
+      background: rgba(18, 52, 67, 0.96);
+      backdrop-filter: blur(10px);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      color: inherit;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .brand-mark {
+      display: grid;
+      width: 2rem;
+      height: 2rem;
+      place-items: center;
+      border: 1px solid rgba(255,255,255,0.28);
+      border-radius: 0.55rem;
+      background: rgba(255,255,255,0.1);
+    }
+
+    .header-links {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      flex-wrap: wrap;
+    }
+
+    .header-links a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    .header-links a:hover { text-decoration: underline; }
+
+    main {
+      width: min(1480px, calc(100% - 2rem));
+      margin: 0 auto;
+      padding-bottom: 4rem;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.65fr);
+      gap: clamp(1.5rem, 4vw, 4rem);
+      align-items: end;
+      padding: clamp(3rem, 7vw, 6.5rem) 0 clamp(2rem, 5vw, 4rem);
+    }
+
+    .eyebrow {
+      margin: 0 0 0.8rem;
+      color: var(--teal);
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3 { margin-top: 0; line-height: 1.12; }
+
+    h1 {
+      max-width: 850px;
+      margin-bottom: 1.2rem;
+      color: var(--navy);
+      font-size: clamp(2.4rem, 5vw, 5.2rem);
+      letter-spacing: -0.055em;
+    }
+
+    h2 {
+      margin-bottom: 0.65rem;
+      color: var(--navy);
+      font-size: clamp(1.6rem, 3vw, 2.35rem);
+      letter-spacing: -0.03em;
+    }
+
+    h3 { color: var(--navy); }
+
+    .hero-copy {
+      max-width: 780px;
+      margin: 0;
+      color: var(--muted);
+      font-size: clamp(1rem, 1.6vw, 1.2rem);
+      line-height: 1.7;
+    }
+
+    .hero-aside {
+      padding: 1.35rem;
+      border: 1px solid var(--border);
+      border-radius: 1rem;
+      background: rgba(255,255,255,0.72);
+      box-shadow: var(--shadow);
+    }
+
+    .hero-aside strong {
+      display: block;
+      margin-bottom: 0.4rem;
+      color: var(--navy);
+    }
+
+    .hero-aside p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    .metric-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0.9rem;
+      margin-bottom: clamp(2.5rem, 6vw, 5rem);
+    }
+
+    .metric {
+      min-height: 128px;
+      padding: 1.15rem;
+      border: 1px solid var(--border);
+      border-radius: 0.9rem;
+      background: var(--surface);
+      box-shadow: 0 5px 18px rgba(18, 52, 67, 0.05);
+    }
+
+    .metric-label {
+      display: block;
+      margin-bottom: 0.5rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    .metric-value {
+      display: block;
+      color: var(--navy);
+      font-size: 2rem;
+      font-weight: 750;
+      letter-spacing: -0.04em;
+    }
+
+    .metric-context {
+      display: block;
+      margin-top: 0.35rem;
+      color: var(--muted);
+      font-size: 0.78rem;
+    }
+
+    .section {
+      margin-top: clamp(3rem, 7vw, 6rem);
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 1.5rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .section-heading p {
+      max-width: 680px;
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .mode-switch {
+      display: flex;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+      padding: 0.35rem;
+      border: 1px solid var(--border);
+      border-radius: 0.8rem;
+      background: var(--surface);
+    }
+
+    .mode-button,
+    .tool-button {
+      min-height: 2.4rem;
+      padding: 0.52rem 0.78rem;
+      border: 1px solid transparent;
+      border-radius: 0.58rem;
+      color: var(--navy);
+      background: transparent;
+      cursor: pointer;
+    }
+
+    .mode-button:hover,
+    .tool-button:hover { background: var(--surface-soft); }
+
+    .mode-button[aria-pressed="true"] {
+      color: #fff;
+      background: var(--navy);
+    }
+
+    .map-shell {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(270px, 0.82fr);
+      min-height: 690px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      border-radius: 1.1rem;
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+
+    .map-frame {
+      position: relative;
+      min-width: 0;
+      overflow: hidden;
+      background: #eaf0f1;
+    }
+
+    .map-toolbar {
+      position: absolute;
+      z-index: 8;
+      top: 0.9rem;
+      left: 0.9rem;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+      max-width: calc(100% - 1.8rem);
+      padding: 0.45rem;
+      border: 1px solid rgba(18, 52, 67, 0.14);
+      border-radius: 0.75rem;
+      background: rgba(255,255,255,0.94);
+      box-shadow: 0 6px 20px rgba(18, 52, 67, 0.1);
+    }
+
+    .layer-toggle {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      min-height: 2.2rem;
+      padding: 0.35rem 0.55rem;
+      border-radius: 0.48rem;
+      color: var(--navy);
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+
+    .layer-toggle:hover { background: var(--surface-soft); }
+
+    .layer-toggle input { accent-color: var(--teal); }
+
+    .toolbar-divider {
+      width: 1px;
+      height: 1.5rem;
+      background: var(--border);
+    }
+
+    #network-map {
+      display: block;
+      width: 100%;
+      height: 690px;
+      touch-action: none;
+      cursor: grab;
+    }
+
+    #network-map:active { cursor: grabbing; }
+
+    .street-casing {
+      fill: none;
+      stroke: #fff;
+      stroke-width: 15;
+      vector-effect: non-scaling-stroke;
+    }
+
+    .street-line {
+      fill: none;
+      stroke: #cbd5d8;
+      stroke-width: 11;
+      vector-effect: non-scaling-stroke;
+    }
+
+    .street-label {
+      fill: #687b83;
+      font-size: 11px;
+      font-weight: 700;
+      paint-order: stroke;
+      stroke: rgba(255,255,255,0.92);
+      stroke-width: 3px;
+      stroke-linejoin: round;
+      pointer-events: none;
+    }
+
+    .map-path {
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      vector-effect: non-scaling-stroke;
+      cursor: pointer;
+      transition: opacity 160ms ease, stroke-width 160ms ease;
+    }
+
+    .map-path:hover,
+    .map-path.is-selected {
+      stroke-width: 8;
+      filter: drop-shadow(0 0 3px rgba(18, 52, 67, 0.35));
+    }
+
+    .utility-water { stroke: var(--water); stroke-width: 4; }
+    .utility-gas { stroke: var(--gas); stroke-width: 4; stroke-dasharray: 10 5; }
+    .utility-electric { stroke: var(--electric); stroke-width: 4; stroke-dasharray: 3 4; }
+
+    .isolation-supplied { stroke: var(--supplied); stroke-width: 5; opacity: 0.78; }
+    .isolation-affected { stroke: var(--high); stroke-width: 7; }
+    .isolation-failed { stroke: var(--danger); stroke-width: 9; }
+
+    .priority-routine { stroke: var(--routine); stroke-width: 5; }
+    .priority-medium { stroke: var(--medium); stroke-width: 6; }
+    .priority-high { stroke: var(--high); stroke-width: 7; }
+    .priority-emergency { stroke: var(--emergency); stroke-width: 9; }
+
+    .conflict-path {
+      stroke: var(--danger);
+      stroke-width: 8;
+      stroke-linecap: round;
+      vector-effect: non-scaling-stroke;
+      cursor: pointer;
+    }
+
+    .work-area {
+      fill: rgba(8, 127, 140, 0.23);
+      stroke: var(--teal);
+      stroke-width: 3;
+      stroke-dasharray: 8 5;
+      vector-effect: non-scaling-stroke;
+      cursor: pointer;
+    }
+
+    .device {
+      stroke: var(--navy);
+      stroke-width: 2;
+      vector-effect: non-scaling-stroke;
+      cursor: pointer;
+    }
+
+    .water-valve { fill: #fff; }
+    .transformer { fill: var(--electric); }
+    .closure-valve { fill: #fff; stroke: var(--danger); stroke-width: 4; }
+
+    .map-layer[hidden] { display: none; }
+
+    .legend {
+      position: absolute;
+      z-index: 7;
+      right: 0.9rem;
+      bottom: 0.9rem;
+      display: grid;
+      gap: 0.42rem;
+      min-width: 165px;
+      padding: 0.7rem;
+      border: 1px solid rgba(18, 52, 67, 0.14);
+      border-radius: 0.7rem;
+      background: rgba(255,255,255,0.94);
+      color: var(--navy);
+      font-size: 0.76rem;
+      box-shadow: 0 6px 20px rgba(18, 52, 67, 0.08);
+    }
+
+    .legend-row {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .legend-line {
+      width: 2rem;
+      height: 0;
+      border-top: 4px solid;
+    }
+
+    .legend-line.water { border-color: var(--water); }
+    .legend-line.gas { border-color: var(--gas); border-top-style: dashed; }
+    .legend-line.electric { border-color: var(--electric); border-top-style: dotted; }
+    .legend-line.failed { border-color: var(--danger); border-top-width: 6px; }
+    .legend-line.affected { border-color: var(--high); border-top-width: 6px; }
+    .legend-line.supplied { border-color: var(--supplied); }
+    .legend-line.routine { border-color: var(--routine); }
+    .legend-line.medium { border-color: var(--medium); }
+    .legend-line.emergency { border-color: var(--emergency); border-top-width: 6px; }
+
+    .map-tooltip {
+      position: absolute;
+      z-index: 10;
+      display: none;
+      max-width: 230px;
+      padding: 0.55rem 0.7rem;
+      border-radius: 0.55rem;
+      color: #fff;
+      background: rgba(18, 52, 67, 0.96);
+      font-size: 0.78rem;
+      line-height: 1.45;
+      pointer-events: none;
+      box-shadow: 0 7px 20px rgba(18, 52, 67, 0.24);
+    }
+
+    .detail-panel {
+      padding: 1.35rem;
+      border-left: 1px solid var(--border);
+      background: var(--surface);
+    }
+
+    .detail-kicker {
+      margin: 0 0 0.45rem;
+      color: var(--teal);
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    #detail-title { margin-bottom: 0.55rem; }
+
+    #detail-summary {
+      margin: 0 0 1rem;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    .detail-fields {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 0.7rem 1rem;
+      margin: 0;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .detail-fields dt {
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+
+    .detail-fields dd {
+      margin: 0;
+      color: var(--navy);
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-align: right;
+    }
+
+    .scenario-note {
+      margin-top: 1.25rem;
+      padding: 1rem;
+      border-radius: 0.75rem;
+      color: var(--navy);
+      background: var(--teal-soft);
+      line-height: 1.5;
+    }
+
+    .scenario-note strong { display: block; margin-bottom: 0.35rem; }
+
+    .story-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .story-card {
+      padding: 1.35rem;
+      border-top: 4px solid var(--teal);
+      border-radius: 0.8rem;
+      background: var(--surface);
+      box-shadow: 0 5px 18px rgba(18, 52, 67, 0.05);
+    }
+
+    .story-card .number {
+      display: block;
+      margin-bottom: 0.65rem;
+      color: var(--teal);
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+    }
+
+    .story-card p {
+      margin-bottom: 0;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    .analysis-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(350px, 0.9fr);
+      gap: 1rem;
+      align-items: start;
+    }
+
+    .chart-panel,
+    .table-panel {
+      min-width: 0;
+      padding: 1.25rem;
+      border: 1px solid var(--border);
+      border-radius: 0.9rem;
+      background: var(--surface);
+    }
+
+    .rank-chart { display: grid; gap: 0.62rem; }
+
+    .rank-row {
+      display: grid;
+      grid-template-columns: 74px minmax(0, 1fr) 42px;
+      gap: 0.65rem;
+      align-items: center;
+      font-size: 0.8rem;
+    }
+
+    .rank-track {
+      height: 1rem;
+      overflow: hidden;
+      border-radius: 999px;
+      background: var(--surface-soft);
+    }
+
+    .rank-bar {
+      height: 100%;
+      min-width: 2px;
+      border-radius: inherit;
+      background: var(--teal);
+    }
+
+    .rank-bar.emergency { background: var(--emergency); }
+    .rank-bar.medium { background: var(--medium); }
+
+    .table-wrap { overflow-x: auto; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.82rem;
+    }
+
+    th, td {
+      padding: 0.72rem 0.55rem;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      white-space: nowrap;
+    }
+
+    th {
+      color: var(--muted);
+      font-size: 0.72rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    td.numeric, th.numeric { text-align: right; }
+
+    .status {
+      display: inline-flex;
+      align-items: center;
+      min-height: 1.65rem;
+      padding: 0.2rem 0.5rem;
+      border-radius: 999px;
+      color: var(--navy);
+      background: var(--surface-soft);
+      font-size: 0.72rem;
+      font-weight: 750;
+      text-transform: capitalize;
+    }
+
+    .status.emergency {
+      color: #fff;
+      background: var(--emergency);
+    }
+
+    .method-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(280px, 0.55fr);
+      gap: 2rem;
+      padding: clamp(1.4rem, 4vw, 2.5rem);
+      border-radius: 1rem;
+      color: #fff;
+      background: var(--navy);
+    }
+
+    .method-grid h2, .method-grid h3 { color: #fff; }
+    .method-grid p, .method-grid li { color: rgba(255,255,255,0.78); line-height: 1.65; }
+    .method-grid code { color: #fff; }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-top: 4rem;
+      padding-top: 1.4rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+
+    @media (max-width: 1050px) {
+      .hero { grid-template-columns: 1fr; }
+      .metric-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .map-shell { grid-template-columns: 1fr; }
+      .detail-panel { border-top: 1px solid var(--border); border-left: 0; }
+      .analysis-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 760px) {
+      .site-header { align-items: flex-start; }
+      .brand span:last-child { display: none; }
+      .header-links { justify-content: flex-end; }
+      main { width: min(100% - 1rem, 1480px); }
+      .hero { padding-top: 2.5rem; }
+      .metric-grid { gap: 0.55rem; }
+      .metric { min-height: 112px; padding: 0.9rem; }
+      .section-heading { align-items: flex-start; flex-direction: column; }
+      .mode-switch { width: 100%; }
+      .mode-button { flex: 1 1 44%; }
+      .story-grid { grid-template-columns: 1fr; }
+      .method-grid { grid-template-columns: 1fr; }
+      #network-map { height: 530px; }
+      .map-shell { min-height: 0; }
+      .map-toolbar { right: 0.65rem; left: 0.65rem; }
+      .legend { right: 0.65rem; bottom: 0.65rem; }
+    }
+
+    @media (max-width: 480px) {
+      .metric-grid { grid-template-columns: 1fr 1fr; }
+      .metric-value { font-size: 1.6rem; }
+      .layer-toggle { padding-inline: 0.35rem; }
+      .toolbar-divider { display: none; }
+      .legend { min-width: 145px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Multi-Utility GIS portfolio home">
+      <span class="brand-mark" aria-hidden="true">◇</span>
+      <span>Multi-Utility GIS Portfolio</span>
+    </a>
+    <nav class="header-links" aria-label="Portfolio links">
+      <a href="#map-explorer">Explore map</a>
+      <a href="#results">Results</a>
+      <a href="https://github.com/casondow/multi-utility-conflict-analysis">GitHub</a>
+      <a href="https://github.com/casondow/multi-utility-conflict-analysis/blob/main/outputs/GITHUB_CASE_STUDY.md">Case study</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Synthetic utility-management demonstration</p>
+        <h1>From broken main to coordinated field response.</h1>
+        <p class="hero-copy">An end-to-end GIS portfolio project connecting water-network tracing, customer impacts, excavation conflicts, and risk-based work prioritization in one operational view.</p>
+      </div>
+      <aside class="hero-aside">
+        <strong>Built for portfolio review</strong>
+        <p>Every asset and operating condition is fictional. Use the scenarios below to see how the same GIS inventory supports field response, cross-utility coordination, and capital planning.</p>
+      </aside>
+    </section>
+
+    <section class="metric-grid" aria-label="Project highlights">
+      <article class="metric">
+        <span class="metric-label">Top work-order score</span>
+        <span class="metric-value">76.4</span>
+        <span class="metric-context">WE-0018 · emergency</span>
+      </article>
+      <article class="metric">
+        <span class="metric-label">Customers affected</span>
+        <span class="metric-value">31</span>
+        <span class="metric-context">Least-disruptive isolation</span>
+      </article>
+      <article class="metric">
+        <span class="metric-label">Direct conflicts</span>
+        <span class="metric-value">4</span>
+        <span class="metric-context">2 gas · 2 electric</span>
+      </article>
+      <article class="metric">
+        <span class="metric-label">Validated water graph</span>
+        <span class="metric-value">21 / 24</span>
+        <span class="metric-context">Nodes / analysis edges</span>
+      </article>
+    </section>
+
+    <section class="section" id="map-explorer">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Interactive network explorer</p>
+          <h2>Follow the incident from system overview to priority decision.</h2>
+          <p>Switch scenarios, zoom or pan the network, and select any line, valve, transformer, or work area for asset details.</p>
+        </div>
+        <div class="mode-switch" role="group" aria-label="Map scenario">
+          <button class="mode-button" type="button" data-mode="overview" aria-pressed="true">Network overview</button>
+          <button class="mode-button" type="button" data-mode="isolation" aria-pressed="false">Isolation response</button>
+          <button class="mode-button" type="button" data-mode="conflicts" aria-pressed="false">Excavation conflicts</button>
+          <button class="mode-button" type="button" data-mode="planning" aria-pressed="false">Capital planning</button>
+        </div>
+      </div>
+
+      <div class="map-shell">
+        <div class="map-frame" id="map-frame">
+          <div class="map-toolbar">
+            <label class="layer-toggle"><input type="checkbox" data-utility="water" checked> Water</label>
+            <label class="layer-toggle"><input type="checkbox" data-utility="gas" checked> Gas</label>
+            <label class="layer-toggle"><input type="checkbox" data-utility="electric" checked> Electric</label>
+            <span class="toolbar-divider" aria-hidden="true"></span>
+            <button class="tool-button" id="zoom-in" type="button" aria-label="Zoom in">＋</button>
+            <button class="tool-button" id="zoom-out" type="button" aria-label="Zoom out">−</button>
+            <button class="tool-button" id="reset-map" type="button">Reset</button>
+          </div>
+          <svg id="network-map" role="img" aria-label="Interactive synthetic water, gas, and electric utility network map">
+            <title>Synthetic multi-utility network</title>
+            <desc>Utility lines, devices, valve-isolation results, excavation conflicts, and work-order priorities.</desc>
+            <g id="map-viewport">
+              <g id="streets-layer"></g>
+              <g id="overview-layer" class="map-layer"></g>
+              <g id="devices-layer" class="map-layer"></g>
+              <g id="isolation-layer" class="map-layer" hidden></g>
+              <g id="closures-layer" class="map-layer" hidden></g>
+              <g id="conflicts-layer" class="map-layer" hidden></g>
+              <g id="work-area-layer" class="map-layer" hidden></g>
+              <g id="planning-layer" class="map-layer" hidden></g>
+            </g>
+          </svg>
+          <div class="legend" id="map-legend" aria-label="Map legend"></div>
+          <div class="map-tooltip" id="map-tooltip" role="status"></div>
+          <noscript>This interactive map requires JavaScript. The project figures and case study remain available in the GitHub repository.</noscript>
+        </div>
+
+        <aside class="detail-panel" aria-live="polite">
+          <p class="detail-kicker" id="detail-kicker">Map guide</p>
+          <h3 id="detail-title">Select an asset</h3>
+          <p id="detail-summary">Choose a map feature to inspect its ID, condition, operating status, and scenario-specific attributes.</p>
+          <dl class="detail-fields" id="detail-fields">
+            <dt>Current view</dt><dd>Network overview</dd>
+            <dt>Visible systems</dt><dd>Water, gas, electric</dd>
+          </dl>
+          <div class="scenario-note" id="scenario-note">
+            <strong>Overview</strong>
+            Three generalized utility systems share six synthetic street corridors. Line style and color identify the system.
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="results">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Decision sequence</p>
+          <h2>One incident, three management decisions.</h2>
+        </div>
+      </div>
+      <div class="story-grid">
+        <article class="story-card">
+          <span class="number">01 · Isolate</span>
+          <h3>Close two valves, not one.</h3>
+          <p>The least-disruptive closure affects 31 synthetic customers. A simpler one-valve option would interrupt 434.</p>
+        </article>
+        <article class="story-card">
+          <span class="number">02 · Coordinate</span>
+          <h3>Flag four direct conflicts.</h3>
+          <p>Two gas mains and two electric lines intersect the proposed excavation footprint and enter the coordination list.</p>
+        </article>
+        <article class="story-card">
+          <span class="number">03 · Prioritize</span>
+          <h3>Rank the repair first.</h3>
+          <p>Condition, service consequence, and cross-utility complexity combine to place WE-0018 first in the 24-item backlog.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Backlog evidence</p>
+          <h2>Priority is visible and auditable.</h2>
+          <p>The chart supports quick comparison; the table preserves exact component scores for review.</p>
+        </div>
+      </div>
+      <div class="analysis-grid">
+        <article class="chart-panel">
+          <h3>Top 10 work orders</h3>
+          <div class="rank-chart" id="rank-chart" aria-label="Top 10 work orders by priority score"></div>
+        </article>
+        <article class="table-panel">
+          <h3>Score components</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Rank</th><th>Edge</th><th class="numeric">Priority</th><th>Class</th><th class="numeric">Likelihood</th><th class="numeric">Consequence</th><th class="numeric">Coordination</th>
+                </tr>
+              </thead>
+              <tbody id="priority-table-body"></tbody>
+            </table>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section method-grid">
+      <div>
+        <p class="eyebrow">Methodology</p>
+        <h2>Transparent by design.</h2>
+        <p><code>Priority = 45% likelihood + 35% consequence + 20% coordination</code></p>
+        <p>Likelihood combines age, material, and modeled break history. Consequence combines customer connections, critical facilities, and diameter. Coordination reflects mapped excavation conflicts.</p>
+      </div>
+      <div>
+        <h3>Important limits</h3>
+        <ul>
+          <li>All assets and customers are synthetic.</li>
+          <li>Connectivity is modeled; hydraulics are not.</li>
+          <li>Screening distances are not legal clearances.</li>
+          <li>Results do not authorize excavation or valve operation.</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer>
+      <span>Multi-Utility Asset Risk & Excavation Conflict Analysis</span>
+      <span>Python · Jupyter · GeoJSON · Network analysis · GitHub Pages</span>
+    </footer>
+  </main>
+
+  <script id="utility-lines-data" type="application/json">__UTILITY_LINES__</script>
+  <script id="utility-devices-data" type="application/json">__UTILITY_DEVICES__</script>
+  <script id="isolation-edges-data" type="application/json">__ISOLATION_EDGES__</script>
+  <script id="closure-valves-data" type="application/json">__CLOSURE_VALVES__</script>
+  <script id="conflict-assets-data" type="application/json">__CONFLICT_ASSETS__</script>
+  <script id="work-area-data" type="application/json">__WORK_AREA__</script>
+  <script id="ranked-work-orders-data" type="application/json">__RANKED_WORK_ORDERS__</script>
+  <script id="priority-table-data" type="application/json">__PRIORITY_TABLE__</script>
+
+  <script>
+    (() => {
+      const readData = id => JSON.parse(document.getElementById(id).textContent);
+      const utilityLines = readData("utility-lines-data");
+      const utilityDevices = readData("utility-devices-data");
+      const isolationEdges = readData("isolation-edges-data");
+      const closureValves = readData("closure-valves-data");
+      const conflictAssets = readData("conflict-assets-data");
+      const workArea = readData("work-area-data");
+      const rankedWorkOrders = readData("ranked-work-orders-data");
+      const priorityRows = readData("priority-table-data");
+
+      if (!window.d3) {
+        document.getElementById("detail-title").textContent = "Map library unavailable";
+        document.getElementById("detail-summary").textContent = "Refresh the page with an internet connection to load the interactive map.";
+        return;
+      }
+
+      const svg = d3.select("#network-map");
+      const viewport = svg.select("#map-viewport");
+      const mapFrame = document.getElementById("map-frame");
+      const tooltip = document.getElementById("map-tooltip");
+      const detailKicker = document.getElementById("detail-kicker");
+      const detailTitle = document.getElementById("detail-title");
+      const detailSummary = document.getElementById("detail-summary");
+      const detailFields = document.getElementById("detail-fields");
+      const scenarioNote = document.getElementById("scenario-note");
+      const utilityInputs = [...document.querySelectorAll("[data-utility]")];
+
+      let activeMode = "overview";
+      let selectedElement = null;
+
+      const combinedFeatures = [
+        ...utilityLines.features,
+        ...utilityDevices.features
+      ];
+
+      function dimensions() {
+        const rect = document.getElementById("network-map").getBoundingClientRect();
+        return { width: Math.max(320, rect.width), height: Math.max(420, rect.height) };
+      }
+
+      let mapWidth;
+      let mapHeight;
+      let projection;
+      let geoPath;
+
+      function buildProjection() {
+        ({ width: mapWidth, height: mapHeight } = dimensions());
+        svg.attr("viewBox", `0 0 ${mapWidth} ${mapHeight}`);
+        projection = d3.geoMercator().fitExtent(
+          [[55, 76], [mapWidth - 55, mapHeight - 45]],
+          { type: "FeatureCollection", features: combinedFeatures }
+        );
+        geoPath = d3.geoPath(projection);
+      }
+
+      const displayNames = {
+        asset_id: "Asset ID",
+        edge_id: "Edge ID",
+        work_order_id: "Work order",
+        utility: "Utility",
+        street_name: "Corridor",
+        material: "Material",
+        diameter_in: "Diameter",
+        install_year: "Installed",
+        condition: "Condition",
+        status: "Status",
+        isolation_status: "Isolation",
+        customer_count: "Customers",
+        valve_id: "Valve ID",
+        recommended_action: "Action",
+        distance_m: "Distance",
+        planning_priority: "Planning priority",
+        screening_result: "Screening result",
+        priority_rank: "Priority rank",
+        priority_score: "Priority score",
+        priority_class: "Priority class",
+        likelihood_score: "Likelihood",
+        consequence_score: "Consequence",
+        coordination_score: "Coordination"
+      };
+
+      function cleanValue(key, value) {
+        if (value === null || value === undefined || value === "") return null;
+        if (key === "diameter_in") return `${value} in`;
+        if (key === "distance_m") return `${Number(value).toFixed(1)} m`;
+        if (typeof value === "string") return value.replaceAll("_", " ");
+        return value;
+      }
+
+      function featureTitle(feature) {
+        const p = feature.properties || {};
+        return p.asset_id || p.edge_id || p.work_order_id || "Selected feature";
+      }
+
+      function featureSummary(feature, kind) {
+        const p = feature.properties || {};
+        if (kind === "work area") return "Proposed synthetic water-main repair footprint.";
+        if (p.screening_result) return `${p.utility} asset requiring pre-excavation coordination.`;
+        if (p.isolation_status === "failed") return "Simulated failed water edge.";
+        if (p.recommended_action === "close") return "Recommended valve closure for the isolation response.";
+        if (p.priority_score !== undefined) return `Ranked work-order edge with a ${p.priority_class} priority classification.`;
+        if (p.asset_type) return `${p.asset_type.replaceAll("_", " ")} device.`;
+        if (p.utility) return `${p.utility} utility line on ${p.street_name || "a synthetic corridor"}.`;
+        return kind;
+      }
+
+      function selectFeature(feature, element, kind) {
+        if (selectedElement) selectedElement.classed("is-selected", false);
+        selectedElement = element ? d3.select(element).classed("is-selected", true) : null;
+        const p = feature.properties || {};
+        const orderedKeys = [
+          "asset_id", "edge_id", "work_order_id", "utility", "street_name",
+          "material", "diameter_in", "install_year", "condition", "status",
+          "isolation_status", "customer_count", "valve_id", "recommended_action",
+          "distance_m", "planning_priority", "screening_result", "priority_rank",
+          "priority_score", "priority_class", "likelihood_score",
+          "consequence_score", "coordination_score"
+        ];
+        detailKicker.textContent = kind;
+        detailTitle.textContent = featureTitle(feature);
+        detailSummary.textContent = featureSummary(feature, kind);
+        detailFields.innerHTML = "";
+        let shown = 0;
+        for (const key of orderedKeys) {
+          if (!(key in p)) continue;
+          const value = cleanValue(key, p[key]);
+          if (value === null) continue;
+          const dt = document.createElement("dt");
+          const dd = document.createElement("dd");
+          dt.textContent = displayNames[key] || key;
+          dd.textContent = value;
+          detailFields.append(dt, dd);
+          shown += 1;
+          if (shown >= 8) break;
+        }
+      }
+
+      function showTooltip(event, feature) {
+        const rect = mapFrame.getBoundingClientRect();
+        tooltip.innerHTML = `<strong>${featureTitle(feature)}</strong><br>${featureSummary(feature, "asset")}`;
+        tooltip.style.display = "block";
+        const x = Math.min(rect.width - 245, Math.max(10, event.clientX - rect.left + 14));
+        const y = Math.min(rect.height - 90, Math.max(70, event.clientY - rect.top + 14));
+        tooltip.style.left = `${x}px`;
+        tooltip.style.top = `${y}px`;
+      }
+
+      function hideTooltip() {
+        tooltip.style.display = "none";
+      }
+
+      function wireFeature(selection, kind) {
+        selection
+          .on("pointermove", (event, feature) => showTooltip(event, feature))
+          .on("pointerleave", hideTooltip)
+          .on("click", function(event, feature) {
+            event.stopPropagation();
+            selectFeature(feature, this, kind);
+          });
+      }
+
+      function renderMap() {
+        buildProjection();
+        viewport.selectAll("*").remove();
+
+        const streetsLayer = viewport.append("g").attr("id", "streets-layer");
+        const overviewLayer = viewport.append("g").attr("id", "overview-layer").attr("class", "map-layer");
+        const devicesLayer = viewport.append("g").attr("id", "devices-layer").attr("class", "map-layer");
+        const isolationLayer = viewport.append("g").attr("id", "isolation-layer").attr("class", "map-layer");
+        const closuresLayer = viewport.append("g").attr("id", "closures-layer").attr("class", "map-layer");
+        const conflictsLayer = viewport.append("g").attr("id", "conflicts-layer").attr("class", "map-layer");
+        const workAreaLayer = viewport.append("g").attr("id", "work-area-layer").attr("class", "map-layer");
+        const planningLayer = viewport.append("g").attr("id", "planning-layer").attr("class", "map-layer");
+
+        const streetFeatures = utilityLines.features.filter(feature => feature.properties.utility === "water");
+        streetsLayer.selectAll(".street-casing")
+          .data(streetFeatures)
+          .join("path")
+          .attr("class", "street-casing")
+          .attr("d", geoPath);
+        streetsLayer.selectAll(".street-line")
+          .data(streetFeatures)
+          .join("path")
+          .attr("class", "street-line")
+          .attr("d", geoPath);
+        streetsLayer.selectAll(".street-label")
+          .data(streetFeatures)
+          .join("text")
+          .attr("class", "street-label")
+          .attr("x", feature => projection(d3.geoCentroid(feature))[0])
+          .attr("y", feature => projection(d3.geoCentroid(feature))[1])
+          .attr("text-anchor", "middle")
+          .text(feature => feature.properties.street_name);
+
+        const overviewPaths = overviewLayer.selectAll("path")
+          .data(utilityLines.features)
+          .join("path")
+          .attr("class", feature => `map-path utility-${feature.properties.utility}`)
+          .attr("data-utility-path", feature => feature.properties.utility)
+          .attr("d", geoPath);
+        wireFeature(overviewPaths, "utility line");
+
+        const pointGroups = devicesLayer.selectAll("g")
+          .data(utilityDevices.features)
+          .join("g")
+          .attr("transform", feature => {
+            const [x, y] = projection(feature.geometry.coordinates);
+            return `translate(${x},${y})`;
+          });
+        pointGroups.each(function(feature) {
+          const group = d3.select(this);
+          if (feature.properties.asset_type === "transformer") {
+            group.append("rect")
+              .attr("class", "device transformer")
+              .attr("x", -5).attr("y", -5).attr("width", 10).attr("height", 10);
+          } else {
+            group.append("circle")
+              .attr("class", "device water-valve")
+              .attr("r", 5);
+          }
+        });
+        wireFeature(pointGroups, "utility device");
+
+        const isolationPaths = isolationLayer.selectAll("path")
+          .data(isolationEdges.features)
+          .join("path")
+          .attr("class", feature => `map-path isolation-${feature.properties.isolation_status}`)
+          .attr("d", geoPath);
+        wireFeature(isolationPaths, "isolation edge");
+
+        const closureGroups = closuresLayer.selectAll("g")
+          .data(closureValves.features)
+          .join("g")
+          .attr("transform", feature => {
+            const [x, y] = projection(feature.geometry.coordinates);
+            return `translate(${x},${y})`;
+          });
+        closureGroups.append("circle").attr("class", "device closure-valve").attr("r", 9);
+        closureGroups.append("path")
+          .attr("d", "M-4,-4 L4,4 M4,-4 L-4,4")
+          .attr("stroke", "var(--danger)")
+          .attr("stroke-width", 2.2)
+          .attr("vector-effect", "non-scaling-stroke");
+        wireFeature(closureGroups, "recommended closure");
+
+        const conflictPaths = conflictsLayer.selectAll("path")
+          .data(conflictAssets.features)
+          .join("path")
+          .attr("class", "map-path conflict-path")
+          .attr("d", geoPath);
+        wireFeature(conflictPaths, "excavation conflict");
+
+        const workAreaPaths = workAreaLayer.selectAll("path")
+          .data(workArea.features)
+          .join("path")
+          .attr("class", "work-area")
+          .attr("d", geoPath);
+        wireFeature(workAreaPaths, "work area");
+
+        const planningPaths = planningLayer.selectAll("path")
+          .data(rankedWorkOrders.features)
+          .join("path")
+          .attr("class", feature => `map-path priority-${feature.properties.priority_class}`)
+          .attr("d", geoPath);
+        wireFeature(planningPaths, "ranked work order");
+
+        applyMode(activeMode);
+      }
+
+      const modeDetails = {
+        overview: {
+          title: "Overview",
+          body: "Three generalized utility systems share six synthetic street corridors. Line style and color identify the system."
+        },
+        isolation: {
+          title: "Isolation response",
+          body: "WE-0018 is shown in red. Two closed valves isolate the failed area while the remaining network stays supplied."
+        },
+        conflicts: {
+          title: "Excavation conflicts",
+          body: "Four red assets intersect the teal work footprint: two gas mains and two electric lines."
+        },
+        planning: {
+          title: "Capital planning",
+          body: "Water edges are symbolized by work-order priority. WE-0018 ranks first with a score of 76.4."
+        }
+      };
+
+      const legends = {
+        overview: [
+          ["water", "Water"],
+          ["gas", "Gas"],
+          ["electric", "Electric"]
+        ],
+        isolation: [
+          ["failed", "Failed edge"],
+          ["affected", "Affected"],
+          ["supplied", "Supplied"],
+          ["failed", "Valve closure"]
+        ],
+        conflicts: [
+          ["failed", "Direct conflict"],
+          ["water", "Work footprint"]
+        ],
+        planning: [
+          ["emergency", "Emergency"],
+          ["medium", "Medium"],
+          ["routine", "Routine"]
+        ]
+      };
+
+      function updateLegend(mode) {
+        const legend = document.getElementById("map-legend");
+        legend.innerHTML = legends[mode]
+          .map(([className, label]) => `<span class="legend-row"><span class="legend-line ${className}"></span>${label}</span>`)
+          .join("");
+      }
+
+      function setLayerVisibility(id, visible) {
+        const layer = document.getElementById(id);
+        if (layer) layer.style.display = visible ? null : "none";
+      }
+
+      function applyUtilityFilters() {
+        const visibleUtilities = new Set(
+          utilityInputs.filter(input => input.checked).map(input => input.dataset.utility)
+        );
+        d3.selectAll("[data-utility-path]")
+          .style("display", function() {
+            return visibleUtilities.has(this.dataset.utilityPath) ? null : "none";
+          });
+        d3.select("#devices-layer")
+          .selectAll("g")
+          .style("display", feature => {
+            const system = feature.properties.asset_type === "transformer" ? "electric" : "water";
+            return visibleUtilities.has(system) ? null : "none";
+          });
+      }
+
+      function applyMode(mode) {
+        activeMode = mode;
+        setLayerVisibility("overview-layer", mode === "overview");
+        setLayerVisibility("devices-layer", mode === "overview");
+        setLayerVisibility("isolation-layer", mode === "isolation");
+        setLayerVisibility("closures-layer", mode === "isolation");
+        setLayerVisibility("conflicts-layer", mode === "conflicts");
+        setLayerVisibility("work-area-layer", mode === "conflicts");
+        setLayerVisibility("planning-layer", mode === "planning");
+        utilityInputs.forEach(input => { input.disabled = mode !== "overview"; });
+        document.querySelectorAll(".mode-button").forEach(button => {
+          button.setAttribute("aria-pressed", String(button.dataset.mode === mode));
+        });
+        updateLegend(mode);
+        scenarioNote.innerHTML = `<strong>${modeDetails[mode].title}</strong>${modeDetails[mode].body}`;
+        detailKicker.textContent = "Scenario";
+        detailTitle.textContent = modeDetails[mode].title;
+        detailSummary.textContent = modeDetails[mode].body;
+        detailFields.innerHTML = "";
+        const rows = {
+          overview: [["Visible systems", "Water, gas, electric"], ["Mapped lines", "18"], ["Devices", "12"]],
+          isolation: [["Valves to close", "WV-0002, WV-0005"], ["Affected edges", "2"], ["Customers affected", "31"]],
+          conflicts: [["Assets screened", "12"], ["Direct conflicts", "4"], ["Utilities", "Gas, electric"]],
+          planning: [["Top edge", "WE-0018"], ["Priority score", "76.4"], ["Backlog rank", "1 of 24"]]
+        }[mode];
+        for (const [label, value] of rows) {
+          const dt = document.createElement("dt");
+          const dd = document.createElement("dd");
+          dt.textContent = label;
+          dd.textContent = value;
+          detailFields.append(dt, dd);
+        }
+        if (selectedElement) selectedElement.classed("is-selected", false);
+        selectedElement = null;
+        if (mode === "overview") applyUtilityFilters();
+      }
+
+      document.querySelectorAll(".mode-button").forEach(button => {
+        button.addEventListener("click", () => applyMode(button.dataset.mode));
+      });
+      utilityInputs.forEach(input => input.addEventListener("change", applyUtilityFilters));
+
+      const zoom = d3.zoom()
+        .scaleExtent([0.75, 8])
+        .on("zoom", event => viewport.attr("transform", event.transform));
+      svg.call(zoom);
+      document.getElementById("zoom-in").addEventListener("click", () => svg.transition().duration(180).call(zoom.scaleBy, 1.35));
+      document.getElementById("zoom-out").addEventListener("click", () => svg.transition().duration(180).call(zoom.scaleBy, 0.74));
+      document.getElementById("reset-map").addEventListener("click", () => svg.transition().duration(220).call(zoom.transform, d3.zoomIdentity));
+      svg.on("click", () => hideTooltip());
+
+      function renderPriorityEvidence() {
+        const topTen = [...priorityRows].sort((a, b) => a.priority_rank - b.priority_rank).slice(0, 10);
+        const chart = document.getElementById("rank-chart");
+        chart.innerHTML = topTen.map(row => `
+          <div class="rank-row">
+            <span>${row.edge_id}</span>
+            <span class="rank-track"><span class="rank-bar ${row.priority_class}" style="display:block;width:${row.priority_score}%"></span></span>
+            <strong>${Number(row.priority_score).toFixed(1)}</strong>
+          </div>
+        `).join("");
+        const tbody = document.getElementById("priority-table-body");
+        tbody.innerHTML = topTen.map(row => `
+          <tr>
+            <td>${row.priority_rank}</td>
+            <td>${row.edge_id}</td>
+            <td class="numeric">${Number(row.priority_score).toFixed(1)}</td>
+            <td><span class="status ${row.priority_class}">${row.priority_class}</span></td>
+            <td class="numeric">${Number(row.likelihood_score).toFixed(1)}</td>
+            <td class="numeric">${Number(row.consequence_score).toFixed(1)}</td>
+            <td class="numeric">${Number(row.coordination_score).toFixed(1)}</td>
+          </tr>
+        `).join("");
+      }
+
+      let resizeTimer;
+      window.addEventListener("resize", () => {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(() => {
+          renderMap();
+          svg.call(zoom.transform, d3.zoomIdentity);
+        }, 180);
+      });
+
+      renderMap();
+      renderPriorityEvidence();
+    })();
+  </script>
+</body>
+</html>

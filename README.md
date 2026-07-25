@@ -12,6 +12,14 @@ risk-based maintenance planning.
 
 **[Open the live operations dashboard](https://casondow.github.io/multi-utility-conflict-analysis/)**
 
+## Interactive features
+
+- Switch among system overview, valve isolation, excavation-conflict, and capital-planning scenarios
+- Filter the overview by water, gas, or electric utility
+- Pan, zoom, and reset the network map
+- Select lines, valves, transformers, and work areas to inspect their attributes
+- Review ranked work orders in a coordinated chart and table
+
 ## Project results
 
 - 21 water-network nodes, 24 analysis edges, and nine matched valves
@@ -47,11 +55,18 @@ area against gas and electric lines and create a pre-excavation coordination lis
 Run `notebooks/06_calculate_work_order_priority.ipynb` to combine likelihood,
 service consequence, and coordination complexity into a ranked work-order backlog.
 
+Rebuild the interactive dashboard with:
+
+```powershell
+python src/site/build_site.py
+```
+
 Generated data is written to:
 
 - `data/interim/`
 - `outputs/web_layers/`
 - `outputs/figures/`
+- `outputs/tables/`
 
 ## Analysis workflow
 

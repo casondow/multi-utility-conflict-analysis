@@ -1,0 +1,2 @@
+source_node,node_count,edge_count,reachable_nodes,all_nodes_reachable,matched_valves,independent_loops
+WN-0020,21,24,21,True,9,4

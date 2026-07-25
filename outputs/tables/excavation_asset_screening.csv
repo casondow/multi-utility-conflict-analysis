@@ -1,0 +1,13 @@
+asset_id,utility,street_name,distance_m,direct_intersection,screening_result,planning_priority,planning_action
+EL-0002,electric,Central Avenue,0.0,True,direct_conflict,critical,utility locate and owner coordination required before excavation
+EL-0005,electric,200 Block Street,0.0,True,direct_conflict,critical,utility locate and owner coordination required before excavation
+GM-0002,gas,Central Avenue,0.0,True,direct_conflict,critical,utility locate and owner coordination required before excavation
+GM-0005,gas,200 Block Street,0.0,True,direct_conflict,critical,utility locate and owner coordination required before excavation
+EL-0004,electric,100 Block Street,202.3,False,outside_screening_distance,routine,retain for map context
+GM-0006,gas,300 Block Street,215.6,False,outside_screening_distance,routine,retain for map context
+EL-0001,electric,Oak Avenue,233.6,False,outside_screening_distance,routine,retain for map context
+GM-0004,gas,100 Block Street,237.7,False,outside_screening_distance,routine,retain for map context
+GM-0003,gas,Pine Avenue,244.7,False,outside_screening_distance,routine,retain for map context
+EL-0006,electric,300 Block Street,250.9,False,outside_screening_distance,routine,retain for map context
+GM-0001,gas,Oak Avenue,263.2,False,outside_screening_distance,routine,retain for map context
+EL-0003,electric,Pine Avenue,274.2,False,outside_screening_distance,routine,retain for map context

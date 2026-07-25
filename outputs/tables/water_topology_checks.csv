@@ -1,0 +1,8 @@
+check,passed
+all node IDs are unique,True
+all edge IDs are unique,True
+every edge references valid nodes,True
+no self-loop edges,True
+all source-connected nodes are reachable,True
+all nine valves matched to nodes,True
+network has expected four loops,True

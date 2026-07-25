@@ -11,7 +11,3 @@ work/
 # Reproducible intermediate data
 data/interim/*
 !data/interim/.gitkeep
-
-# Keep large or audit-oriented tables out of the public portfolio
-outputs/tables/*
-!outputs/tables/.gitkeep

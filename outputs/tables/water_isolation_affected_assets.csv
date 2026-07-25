@@ -1,0 +1,3 @@
+edge_id,parent_asset_id,from_node,to_node,customer_count,critical_facility
+WE-0017,WM-0005,WN-0009,WN-0010,12,
+WE-0018,WM-0005,WN-0010,WN-0011,19,community_clinic
