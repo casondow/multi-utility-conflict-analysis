@@ -1,3 +1,11 @@
-edge_id,parent_asset_id,from_node,to_node,customer_count,critical_facility
-WE-0017,WM-0005,WN-0009,WN-0010,12,
-WE-0018,WM-0005,WN-0010,WN-0011,19,community_clinic
+service_id,land_use_group,estimated_connections,critical_service,assigned_edge_id,distance_to_modeled_main_m,inside_buford_city,data_class
+SC-0625,residential,1,False,WE-0116,32.1,True,modeled_service_estimate_from_public_parcel
+SC-0636,residential,1,False,WE-0116,50.7,True,modeled_service_estimate_from_public_parcel
+SC-0638,residential,1,False,WE-0116,57.0,True,modeled_service_estimate_from_public_parcel
+SC-0643,residential,1,False,WE-0116,61.2,True,modeled_service_estimate_from_public_parcel
+SC-0665,residential,1,False,WE-0116,87.1,True,modeled_service_estimate_from_public_parcel
+SC-0678,residential,1,False,WE-0116,86.8,True,modeled_service_estimate_from_public_parcel
+SC-0696,residential,1,False,WE-0116,114.6,True,modeled_service_estimate_from_public_parcel
+SC-0699,residential,1,False,WE-0116,116.7,True,modeled_service_estimate_from_public_parcel
+SC-0702,residential,1,False,WE-0116,127.6,True,modeled_service_estimate_from_public_parcel
+SC-0711,residential,1,False,WE-0116,143.3,True,modeled_service_estimate_from_public_parcel

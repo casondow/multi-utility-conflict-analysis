@@ -1,0 +1,206 @@
+{
+  "type": "FeatureCollection",
+  "name": "affected_service_connections",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.000202875,
+          34.125027125
+        ]
+      },
+      "properties": {
+        "service_id": "SC-0625",
+        "land_use_group": "residential",
+        "estimated_connections": 1,
+        "critical_service": false,
+        "assigned_edge_id": "WE-0116",
+        "distance_to_modeled_main_m": 32.1,
+        "inside_buford_city": true,
+        "data_class": "modeled_service_estimate_from_public_parcel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00001521052631,
+          34.12496236842105
+        ]
+      },
+      "properties": {
+        "service_id": "SC-0636",
+        "land_use_group": "residential",
+        "estimated_connections": 1,
+        "critical_service": false,
+        "assigned_edge_id": "WE-0116",
+        "distance_to_modeled_main_m": 50.7,
+        "inside_buford_city": true,
+        "data_class": "modeled_service_estimate_from_public_parcel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.0000101031746,
+          34.124763769841266
+        ]
+      },
+      "properties": {
+        "service_id": "SC-0638",
+        "land_use_group": "residential",
+        "estimated_connections": 1,
+        "critical_service": false,
+        "assigned_edge_id": "WE-0116",
+        "distance_to_modeled_main_m": 57.0,
+        "inside_buford_city": true,
+        "data_class": "modeled_service_estimate_from_public_parcel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99993166666667,
+          34.12485583333333
+        ]
+      },
+      "properties": {
+        "service_id": "SC-0643",
+        "land_use_group": "residential",
+        "estimated_connections": 1,
+        "critical_service": false,
+        "assigned_edge_id": "WE-0116",
+        "distance_to_modeled_main_m": 61.2,
+        "inside_buford_city": true,
+        "data_class": "modeled_service_estimate_from_public_parcel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99967383333333,
+          34.12475533333333
+        ]
+      },
+      "properties": {
+        "service_id": "SC-0665",
+        "land_use_group": "residential",
+        "estimated_connections": 1,
+        "critical_service": false,
+        "assigned_edge_id": "WE-0116",
+        "distance_to_modeled_main_m": 87.1,
+        "inside_buford_city": true,
+        "data_class": "modeled_service_estimate_from_public_parcel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9994916,
+          34.12533957777778
+        ]
+      },
+      "properties": {
+        "service_id": "SC-0678",
+        "land_use_group": "residential",
+        "estimated_connections": 1,
+        "critical_service": false,
+        "assigned_edge_id": "WE-0116",
+        "distance_to_modeled_main_m": 86.8,
+        "inside_buford_city": true,
+        "data_class": "modeled_service_estimate_from_public_parcel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9992014,
+          34.125261
+        ]
+      },
+      "properties": {
+        "service_id": "SC-0696",
+        "land_use_group": "residential",
+        "estimated_connections": 1,
+        "critical_service": false,
+        "assigned_edge_id": "WE-0116",
+        "distance_to_modeled_main_m": 114.6,
+        "inside_buford_city": true,
+        "data_class": "modeled_service_estimate_from_public_parcel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99915853846154,
+          34.12543738461539
+        ]
+      },
+      "properties": {
+        "service_id": "SC-0699",
+        "land_use_group": "residential",
+        "estimated_connections": 1,
+        "critical_service": false,
+        "assigned_edge_id": "WE-0116",
+        "distance_to_modeled_main_m": 116.7,
+        "inside_buford_city": true,
+        "data_class": "modeled_service_estimate_from_public_parcel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9991235,
+          34.12504075
+        ]
+      },
+      "properties": {
+        "service_id": "SC-0702",
+        "land_use_group": "residential",
+        "estimated_connections": 1,
+        "critical_service": false,
+        "assigned_edge_id": "WE-0116",
+        "distance_to_modeled_main_m": 127.6,
+        "inside_buford_city": true,
+        "data_class": "modeled_service_estimate_from_public_parcel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9989935,
+          34.12489825
+        ]
+      },
+      "properties": {
+        "service_id": "SC-0711",
+        "land_use_group": "residential",
+        "estimated_connections": 1,
+        "critical_service": false,
+        "assigned_edge_id": "WE-0116",
+        "distance_to_modeled_main_m": 143.3,
+        "inside_buford_city": true,
+        "data_class": "modeled_service_estimate_from_public_parcel"
+      }
+    }
+  ]
+}

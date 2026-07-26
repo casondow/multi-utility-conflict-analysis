@@ -1,6 +1,5 @@
-check,passed
-failed edge exists,True
-all recommended closures are valves,True
-failed edge is isolated from supply,True
-supply node remains active,True
-unaffected edges remain supplied,True
+check,passed,detail
+failed edge exists,True,WE-0116
+two endpoint valves support targeted isolation,True,"WV-0085, WV-0089"
+targeted isolation affects fewer connections than zone shutdown,True,10 versus 1637
+affected service records match summary,True,10 service-location records

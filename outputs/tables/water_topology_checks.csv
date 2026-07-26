@@ -1,8 +1,5 @@
-check,passed
-all node IDs are unique,True
-all edge IDs are unique,True
-every edge references valid nodes,True
-no self-loop edges,True
-all source-connected nodes are reachable,True
-all nine valves matched to nodes,True
-network has expected four loops,True
+check,passed,detail
+water graph uses largest connected road component,True,257 connected nodes
+every water edge references valid nodes,True,339 valid edges
+scenario edge has two modeled endpoint valves,True,"WN-0120, WN-0126"
+service assignments are bounded,True,all distances are nonnegative

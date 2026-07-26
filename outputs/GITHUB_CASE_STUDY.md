@@ -1,130 +1,143 @@
-# Multi-Utility Incident Response and Capital Planning
+# Buford Multi-Utility Asset Management and Capital Planning
 
-## Executive Summary
+## Executive summary
 
-- **A simulated water-main break was isolated with two valve closures.** The
-  least-disruptive option affects two pipe segments and 31 synthetic customer
-  connections, compared with 434 customers under the simplest one-valve option.
-- **The repair requires cross-utility coordination.** Two gas mains and two
-  underground electric lines intersect the synthetic excavation footprint.
-- **The repair ranks first in the modeled backlog.** Work order `WO-0018` scores
-  76.4 out of 100 and remains first under balanced, condition-focused, and
-  service-focused weighting.
+This portfolio project combines real public geography from downtown Buford,
+Georgia, with a responsible planning-grade utility model.
 
-All infrastructure, customers, facilities, and operating conditions are synthetic.
-The project demonstrates GIS analysis and decision-support methods; it does not
-provide engineering instructions or excavation authorization.
+- A modeled 1962 cast-iron water main on East Main Street ranks first in the
+  capital backlog at 65.6.
+- Closing two modeled endpoint valves isolates the segment and affects 10
+  estimated service connections.
+- A pressure-zone shutdown proxy would affect all 1,637 modeled connections.
+- The work area intersects one modeled gas segment and one modeled electric segment.
+- The site falls in mapped Zone X, outside the Special Flood Hazard Area, and
+  the nearest mapped stream is approximately 251 meters away.
 
-## Business Problem
+The project is designed to demonstrate utility GIS and management reasoning
+without presenting actual operational infrastructure locations.
 
-Utility managers need to connect several questions that are often handled in
-different systems:
+## Business problem
 
-1. Where is the failed asset?
-2. Which valves can isolate it?
-3. Who loses service?
-4. Which other utilities conflict with the repair?
-5. How should the work rank against the existing backlog?
+Utility managers rarely make a maintenance decision from one layer alone. A
+credible rehabilitation decision requires connected answers to several questions:
 
-This project combines those questions into one reproducible GIS workflow.
+1. Which source geography and jurisdiction apply?
+2. Is the asset record complete and structurally valid?
+3. Which valves isolate the failed segment?
+4. What modeled service impact follows?
+5. Which other utility owners must coordinate?
+6. Does flood or stream context create additional review?
+7. How should the project rank against the rest of the backlog?
 
-## Solution
+This project connects those decisions in one repeatable workflow.
 
-The analysis builds a fictional water-distribution graph and adds generalized gas
-and electric infrastructure for coordination screening. Six notebooks move from
-data creation through operational decision support:
+## Responsible data strategy
 
-| Stage | Output |
+The analysis separates four evidence classes:
+
+| Class | Included data |
 |---|---|
-| Synthetic inventory | Water, gas, electric, device, and excavation GeoJSON |
-| Data quality | Schema, identifier, geometry, domain, and length checks |
-| Water connectivity | 21 graph nodes, 24 edges, nine valves, and four loops |
-| Isolation analysis | Recommended valve closures and service-impact estimate |
-| Conflict screening | Gas and electric coordination list |
-| Work prioritization | Ranked 24-item synthetic backlog |
+| Public reference | Roads, generalized parcels, city boundary, flood zones, streams |
+| Derived estimate | Parcel-based service equivalents |
+| Planning-grade utility model | Water, gas, electric, valves, transformers |
+| Modeled decision output | Isolation, conflicts, work orders, priority |
 
-## The Network Is Connected and Traceable
+Public-reference data comes from documented Gwinnett County ArcGIS services.
+Parcel owner, mailing-address, tax-value, and street-address fields are not
+requested. Utility assets and operating conditions are modeled and visibly
+labeled as conceptual.
 
-The original six water mains are split at intersections and endpoints. The
-resulting graph contains 21 nodes and 24 edges, with every node reachable from the
-synthetic supply source. Nine valve assets match graph nodes, and four independent
-loops create alternate supply paths.
+## Study area and source QA
 
-![Synthetic multi-utility network](figures/synthetic_multi_utility_network.svg)
+The analyst-defined study envelope covers approximately two square miles around
+downtown Buford. The source workflow downloads and normalizes:
 
-**Why it matters:** A looped system cannot be analyzed by selecting the nearest
-valve alone. Alternate paths must be tested before a failed segment is considered
-isolated.
+- 350 public road-centerline features
+- 1,367 generalized public parcel features
+- One Buford jurisdiction feature
+- 21 flood-zone features
+- 151 stream features
 
-## Two Closures Minimize Service Disruption
+Nineteen automated release-gate checks confirm feature count, geometry type,
+coordinate range, identifier uniqueness, and parcel-field privacy.
 
-For the simulated failure on edge `WE-0018`, closing valves `WV-0002` and
-`WV-0005` disconnects both failed-edge endpoints from the supply. That choice
-affects two pipe segments, 31 customer connections, and one synthetic community
-clinic.
+## Modeled utility inventory
 
-A one-valve alternative exists, but it interrupts 434 customer connections.
-Therefore, the optimization prioritizes service impact first and valve count
-second.
+The public street graph supports:
 
-![Water-main isolation scenario](figures/water_isolation_scenario.svg)
+- 339 connected modeled water-main segments
+- 105 modeled gas segments
+- 105 modeled electric distribution segments
+- 257 modeled water-network nodes
+- 198 modeled valves and transformers
+- 1,637 estimated service equivalents derived from generalized parcel land use
 
-**Operational implication:** The geographically or procedurally simplest closure
-is not necessarily the least disruptive closure.
+The model includes utility-management attributes such as material, diameter,
+installation year, condition, operating status, valve operability, inspection
+year, electric placement, and location confidence.
 
-## Four Assets Require Excavation Coordination
+## East Main Street isolation
 
-The proposed repair footprint is screened against six gas and six electric lines.
-Four assets intersect the footprint:
+The selected capital project is modeled as a 1962 cast-iron main with poor
+condition and three breaks in the previous ten years.
 
-- Gas mains `GM-0002` and `GM-0005`
-- Electric lines `EL-0002` and `EL-0005`
+Closing modeled valves `WV-0085` and `WV-0089` isolates one edge and affects 10
+estimated service connections. The broad shutdown proxy affects all 1,637
+modeled connections.
 
-![Excavation conflict screening](figures/excavation_conflict_screening.svg)
+The result demonstrates how graph topology can convert a generic outage response
+into a traceable valve and service-impact decision. It does not represent a
+hydraulic model or operating instruction.
 
-All four assets receive a critical planning priority in the demonstration. The
-15-meter distance used by the notebook is an analytical screening parameter, not
-a legal or engineering clearance.
+## Excavation and environmental coordination
 
-## The Scenario Repair Ranks First
+The modeled rehabilitation footprint intersects:
 
-Each water edge receives a synthetic work order. Priority is calculated as:
+- Gas segment `GM-0034`
+- Electric segment `EL-0034`
+
+Both receive a critical coordination flag and a recommended action for 811
+notification, owner coordination, and field verification.
+
+The work center is in mapped Zone X but outside the Special Flood Hazard Area.
+The nearest mapped stream is approximately 251 meters away, so the demonstration
+does not raise an environmental-review flag under its stated screening rules.
+
+## Capital prioritization
+
+Each of the 339 modeled water edges receives a work order. The score is:
 
 ```text
-Priority = 45% Likelihood + 35% Consequence + 20% Coordination
+Priority = 42% Likelihood + 38% Consequence + 20% Coordination
 ```
 
-Likelihood combines age, material, and modeled break history. Consequence combines
-customer connections, critical facilities, and diameter. Coordination reflects
-cross-utility conflicts.
+- Likelihood: age, material, condition, and modeled break history
+- Consequence: estimated service equivalents, institutional proxies, and road class
+- Coordination: nearby modeled utilities, Special Flood Hazard Area exposure,
+  and stream proximity
 
-`WE-0018` scores 76.4 and ranks first. It also remains first when the model shifts
-toward asset condition or service consequence.
+East Main Street ranks first at 65.6. The notebook also exports alternative
+condition-focused and service-focused weight scenarios.
 
-![Ranked work-order backlog](figures/ranked_work_order_backlog.svg)
+## Employer-facing capabilities demonstrated
 
-## Recommended Next Steps
+- Authoritative GIS source discovery and ArcGIS REST ingestion
+- Reproducible Jupyter workflow
+- Data privacy and source/model separation
+- GIS data QA/QC and release gates
+- Utility asset schemas and network topology
+- Valve-isolation and service-impact modeling
+- Cross-utility and environmental screening
+- Explainable capital-priority scoring
+- Interactive D3 web mapping and responsive dashboard design
 
-1. Publish the dashboard with GitHub Pages.
-2. Add a true interactive map using ArcGIS Maps SDK for JavaScript or Leaflet.
-3. Add work-order status, assigned crew, inspection dates, and repair-cost fields.
-4. Replace the simple local projection with an appropriate projected coordinate
-   reference system when moving beyond synthetic demonstration data.
-5. Calibrate scoring factors with documented utility policy before using the model
-   in any operational setting.
+## Limitations
 
-## Further Questions
-
-- How would hydraulic pressure and directional devices change the isolation result?
-- Which valves are inoperable or overdue for inspection?
-- How sensitive are customer impacts to service-connection placement?
-- How should repair cost and road-restoration complexity affect priority?
-
-## Caveats and Assumptions
-
-- All infrastructure and customer data are synthetic.
-- The water graph represents connectivity, not hydraulic behavior.
-- Customer counts and break histories are deterministic demonstration values.
-- Mapped conflicts do not replace field locating, engineering review, owner
-  coordination, permitting, or applicable safety procedures.
-- Priority scores are decision-support indicators, not failure probabilities.
+- No actual utility, customer, meter, pressure, outage, inspection, or billing
+  records are included.
+- Modeled lines are not valid for locating or excavation.
+- Parcel-based service equivalents are analytical proxies.
+- Connectivity does not represent hydraulic behavior.
+- Environmental checks are screening indicators, not permitting determinations.
+- Priority scores require utility-policy calibration before operational use.

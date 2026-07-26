@@ -1,5 +1,4 @@
 asset_id,utility,street_name,distance_m,direct_intersection,screening_result,planning_priority,planning_action
-EL-0002,electric,Central Avenue,0.0,True,direct_conflict,critical,utility locate and owner coordination required before excavation
-EL-0005,electric,200 Block Street,0.0,True,direct_conflict,critical,utility locate and owner coordination required before excavation
-GM-0002,gas,Central Avenue,0.0,True,direct_conflict,critical,utility locate and owner coordination required before excavation
-GM-0005,gas,200 Block Street,0.0,True,direct_conflict,critical,utility locate and owner coordination required before excavation
+GM-0034,gas,E MAIN ST,1.0,True,direct conflict,critical,"811 locate request, owner coordination, and field verification"
+EL-0034,electric,E MAIN ST,1.0,True,direct conflict,critical,"811 locate request, owner coordination, and field verification"
+EL-0040,electric,E MAIN ST,72.3,False,nearby coordination,review,review during 30 percent design

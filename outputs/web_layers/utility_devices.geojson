@@ -1,22 +1,25 @@
 {
   "type": "FeatureCollection",
-  "name": "utility_devices",
+  "name": "modeled_utility_devices",
   "features": [
     {
       "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.9901,
-          33.953700000000005
+          -84.00715,
+          34.12002
         ]
       },
       "properties": {
         "asset_id": "WV-0001",
         "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0012",
         "status": "open",
         "operable": true,
-        "last_inspection_year": 2021
+        "last_inspection_year": 2025,
+        "data_class": "planning_grade_modeled_asset"
       }
     },
     {
@@ -24,16 +27,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.9901,
-          33.956100000000006
+          -84.00706,
+          34.11827
         ]
       },
       "properties": {
         "asset_id": "WV-0002",
         "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0013",
         "status": "open",
         "operable": true,
-        "last_inspection_year": 2026
+        "last_inspection_year": 2025,
+        "data_class": "planning_grade_modeled_asset"
       }
     },
     {
@@ -41,16 +47,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.9901,
-          33.95850000000001
+          -84.00695,
+          34.11408
         ]
       },
       "properties": {
         "asset_id": "WV-0003",
         "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0014",
         "status": "open",
         "operable": true,
-        "last_inspection_year": 2022
+        "last_inspection_year": 2024,
+        "data_class": "planning_grade_modeled_asset"
       }
     },
     {
@@ -58,16 +67,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.98689999999999,
-          33.953700000000005
+          -84.00682,
+          34.11964
         ]
       },
       "properties": {
         "asset_id": "WV-0004",
         "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0015",
         "status": "open",
         "operable": true,
-        "last_inspection_year": 2023
+        "last_inspection_year": 2020,
+        "data_class": "planning_grade_modeled_asset"
       }
     },
     {
@@ -75,16 +87,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.98689999999999,
-          33.956100000000006
+          -84.00663,
+          34.11706
         ]
       },
       "properties": {
         "asset_id": "WV-0005",
         "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0016",
         "status": "open",
         "operable": true,
-        "last_inspection_year": 2021
+        "last_inspection_year": 2025,
+        "data_class": "planning_grade_modeled_asset"
       }
     },
     {
@@ -92,16 +107,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.98689999999999,
-          33.95850000000001
+          -84.00657,
+          34.11349
         ]
       },
       "properties": {
         "asset_id": "WV-0006",
         "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0017",
         "status": "open",
-        "operable": true,
-        "last_inspection_year": 2022
+        "operable": false,
+        "last_inspection_year": 2023,
+        "data_class": "planning_grade_modeled_asset"
       }
     },
     {
@@ -109,16 +127,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.98369999999998,
-          33.953700000000005
+          -84.00654,
+          34.11558
         ]
       },
       "properties": {
         "asset_id": "WV-0007",
         "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0018",
         "status": "open",
         "operable": true,
-        "last_inspection_year": 2021
+        "last_inspection_year": 2022,
+        "data_class": "planning_grade_modeled_asset"
       }
     },
     {
@@ -126,16 +147,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.98369999999998,
-          33.956100000000006
+          -84.00653,
+          34.11982
         ]
       },
       "properties": {
         "asset_id": "WV-0008",
         "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0019",
         "status": "open",
         "operable": true,
-        "last_inspection_year": 2024
+        "last_inspection_year": 2023,
+        "data_class": "planning_grade_modeled_asset"
       }
     },
     {
@@ -143,16 +167,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.98369999999998,
-          33.95850000000001
+          -84.00652,
+          34.12471
         ]
       },
       "properties": {
         "asset_id": "WV-0009",
         "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0020",
         "status": "open",
         "operable": true,
-        "last_inspection_year": 2023
+        "last_inspection_year": 2024,
+        "data_class": "planning_grade_modeled_asset"
       }
     },
     {
@@ -160,15 +187,3139 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.98998,
-          33.95382
+          -84.00647,
+          34.12109
         ]
       },
       "properties": {
-        "asset_id": "TX-0001",
-        "asset_type": "transformer",
-        "status": "active",
-        "capacity_kva": 50
+        "asset_id": "WV-0010",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0021",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2024,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00637,
+          34.11678
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0011",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0023",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2020,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00624,
+          34.11731
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0012",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0024",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2020,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00624,
+          34.1195
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0013",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0025",
+        "status": "open",
+        "operable": false,
+        "last_inspection_year": 2021,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00612,
+          34.12068
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0014",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0027",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2025,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00611,
+          34.12009
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0015",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0028",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2026,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00611,
+          34.12516
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0016",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0029",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2023,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00599,
+          34.11506
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0017",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0030",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2021,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00598,
+          34.11245
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0018",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0031",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2020,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00585,
+          34.11901
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0019",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0032",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2026,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00581,
+          34.11977
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0020",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0033",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2023,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00569,
+          34.11194
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0021",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0034",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2022,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00541,
+          34.12176
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0022",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0035",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2022,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00538,
+          34.1193
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0023",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0036",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2024,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00535,
+          34.11629
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0024",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0037",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2020,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00516,
+          34.11101
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0025",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0039",
+        "status": "open",
+        "operable": false,
+        "last_inspection_year": 2026,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00511,
+          34.1131
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0026",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0040",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2020,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00506,
+          34.12136
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0027",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0041",
+        "status": "open",
+        "operable": false,
+        "last_inspection_year": 2025,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00504,
+          34.11805
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0028",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0042",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2023,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00493,
+          34.1146
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0029",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0043",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2024,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00481,
+          34.1147
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0030",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0045",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2023,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00475,
+          34.11225
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0031",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0046",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2022,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00475,
+          34.12094
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0032",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0047",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2025,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00466,
+          34.11547
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0033",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0048",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2020,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00466,
+          34.11763
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0034",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0049",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2023,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.0046,
+          34.10475
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0035",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0050",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2021,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.0046,
+          34.1135
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0036",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0051",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2022,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00458,
+          34.10999
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0037",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0053",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2020,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00454,
+          34.11836
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0038",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0054",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2024,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00448,
+          34.10467
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0039",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0055",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2026,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00445,
+          34.12064
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0040",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0056",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2024,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.0043,
+          34.11467
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0041",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0057",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2022,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00423,
+          34.11449
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0042",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0058",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2021,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00414,
+          34.12253
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0043",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0059",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2025,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00413,
+          34.1179
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0044",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0060",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2022,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00402,
+          34.1139
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0045",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0062",
+        "status": "open",
+        "operable": false,
+        "last_inspection_year": 2024,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00401,
+          34.12015
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0046",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0063",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2020,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00385,
+          34.1221
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0047",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0064",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2023,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00383,
+          34.12577
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0048",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0066",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2026,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00366,
+          34.1082
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0049",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0067",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2023,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00362,
+          34.10556
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0050",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0068",
+        "status": "open",
+        "operable": false,
+        "last_inspection_year": 2022,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00342,
+          34.1072
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0051",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0070",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2026,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00335,
+          34.10661
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0052",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0071",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2023,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00325,
+          34.10612
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0053",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0072",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2023,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00322,
+          34.10598
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0054",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0074",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2022,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00322,
+          34.11924
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0055",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0075",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2021,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00317,
+          34.11839
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0056",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0076",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2024,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00312,
+          34.10543
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0057",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0077",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2025,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00296,
+          34.11171
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0058",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0079",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2025,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00286,
+          34.10652
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0059",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0083",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2026,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00283,
+          34.11445
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0060",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0084",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2020,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00276,
+          34.11121
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0061",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0085",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2025,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00276,
+          34.12093
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0062",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0086",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2022,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.0027,
+          34.11863
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0063",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0087",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2021,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.0027,
+          34.12446
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0064",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0088",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2026,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00262,
+          34.11643
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0065",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0089",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2021,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00241,
+          34.12312
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0066",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0092",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2024,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00232,
+          34.10892
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0067",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0093",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2022,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00227,
+          34.10693
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0068",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0095",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2025,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00226,
+          34.11886
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0069",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0096",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2025,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00199,
+          34.12263
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0070",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0097",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2021,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.0019,
+          34.11087
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0071",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0099",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2020,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00188,
+          34.11016
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0072",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0100",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2020,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00154,
+          34.11484
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0073",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0107",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2021,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.0014,
+          34.11931
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0074",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0108",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2020,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00136,
+          34.12429
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0075",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0109",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2026,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00134,
+          34.11282
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0076",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0110",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2024,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00132,
+          34.11513
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0077",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0111",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2021,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00129,
+          34.11149
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0078",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0112",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2021,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00129,
+          34.12183
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0079",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0113",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2021,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00124,
+          34.10817
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0080",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0114",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2021,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00113,
+          34.10809
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0081",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0115",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2020,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00108,
+          34.11947
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0082",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0117",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2022,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00093,
+          34.11259
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0083",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0118",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2022,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00088,
+          34.11404
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0084",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0119",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2021,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00087,
+          34.12412
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0085",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0120",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2023,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00066,
+          34.11213
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0086",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0121",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2023,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00061,
+          34.11879
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0087",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0122",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2021,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00044,
+          34.12089
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0088",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0125",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2021,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00043,
+          34.12545
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0089",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0126",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2022,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00007,
+          34.12307
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0090",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0129",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2023,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99996,
+          34.1227
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0091",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0131",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2024,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99989,
+          34.10954
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0092",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0132",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2021,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99979,
+          34.10946
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0093",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0133",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2026,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99975,
+          34.12015
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0094",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0134",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2022,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99974,
+          34.1115
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0095",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0135",
+        "status": "open",
+        "operable": false,
+        "last_inspection_year": 2024,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99974,
+          34.11746
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0096",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0136",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2023,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99972,
+          34.1153
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0097",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0137",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2022,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99943,
+          34.12031
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0098",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0138",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2020,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99938,
+          34.11348
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0099",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0139",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2023,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99921,
+          34.12166
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0100",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0141",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2026,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9991,
+          34.11943
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0101",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0142",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2022,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99852,
+          34.116
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0102",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0144",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2025,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99851,
+          34.12077
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0103",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0145",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2020,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99844,
+          34.11282
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0104",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0146",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2020,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99824,
+          34.11988
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0105",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0147",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2026,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9982,
+          34.11816
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0106",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0148",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2021,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99743,
+          34.11207
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0107",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0151",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2021,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9974,
+          34.11941
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0108",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0152",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2021,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99731,
+          34.11199
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0109",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0153",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2020,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99722,
+          34.11933
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0110",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0154",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2021,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99719,
+          34.11675
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0111",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0155",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2023,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99707,
+          34.11656
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0112",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0156",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2021,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99672,
+          34.12064
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0113",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0158",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2020,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99669,
+          34.11282
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0114",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0159",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2022,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99645,
+          34.11247
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0115",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0160",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2024,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99634,
+          34.11297
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0116",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0162",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2024,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99622,
+          34.11995
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0117",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0163",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2021,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99618,
+          34.11229
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0118",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0164",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2022,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99611,
+          34.1128
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0119",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0165",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2020,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99595,
+          34.11357
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0120",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0167",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2025,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99586,
+          34.11207
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0121",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0168",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2025,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99586,
+          34.11538
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0122",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0169",
+        "status": "open",
+        "operable": false,
+        "last_inspection_year": 2023,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99581,
+          34.11351
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0123",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0170",
+        "status": "open",
+        "operable": false,
+        "last_inspection_year": 2026,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9958,
+          34.11545
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0124",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0171",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2025,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99571,
+          34.11787
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0125",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0172",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2021,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99566,
+          34.1239
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0126",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0174",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2022,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99563,
+          34.12511
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0127",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0175",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2024,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99552,
+          34.11238
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0128",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0176",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2024,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99507,
+          34.11854
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0129",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0179",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2022,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99505,
+          34.11429
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0130",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0180",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2023,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.995,
+          34.1242
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0131",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0181",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2020,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99484,
+          34.12147
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0132",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0183",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2021,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99474,
+          34.1148
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0133",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0184",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2024,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99465,
+          34.11489
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0134",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0185",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2026,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99463,
+          34.11474
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0135",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0186",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2020,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99454,
+          34.11483
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0136",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0187",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2026,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99433,
+          34.12197
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0137",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0190",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2026,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99432,
+          34.11457
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0138",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0191",
+        "status": "open",
+        "operable": false,
+        "last_inspection_year": 2025,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99432,
+          34.12324
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0139",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0192",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2026,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.994,
+          34.11839
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0140",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0194",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2021,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99374,
+          34.12481
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0141",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0197",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2023,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99365,
+          34.12227
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0142",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0198",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2021,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99324,
+          34.11364
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0143",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0202",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2021,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99321,
+          34.11763
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0144",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0203",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2024,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99307,
+          34.11384
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0145",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0204",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2026,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99306,
+          34.1238
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0146",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0205",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2022,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99298,
+          34.11395
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0147",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0207",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2023,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99259,
+          34.11699
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0148",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0212",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2024,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99208,
+          34.12241
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0149",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0216",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2020,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99189,
+          34.1046
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0150",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0217",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2025,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99081,
+          34.10538
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0151",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0220",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2024,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99007,
+          34.1061
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0152",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0222",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2021,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99006,
+          34.11183
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0153",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0223",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2024,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.98994,
+          34.1119
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0154",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0224",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2020,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.98922,
+          34.1218
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0155",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0226",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2026,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.98912,
+          34.12188
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0156",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0227",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2025,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.98884,
+          34.10563
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0157",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0228",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2025,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9884,
+          34.12127
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0158",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0229",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2020,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9883,
+          34.12121
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0159",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0230",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2022,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9883,
+          34.12136
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0160",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0231",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2020,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.98818,
+          34.1213
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0161",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0232",
+        "status": "open",
+        "operable": false,
+        "last_inspection_year": 2021,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.98816,
+          34.10892
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0162",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0233",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2025,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.98806,
+          34.11042
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0163",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0234",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2022,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.98796,
+          34.11053
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0164",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0235",
+        "status": "open",
+        "operable": false,
+        "last_inspection_year": 2023,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.98767,
+          34.10743
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0165",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0237",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2023,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.98686,
+          34.10663
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0166",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0238",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2023,
+        "data_class": "planning_grade_modeled_asset"
       }
     },
     {
@@ -177,14 +3328,18 @@
         "type": "Point",
         "coordinates": [
           -83.98678,
-          33.95622
+          34.10459
         ]
       },
       "properties": {
-        "asset_id": "TX-0002",
-        "asset_type": "transformer",
-        "status": "active",
-        "capacity_kva": 75
+        "asset_id": "WV-0167",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0239",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2025,
+        "data_class": "planning_grade_modeled_asset"
       }
     },
     {
@@ -192,15 +3347,564 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.98357999999999,
-          33.95862
+          -83.98641,
+          34.12333
         ]
       },
       "properties": {
-        "asset_id": "TX-0003",
+        "asset_id": "WV-0168",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0241",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2020,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.98639,
+          34.10926
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0169",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0242",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2023,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.98631,
+          34.10934
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0170",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0243",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2024,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.98626,
+          34.12327
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0171",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0244",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2026,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.98503,
+          34.10708
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0172",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0247",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2026,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.98449,
+          34.12247
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0173",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0248",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2022,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.98383,
+          34.10757
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0174",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0251",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2026,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.98377,
+          34.10769
+        ]
+      },
+      "properties": {
+        "asset_id": "WV-0175",
+        "asset_type": "water_valve",
+        "utility": "water",
+        "node_id": "WN-0252",
+        "status": "open",
+        "operable": true,
+        "last_inspection_year": 2023,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00628682515969,
+          34.11292880034466
+        ]
+      },
+      "properties": {
+        "asset_id": "GV-001",
+        "asset_type": "gas_valve",
+        "utility": "gas",
+        "status": "open",
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99529346158792,
+          34.115061227823006
+        ]
+      },
+      "properties": {
+        "asset_id": "GV-002",
+        "asset_type": "gas_valve",
+        "utility": "gas",
+        "status": "open",
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99523183279193,
+          34.115133771762835
+        ]
+      },
+      "properties": {
+        "asset_id": "GV-003",
+        "asset_type": "gas_valve",
+        "utility": "gas",
+        "status": "open",
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00728731742012,
+          34.11931380135752
+        ]
+      },
+      "properties": {
+        "asset_id": "GV-004",
+        "asset_type": "gas_valve",
+        "utility": "gas",
+        "status": "open",
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99864792704022,
+          34.118763055581645
+        ]
+      },
+      "properties": {
+        "asset_id": "GV-005",
+        "asset_type": "gas_valve",
+        "utility": "gas",
+        "status": "open",
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00404676250518,
+          34.10507970509583
+        ]
+      },
+      "properties": {
+        "asset_id": "GV-006",
+        "asset_type": "gas_valve",
+        "utility": "gas",
+        "status": "open",
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.98634949999999,
+          34.109265
+        ]
+      },
+      "properties": {
+        "asset_id": "GV-007",
+        "asset_type": "gas_valve",
+        "utility": "gas",
+        "status": "open",
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9850687343609,
+          34.108450936476515
+        ]
+      },
+      "properties": {
+        "asset_id": "GV-008",
+        "asset_type": "gas_valve",
+        "utility": "gas",
+        "status": "open",
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00313098570312,
+          34.10642686285417
+        ]
+      },
+      "properties": {
+        "asset_id": "GV-009",
+        "asset_type": "gas_valve",
+        "utility": "gas",
+        "status": "open",
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00628682516222,
+          34.11299880034899
+        ]
+      },
+      "properties": {
+        "asset_id": "TX-001",
         "asset_type": "transformer",
+        "utility": "electric",
         "status": "active",
-        "capacity_kva": 50
+        "capacity_kva": 75,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99855126812797,
+          34.11076368912233
+        ]
+      },
+      "properties": {
+        "asset_id": "TX-002",
+        "asset_type": "transformer",
+        "utility": "electric",
+        "status": "active",
+        "capacity_kva": 150,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.98286687612695,
+          34.10726812384738
+        ]
+      },
+      "properties": {
+        "asset_id": "TX-003",
+        "asset_type": "transformer",
+        "utility": "electric",
+        "status": "active",
+        "capacity_kva": 225,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99523183279479,
+          34.11520377176423
+        ]
+      },
+      "properties": {
+        "asset_id": "TX-004",
+        "asset_type": "transformer",
+        "utility": "electric",
+        "status": "active",
+        "capacity_kva": 300,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.004539,
+          34.1047445
+        ]
+      },
+      "properties": {
+        "asset_id": "TX-005",
+        "asset_type": "transformer",
+        "utility": "electric",
+        "status": "active",
+        "capacity_kva": 75,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00010038204717,
+          34.120556007824774
+        ]
+      },
+      "properties": {
+        "asset_id": "TX-006",
+        "asset_type": "transformer",
+        "utility": "electric",
+        "status": "active",
+        "capacity_kva": 75,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99864792703931,
+          34.11883305558036
+        ]
+      },
+      "properties": {
+        "asset_id": "TX-007",
+        "asset_type": "transformer",
+        "utility": "electric",
+        "status": "active",
+        "capacity_kva": 150,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9883485,
+          34.121351000000004
+        ]
+      },
+      "properties": {
+        "asset_id": "TX-008",
+        "asset_type": "transformer",
+        "utility": "electric",
+        "status": "active",
+        "capacity_kva": 75,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99534123080268,
+          34.114223481606864
+        ]
+      },
+      "properties": {
+        "asset_id": "TX-009",
+        "asset_type": "transformer",
+        "utility": "electric",
+        "status": "active",
+        "capacity_kva": 225,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.98634949999999,
+          34.109335
+        ]
+      },
+      "properties": {
+        "asset_id": "TX-010",
+        "asset_type": "transformer",
+        "utility": "electric",
+        "status": "active",
+        "capacity_kva": 150,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00674802188936,
+          34.113826372344185
+        ]
+      },
+      "properties": {
+        "asset_id": "TX-011",
+        "asset_type": "transformer",
+        "utility": "electric",
+        "status": "active",
+        "capacity_kva": 75,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99582950000001,
+          34.115452000000005
+        ]
+      },
+      "properties": {
+        "asset_id": "TX-012",
+        "asset_type": "transformer",
+        "utility": "electric",
+        "status": "active",
+        "capacity_kva": 300,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.00313098573645,
+          34.106496862863054
+        ]
+      },
+      "properties": {
+        "asset_id": "TX-013",
+        "asset_type": "transformer",
+        "utility": "electric",
+        "status": "active",
+        "capacity_kva": 150,
+        "data_class": "planning_grade_modeled_asset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99484100000001,
+          34.1145525
+        ]
+      },
+      "properties": {
+        "asset_id": "TX-014",
+        "asset_type": "transformer",
+        "utility": "electric",
+        "status": "active",
+        "capacity_kva": 150,
+        "data_class": "planning_grade_modeled_asset"
       }
     }
   ]

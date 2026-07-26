@@ -9,33 +9,36 @@
         "coordinates": [
           [
             [
-              -83.98745,
-              33.955650000000006
+              -84.00110052425816,
+              34.12454817917374
             ],
             [
-              -83.98655,
-              33.955650000000006
+              -84.00018899344676,
+              34.12454817917374
             ],
             [
-              -83.98655,
-              33.95635
+              -84.00018899344676,
+              34.12501859712199
             ],
             [
-              -83.98745,
-              33.95635
+              -84.00110052425816,
+              34.12501859712199
             ],
             [
-              -83.98745,
-              33.955650000000006
+              -84.00110052425816,
+              34.12454817917374
             ]
           ]
         ]
       },
       "properties": {
-        "asset_id": "EX-0001",
-        "work_type": "water_main_repair",
-        "status": "proposed",
-        "priority": "high"
+        "project_id": "CIP-2027-014",
+        "project_name": "E Main St water-main rehabilitation",
+        "work_type": "modeled water-main rehabilitation",
+        "status": "concept planning",
+        "street_name": "E MAIN ST",
+        "failed_edge_id": "WE-0116",
+        "data_class": "analyst_defined_modeled_scenario"
       }
     }
   ]

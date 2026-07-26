@@ -1,0 +1,20 @@
+layer,check,passed,detail
+roads,minimum feature count,True,350 features; expected at least 200
+roads,geometry type,True,LineString
+roads,WGS84 coordinate range,True,all coordinates fall within longitude/latitude bounds
+roads,normalized identifiers are unique,True,350 unique IDs
+parcels,minimum feature count,True,1367 features; expected at least 500
+parcels,geometry type,True,"MultiPolygon, Polygon"
+parcels,WGS84 coordinate range,True,all coordinates fall within longitude/latitude bounds
+parcels,normalized identifiers are unique,True,1367 unique IDs
+city_boundary,minimum feature count,True,1 features; expected at least 1
+city_boundary,geometry type,True,MultiPolygon
+city_boundary,WGS84 coordinate range,True,all coordinates fall within longitude/latitude bounds
+flood_zones,minimum feature count,True,21 features; expected at least 1
+flood_zones,geometry type,True,Polygon
+flood_zones,WGS84 coordinate range,True,all coordinates fall within longitude/latitude bounds
+streams,minimum feature count,True,151 features; expected at least 1
+streams,geometry type,True,LineString
+streams,WGS84 coordinate range,True,all coordinates fall within longitude/latitude bounds
+parcels,"no owner, mailing, address, or tax-value fields retained",True,privacy-sensitive source attributes were excluded
+all,all data-quality checks pass,True,portfolio release gate
