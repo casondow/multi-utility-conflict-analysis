@@ -1,2 +1,2 @@
-failed_edge,parent_asset_id,source_node,closure_node_ids,closure_valve_ids,affected_edge_count,affected_customer_count,critical_facilities
-WE-0018,WM-0005,WN-0020,WN-0010|WN-0011,WV-0002|WV-0005,2,31,community_clinic
+project_id,failed_edge_id,street_name,recommended_closure_valves,estimated_connections_affected,critical_services_affected,modeled_edges_isolated
+CIP-2027-014,WE-0116,E MAIN ST,"WV-0085, WV-0089",10,0,1

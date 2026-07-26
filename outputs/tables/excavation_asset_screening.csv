@@ -1,13 +1,211 @@
 asset_id,utility,street_name,distance_m,direct_intersection,screening_result,planning_priority,planning_action
-EL-0002,electric,Central Avenue,0.0,True,direct_conflict,critical,utility locate and owner coordination required before excavation
-EL-0005,electric,200 Block Street,0.0,True,direct_conflict,critical,utility locate and owner coordination required before excavation
-GM-0002,gas,Central Avenue,0.0,True,direct_conflict,critical,utility locate and owner coordination required before excavation
-GM-0005,gas,200 Block Street,0.0,True,direct_conflict,critical,utility locate and owner coordination required before excavation
-EL-0004,electric,100 Block Street,202.3,False,outside_screening_distance,routine,retain for map context
-GM-0006,gas,300 Block Street,215.6,False,outside_screening_distance,routine,retain for map context
-EL-0001,electric,Oak Avenue,233.6,False,outside_screening_distance,routine,retain for map context
-GM-0004,gas,100 Block Street,237.7,False,outside_screening_distance,routine,retain for map context
-GM-0003,gas,Pine Avenue,244.7,False,outside_screening_distance,routine,retain for map context
-EL-0006,electric,300 Block Street,250.9,False,outside_screening_distance,routine,retain for map context
-GM-0001,gas,Oak Avenue,263.2,False,outside_screening_distance,routine,retain for map context
-EL-0003,electric,Pine Avenue,274.2,False,outside_screening_distance,routine,retain for map context
+GM-0001,gas,S LEE ST,1366.5,False,outside screening distance,routine,retain in utility coordination register
+GM-0002,gas,BUFORD HWY,1239.4,False,outside screening distance,routine,retain in utility coordination register
+GM-0003,gas,E MAIN ST,572.1,False,outside screening distance,routine,retain in utility coordination register
+GM-0004,gas,ACCESS BH4 RD,1316.2,False,outside screening distance,routine,retain in utility coordination register
+GM-0005,gas,ACCESS BH3 RD,1689.7,False,outside screening distance,routine,retain in utility coordination register
+GM-0006,gas,S LEE ST,1453.4,False,outside screening distance,routine,retain in utility coordination register
+GM-0007,gas,BUFORD HWY,1135.4,False,outside screening distance,routine,retain in utility coordination register
+GM-0008,gas,NEW ST,1104.3,False,outside screening distance,routine,retain in utility coordination register
+GM-0009,gas,BUFORD HWY,1450.8,False,outside screening distance,routine,retain in utility coordination register
+GM-0010,gas,HAMILTON MILL RD,1393.9,False,outside screening distance,routine,retain in utility coordination register
+GM-0011,gas,BUFORD HWY,1983.1,False,outside screening distance,routine,retain in utility coordination register
+GM-0012,gas,I985S,2644.7,False,outside screening distance,routine,retain in utility coordination register
+GM-0013,gas,S HILL ST,1132.9,False,outside screening distance,routine,retain in utility coordination register
+GM-0014,gas,THOMPSON MILL RD,1322.5,False,outside screening distance,routine,retain in utility coordination register
+GM-0015,gas,HAMILTON MILL RD,1228.6,False,outside screening distance,routine,retain in utility coordination register
+GM-0016,gas,BUFORD HWY,1316.2,False,outside screening distance,routine,retain in utility coordination register
+GM-0017,gas,HAMILTON MILL RD,2456.3,False,outside screening distance,routine,retain in utility coordination register
+GM-0018,gas,HAMILTON MILL RD,1233.5,False,outside screening distance,routine,retain in utility coordination register
+GM-0019,gas,BUFORD HWY,1849.4,False,outside screening distance,routine,retain in utility coordination register
+GM-0020,gas,BUFORD HWY,2255.1,False,outside screening distance,routine,retain in utility coordination register
+GM-0021,gas,S HILL ST,946.7,False,outside screening distance,routine,retain in utility coordination register
+GM-0022,gas,ROBERT BELL PKWY,1110.1,False,outside screening distance,routine,retain in utility coordination register
+GM-0023,gas,S LEE ST,1498.0,False,outside screening distance,routine,retain in utility coordination register
+GM-0024,gas,HAMILTON MILL RD,1968.9,False,outside screening distance,routine,retain in utility coordination register
+GM-0025,gas,S HILL ST,1127.1,False,outside screening distance,routine,retain in utility coordination register
+GM-0026,gas,OLD HAMILTON MILL RD,2449.7,False,outside screening distance,routine,retain in utility coordination register
+GM-0027,gas,BUFORD HWY,1228.6,False,outside screening distance,routine,retain in utility coordination register
+GM-0028,gas,BUFORD HWY,1139.6,False,outside screening distance,routine,retain in utility coordination register
+GM-0029,gas,BUFORD HWY,1841.2,False,outside screening distance,routine,retain in utility coordination register
+GM-0030,gas,BUFORD HWY,1376.0,False,outside screening distance,routine,retain in utility coordination register
+GM-0031,gas,HAMILTON MILL RD,2164.2,False,outside screening distance,routine,retain in utility coordination register
+GM-0032,gas,BUFORD HWY,1689.7,False,outside screening distance,routine,retain in utility coordination register
+GM-0033,gas,HUNTINGTON PL,2248.2,False,outside screening distance,routine,retain in utility coordination register
+GM-0034,gas,E MAIN ST,1.0,True,direct conflict,critical,"811 locate request, owner coordination, and field verification"
+GM-0035,gas,S HILL ST,970.6,False,outside screening distance,routine,retain in utility coordination register
+GM-0036,gas,THOMPSON MILL RD,1510.7,False,outside screening distance,routine,retain in utility coordination register
+GM-0037,gas,W MAIN ST,806.7,False,outside screening distance,routine,retain in utility coordination register
+GM-0038,gas,S HILL ST,522.4,False,outside screening distance,routine,retain in utility coordination register
+GM-0039,gas,S LEE ST,2081.2,False,outside screening distance,routine,retain in utility coordination register
+GM-0040,gas,E MAIN ST,79.7,False,outside screening distance,routine,retain in utility coordination register
+GM-0041,gas,S HILL ST,434.1,False,outside screening distance,routine,retain in utility coordination register
+GM-0042,gas,S LEE ST,2028.0,False,outside screening distance,routine,retain in utility coordination register
+GM-0043,gas,S LEE ST,1270.9,False,outside screening distance,routine,retain in utility coordination register
+GM-0044,gas,BUFORD HWY,2095.3,False,outside screening distance,routine,retain in utility coordination register
+GM-0045,gas,HAMILTON MILL RD,1965.1,False,outside screening distance,routine,retain in utility coordination register
+GM-0046,gas,BUFORD HWY,1322.5,False,outside screening distance,routine,retain in utility coordination register
+GM-0047,gas,HAMILTON MILL RD,1442.7,False,outside screening distance,routine,retain in utility coordination register
+GM-0048,gas,S LEE ST,2095.3,False,outside screening distance,routine,retain in utility coordination register
+GM-0049,gas,S HILL ST,612.2,False,outside screening distance,routine,retain in utility coordination register
+GM-0050,gas,E MAIN ST,272.0,False,outside screening distance,routine,retain in utility coordination register
+GM-0051,gas,I985N,2668.6,False,outside screening distance,routine,retain in utility coordination register
+GM-0052,gas,BUFORD HWY,2137.6,False,outside screening distance,routine,retain in utility coordination register
+GM-0053,gas,BUFORD HWY,1122.1,False,outside screening distance,routine,retain in utility coordination register
+GM-0054,gas,OLD HAMILTON MILL RD,1965.1,False,outside screening distance,routine,retain in utility coordination register
+GM-0055,gas,HAMILTON MILL RD,1399.8,False,outside screening distance,routine,retain in utility coordination register
+GM-0056,gas,W MAIN ST,774.3,False,outside screening distance,routine,retain in utility coordination register
+GM-0057,gas,BUFORD HWY,1195.0,False,outside screening distance,routine,retain in utility coordination register
+GM-0058,gas,BUFORD HWY,1336.7,False,outside screening distance,routine,retain in utility coordination register
+GM-0059,gas,S LEE ST,1679.1,False,outside screening distance,routine,retain in utility coordination register
+GM-0060,gas,BUFORD HWY,1699.2,False,outside screening distance,routine,retain in utility coordination register
+GM-0061,gas,BUFORD HWY,2146.1,False,outside screening distance,routine,retain in utility coordination register
+GM-0062,gas,HAMILTON MILL RD,1735.4,False,outside screening distance,routine,retain in utility coordination register
+GM-0063,gas,ROBERT BELL PKWY,1195.0,False,outside screening distance,routine,retain in utility coordination register
+GM-0064,gas,HAMILTON MILL RD,2449.7,False,outside screening distance,routine,retain in utility coordination register
+GM-0065,gas,BUFORD HWY,1233.5,False,outside screening distance,routine,retain in utility coordination register
+GM-0066,gas,HAMILTON MILL RD,1446.2,False,outside screening distance,routine,retain in utility coordination register
+GM-0067,gas,S LEE ST,1964.0,False,outside screening distance,routine,retain in utility coordination register
+GM-0068,gas,BUFORD HWY,1165.9,False,outside screening distance,routine,retain in utility coordination register
+GM-0069,gas,BUFORD HWY,2248.2,False,outside screening distance,routine,retain in utility coordination register
+GM-0070,gas,BUFORD HWY,1272.6,False,outside screening distance,routine,retain in utility coordination register
+GM-0071,gas,S HILL ST,335.2,False,outside screening distance,routine,retain in utility coordination register
+GM-0072,gas,S LEE ST,1581.9,False,outside screening distance,routine,retain in utility coordination register
+GM-0073,gas,MILL CENTER PKWY,2161.6,False,outside screening distance,routine,retain in utility coordination register
+GM-0074,gas,HAMILTON MILL RD,1239.4,False,outside screening distance,routine,retain in utility coordination register
+GM-0075,gas,E MAIN ST,726.4,False,outside screening distance,routine,retain in utility coordination register
+GM-0076,gas,ROBERT BELL PKWY,764.4,False,outside screening distance,routine,retain in utility coordination register
+GM-0077,gas,BUFORD HWY,2081.2,False,outside screening distance,routine,retain in utility coordination register
+GM-0078,gas,S HILL ST,272.0,False,outside screening distance,routine,retain in utility coordination register
+GM-0079,gas,UNNAMED RD,1735.4,False,outside screening distance,routine,retain in utility coordination register
+GM-0080,gas,ROBERT BELL PKWY,1199.9,False,outside screening distance,routine,retain in utility coordination register
+GM-0081,gas,S LEE ST,1321.2,False,outside screening distance,routine,retain in utility coordination register
+GM-0082,gas,E MAIN ST,370.0,False,outside screening distance,routine,retain in utility coordination register
+GM-0083,gas,BUFORD HWY,1440.0,False,outside screening distance,routine,retain in utility coordination register
+GM-0084,gas,S HILL ST,970.6,False,outside screening distance,routine,retain in utility coordination register
+GM-0085,gas,HAMILTON MILL RD,2161.6,False,outside screening distance,routine,retain in utility coordination register
+GM-0086,gas,ROBERT BELL PKWY,1104.3,False,outside screening distance,routine,retain in utility coordination register
+GM-0087,gas,S HILL ST,769.5,False,outside screening distance,routine,retain in utility coordination register
+GM-0088,gas,BUFORD HWY,1212.5,False,outside screening distance,routine,retain in utility coordination register
+GM-0089,gas,S HILL ST,1127.1,False,outside screening distance,routine,retain in utility coordination register
+GM-0090,gas,S LEE ST,2155.7,False,outside screening distance,routine,retain in utility coordination register
+GM-0091,gas,BUFORD HWY,1199.9,False,outside screening distance,routine,retain in utility coordination register
+GM-0092,gas,BUFORD HWY,1205.3,False,outside screening distance,routine,retain in utility coordination register
+GM-0093,gas,BUFORD HWY,2033.2,False,outside screening distance,routine,retain in utility coordination register
+GM-0094,gas,UNNAMED RD,1393.9,False,outside screening distance,routine,retain in utility coordination register
+GM-0095,gas,HAMILTON MILL RD,1273.7,False,outside screening distance,routine,retain in utility coordination register
+GM-0096,gas,S LEE ST,1857.5,False,outside screening distance,routine,retain in utility coordination register
+GM-0097,gas,BUFORD HWY,2028.0,False,outside screening distance,routine,retain in utility coordination register
+GM-0098,gas,THOMPSON MILL RD,1336.7,False,outside screening distance,routine,retain in utility coordination register
+GM-0099,gas,HAMILTON MILL RD,1735.4,False,outside screening distance,routine,retain in utility coordination register
+GM-0100,gas,BUFORD HWY,1368.0,False,outside screening distance,routine,retain in utility coordination register
+GM-0101,gas,ROBERT BELL PKWY,751.3,False,outside screening distance,routine,retain in utility coordination register
+GM-0102,gas,BUFORD HWY,1327.3,False,outside screening distance,routine,retain in utility coordination register
+GM-0103,gas,BUFORD HWY,1258.0,False,outside screening distance,routine,retain in utility coordination register
+GM-0104,gas,HAMILTON MILL RD,1244.0,False,outside screening distance,routine,retain in utility coordination register
+GM-0105,gas,BUFORD HWY,1244.0,False,outside screening distance,routine,retain in utility coordination register
+EL-0001,electric,S LEE ST,1359.4,False,outside screening distance,routine,retain in utility coordination register
+EL-0002,electric,BUFORD HWY,1232.5,False,outside screening distance,routine,retain in utility coordination register
+EL-0003,electric,E MAIN ST,566.3,False,outside screening distance,routine,retain in utility coordination register
+EL-0004,electric,ACCESS BH4 RD,1308.9,False,outside screening distance,routine,retain in utility coordination register
+EL-0005,electric,ACCESS BH3 RD,1682.0,False,outside screening distance,routine,retain in utility coordination register
+EL-0006,electric,S LEE ST,1446.1,False,outside screening distance,routine,retain in utility coordination register
+EL-0007,electric,BUFORD HWY,1130.5,False,outside screening distance,routine,retain in utility coordination register
+EL-0008,electric,NEW ST,1102.0,False,outside screening distance,routine,retain in utility coordination register
+EL-0009,electric,BUFORD HWY,1443.2,False,outside screening distance,routine,retain in utility coordination register
+EL-0010,electric,HAMILTON MILL RD,1387.3,False,outside screening distance,routine,retain in utility coordination register
+EL-0011,electric,BUFORD HWY,1975.4,False,outside screening distance,routine,retain in utility coordination register
+EL-0012,electric,I985S,2639.0,False,outside screening distance,routine,retain in utility coordination register
+EL-0013,electric,S HILL ST,1125.8,False,outside screening distance,routine,retain in utility coordination register
+EL-0014,electric,THOMPSON MILL RD,1321.6,False,outside screening distance,routine,retain in utility coordination register
+EL-0015,electric,HAMILTON MILL RD,1221.7,False,outside screening distance,routine,retain in utility coordination register
+EL-0016,electric,BUFORD HWY,1308.9,False,outside screening distance,routine,retain in utility coordination register
+EL-0017,electric,HAMILTON MILL RD,2450.3,False,outside screening distance,routine,retain in utility coordination register
+EL-0018,electric,HAMILTON MILL RD,1226.6,False,outside screening distance,routine,retain in utility coordination register
+EL-0019,electric,BUFORD HWY,1841.6,False,outside screening distance,routine,retain in utility coordination register
+EL-0020,electric,BUFORD HWY,2247.4,False,outside screening distance,routine,retain in utility coordination register
+EL-0021,electric,S HILL ST,939.4,False,outside screening distance,routine,retain in utility coordination register
+EL-0022,electric,ROBERT BELL PKWY,1107.8,False,outside screening distance,routine,retain in utility coordination register
+EL-0023,electric,S LEE ST,1490.6,False,outside screening distance,routine,retain in utility coordination register
+EL-0024,electric,HAMILTON MILL RD,1962.7,False,outside screening distance,routine,retain in utility coordination register
+EL-0025,electric,S HILL ST,1120.0,False,outside screening distance,routine,retain in utility coordination register
+EL-0026,electric,OLD HAMILTON MILL RD,2443.7,False,outside screening distance,routine,retain in utility coordination register
+EL-0027,electric,BUFORD HWY,1221.7,False,outside screening distance,routine,retain in utility coordination register
+EL-0028,electric,BUFORD HWY,1133.7,False,outside screening distance,routine,retain in utility coordination register
+EL-0029,electric,BUFORD HWY,1833.5,False,outside screening distance,routine,retain in utility coordination register
+EL-0030,electric,BUFORD HWY,1368.5,False,outside screening distance,routine,retain in utility coordination register
+EL-0031,electric,HAMILTON MILL RD,2158.0,False,outside screening distance,routine,retain in utility coordination register
+EL-0032,electric,BUFORD HWY,1682.0,False,outside screening distance,routine,retain in utility coordination register
+EL-0033,electric,HUNTINGTON PL,2240.5,False,outside screening distance,routine,retain in utility coordination register
+EL-0034,electric,E MAIN ST,1.0,True,direct conflict,critical,"811 locate request, owner coordination, and field verification"
+EL-0035,electric,S HILL ST,963.3,False,outside screening distance,routine,retain in utility coordination register
+EL-0036,electric,THOMPSON MILL RD,1509.4,False,outside screening distance,routine,retain in utility coordination register
+EL-0037,electric,W MAIN ST,801.2,False,outside screening distance,routine,retain in utility coordination register
+EL-0038,electric,S HILL ST,514.7,False,outside screening distance,routine,retain in utility coordination register
+EL-0039,electric,S LEE ST,2073.5,False,outside screening distance,routine,retain in utility coordination register
+EL-0040,electric,E MAIN ST,72.3,False,nearby coordination,review,review during 30 percent design
+EL-0041,electric,S HILL ST,426.4,False,outside screening distance,routine,retain in utility coordination register
+EL-0042,electric,S LEE ST,2020.3,False,outside screening distance,routine,retain in utility coordination register
+EL-0043,electric,S LEE ST,1264.3,False,outside screening distance,routine,retain in utility coordination register
+EL-0044,electric,BUFORD HWY,2087.7,False,outside screening distance,routine,retain in utility coordination register
+EL-0045,electric,HAMILTON MILL RD,1958.9,False,outside screening distance,routine,retain in utility coordination register
+EL-0046,electric,BUFORD HWY,1321.6,False,outside screening distance,routine,retain in utility coordination register
+EL-0047,electric,HAMILTON MILL RD,1436.1,False,outside screening distance,routine,retain in utility coordination register
+EL-0048,electric,S LEE ST,2087.7,False,outside screening distance,routine,retain in utility coordination register
+EL-0049,electric,S HILL ST,604.7,False,outside screening distance,routine,retain in utility coordination register
+EL-0050,electric,E MAIN ST,265.1,False,outside screening distance,routine,retain in utility coordination register
+EL-0051,electric,I985N,2662.9,False,outside screening distance,routine,retain in utility coordination register
+EL-0052,electric,BUFORD HWY,2129.9,False,outside screening distance,routine,retain in utility coordination register
+EL-0053,electric,BUFORD HWY,1117.2,False,outside screening distance,routine,retain in utility coordination register
+EL-0054,electric,OLD HAMILTON MILL RD,1958.9,False,outside screening distance,routine,retain in utility coordination register
+EL-0055,electric,HAMILTON MILL RD,1393.1,False,outside screening distance,routine,retain in utility coordination register
+EL-0056,electric,W MAIN ST,768.8,False,outside screening distance,routine,retain in utility coordination register
+EL-0057,electric,BUFORD HWY,1192.5,False,outside screening distance,routine,retain in utility coordination register
+EL-0058,electric,BUFORD HWY,1335.7,False,outside screening distance,routine,retain in utility coordination register
+EL-0059,electric,S LEE ST,1671.5,False,outside screening distance,routine,retain in utility coordination register
+EL-0060,electric,BUFORD HWY,1691.5,False,outside screening distance,routine,retain in utility coordination register
+EL-0061,electric,BUFORD HWY,2138.4,False,outside screening distance,routine,retain in utility coordination register
+EL-0062,electric,HAMILTON MILL RD,1729.0,False,outside screening distance,routine,retain in utility coordination register
+EL-0063,electric,ROBERT BELL PKWY,1192.5,False,outside screening distance,routine,retain in utility coordination register
+EL-0064,electric,HAMILTON MILL RD,2443.7,False,outside screening distance,routine,retain in utility coordination register
+EL-0065,electric,BUFORD HWY,1226.6,False,outside screening distance,routine,retain in utility coordination register
+EL-0066,electric,HAMILTON MILL RD,1439.5,False,outside screening distance,routine,retain in utility coordination register
+EL-0067,electric,S LEE ST,1956.3,False,outside screening distance,routine,retain in utility coordination register
+EL-0068,electric,BUFORD HWY,1159.6,False,outside screening distance,routine,retain in utility coordination register
+EL-0069,electric,BUFORD HWY,2240.5,False,outside screening distance,routine,retain in utility coordination register
+EL-0070,electric,BUFORD HWY,1265.5,False,outside screening distance,routine,retain in utility coordination register
+EL-0071,electric,S HILL ST,327.6,False,outside screening distance,routine,retain in utility coordination register
+EL-0072,electric,S LEE ST,1574.4,False,outside screening distance,routine,retain in utility coordination register
+EL-0073,electric,MILL CENTER PKWY,2155.5,False,outside screening distance,routine,retain in utility coordination register
+EL-0074,electric,HAMILTON MILL RD,1232.5,False,outside screening distance,routine,retain in utility coordination register
+EL-0075,electric,E MAIN ST,720.8,False,outside screening distance,routine,retain in utility coordination register
+EL-0076,electric,ROBERT BELL PKWY,766.7,False,outside screening distance,routine,retain in utility coordination register
+EL-0077,electric,BUFORD HWY,2073.5,False,outside screening distance,routine,retain in utility coordination register
+EL-0078,electric,S HILL ST,265.1,False,outside screening distance,routine,retain in utility coordination register
+EL-0079,electric,UNNAMED RD,1729.0,False,outside screening distance,routine,retain in utility coordination register
+EL-0080,electric,ROBERT BELL PKWY,1197.5,False,outside screening distance,routine,retain in utility coordination register
+EL-0081,electric,S LEE ST,1314.3,False,outside screening distance,routine,retain in utility coordination register
+EL-0082,electric,E MAIN ST,363.6,False,outside screening distance,routine,retain in utility coordination register
+EL-0083,electric,BUFORD HWY,1432.4,False,outside screening distance,routine,retain in utility coordination register
+EL-0084,electric,S HILL ST,963.3,False,outside screening distance,routine,retain in utility coordination register
+EL-0085,electric,HAMILTON MILL RD,2155.5,False,outside screening distance,routine,retain in utility coordination register
+EL-0086,electric,ROBERT BELL PKWY,1102.0,False,outside screening distance,routine,retain in utility coordination register
+EL-0087,electric,S HILL ST,762.1,False,outside screening distance,routine,retain in utility coordination register
+EL-0088,electric,BUFORD HWY,1210.0,False,outside screening distance,routine,retain in utility coordination register
+EL-0089,electric,S HILL ST,1120.0,False,outside screening distance,routine,retain in utility coordination register
+EL-0090,electric,S LEE ST,2148.0,False,outside screening distance,routine,retain in utility coordination register
+EL-0091,electric,BUFORD HWY,1197.5,False,outside screening distance,routine,retain in utility coordination register
+EL-0092,electric,BUFORD HWY,1202.8,False,outside screening distance,routine,retain in utility coordination register
+EL-0093,electric,BUFORD HWY,2025.5,False,outside screening distance,routine,retain in utility coordination register
+EL-0094,electric,UNNAMED RD,1387.3,False,outside screening distance,routine,retain in utility coordination register
+EL-0095,electric,HAMILTON MILL RD,1266.9,False,outside screening distance,routine,retain in utility coordination register
+EL-0096,electric,S LEE ST,1849.8,False,outside screening distance,routine,retain in utility coordination register
+EL-0097,electric,BUFORD HWY,2020.3,False,outside screening distance,routine,retain in utility coordination register
+EL-0098,electric,THOMPSON MILL RD,1335.7,False,outside screening distance,routine,retain in utility coordination register
+EL-0099,electric,HAMILTON MILL RD,1729.0,False,outside screening distance,routine,retain in utility coordination register
+EL-0100,electric,BUFORD HWY,1360.6,False,outside screening distance,routine,retain in utility coordination register
+EL-0101,electric,ROBERT BELL PKWY,753.5,False,outside screening distance,routine,retain in utility coordination register
+EL-0102,electric,BUFORD HWY,1320.0,False,outside screening distance,routine,retain in utility coordination register
+EL-0103,electric,BUFORD HWY,1251.0,False,outside screening distance,routine,retain in utility coordination register
+EL-0104,electric,HAMILTON MILL RD,1237.1,False,outside screening distance,routine,retain in utility coordination register
+EL-0105,electric,BUFORD HWY,1237.1,False,outside screening distance,routine,retain in utility coordination register

@@ -1,0 +1,6 @@
+layer,feature_count,geometry_types,source_class
+roads,350,LineString,authoritative public reference
+parcels,1367,"MultiPolygon, Polygon",authoritative public reference
+city_boundary,1,MultiPolygon,authoritative public reference
+flood_zones,21,Polygon,authoritative public reference
+streams,151,LineString,authoritative public reference

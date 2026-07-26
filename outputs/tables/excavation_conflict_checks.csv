@@ -1,7 +1,5 @@
-check,passed
-all gas and electric assets were evaluated,True
-all calculated distances are nonnegative,True
-four direct conflicts were identified,True
-two gas conflicts were identified,True
-two electric conflicts were identified,True
-every screened asset has a planning action,True
+check,passed,detail
+all modeled gas and electric assets evaluated,True,210 assets
+screening distances are nonnegative,True,all results valid
+work area produces cross-utility conflicts,True,1 gas; 1 electric
+environmental context evaluated,True,nearest mapped stream 250.9 m

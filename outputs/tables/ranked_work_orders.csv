@@ -1,25 +1,340 @@
-work_order_id,edge_id,parent_asset_id,segment_number,from_node,to_node,status,diameter_in,material,install_year,asset_age_years,prior_break_count,customer_count,critical_facility_count,cross_utility_conflict_count,age_score,material_score,break_history_score,likelihood_score,customer_impact_score,critical_facility_score,diameter_score,consequence_score,coordination_score,priority_score,priority_class,priority_rank
-WO-0018,WE-0018,WM-0005,2,WN-0010,WN-0011,active,6,cast_iron,1978,48,2,19,1,4,75,100,70,82.5,50.0,100,0.0,55.0,100.0,76.4,emergency,1
-WO-0006,WE-0006,WM-0002,2,WN-0006,WN-0011,active,8,ductile_iron,1982,44,2,27,0,0,50,55,70,56.8,86.4,0,100.0,63.2,0.0,47.7,medium,2
-WO-0019,WE-0019,WM-0005,3,WN-0011,WN-0012,active,6,cast_iron,1978,48,1,26,0,0,75,100,35,73.8,81.8,0,0.0,40.9,0.0,47.5,medium,3
-WO-0013,WE-0013,WM-0004,1,WN-0004,WN-0005,active,6,ductile_iron,1992,34,3,30,0,0,50,55,100,64.2,100.0,0,0.0,50.0,0.0,46.4,medium,4
-WO-0005,WE-0005,WM-0002,1,WN-0002,WN-0006,active,8,ductile_iron,1982,44,3,20,0,0,50,55,100,64.2,54.5,0,100.0,47.2,0.0,45.4,medium,5
-WO-0009,WE-0009,WM-0003,1,WN-0003,WN-0007,active,6,cast_iron,2012,14,3,25,0,0,25,100,100,70.0,77.3,0,0.0,38.6,0.0,45.0,medium,6
-WO-0022,WE-0022,WM-0006,2,WN-0015,WN-0016,active,8,pvc,1977,49,2,24,0,0,75,25,70,56.2,72.7,0,100.0,56.4,0.0,45.0,medium,7
-WO-0017,WE-0017,WM-0005,1,WN-0009,WN-0010,active,6,cast_iron,1978,48,3,12,0,0,75,100,100,90.0,18.2,0,0.0,9.1,0.0,43.7,medium,8
-WO-0021,WE-0021,WM-0006,1,WN-0014,WN-0015,active,8,pvc,1977,49,3,17,0,0,75,25,100,63.8,40.9,0,100.0,40.4,0.0,42.8,medium,9
-WO-0003,WE-0003,WM-0001,3,WN-0010,WN-0015,active,6,cast_iron,2005,21,1,29,0,0,25,100,35,53.8,95.5,0,0.0,47.8,0.0,40.9,medium,10
-WO-0002,WE-0002,WM-0001,2,WN-0005,WN-0010,active,6,cast_iron,2005,21,2,22,0,0,25,100,70,62.5,63.6,0,0.0,31.8,0.0,39.3,routine,11
-WO-0001,WE-0001,WM-0001,1,WN-0001,WN-0005,active,6,cast_iron,2005,21,3,15,0,0,25,100,100,70.0,31.8,0,0.0,15.9,0.0,37.1,routine,12
-WO-0016,WE-0016,WM-0004,4,WN-0007,WN-0008,active,6,ductile_iron,1992,34,0,28,0,0,50,55,0,39.2,90.9,0,0.0,45.4,0.0,33.5,routine,13
-WO-0008,WE-0008,WM-0002,4,WN-0016,WN-0020,active,8,ductile_iron,1982,44,0,18,0,0,50,55,0,39.2,45.5,0,100.0,42.8,0.0,32.6,routine,14
-WO-0012,WE-0012,WM-0003,4,WN-0017,WN-0021,active,6,cast_iron,2012,14,0,23,0,0,25,100,0,45.0,68.2,0,0.0,34.1,0.0,32.2,routine,15
-WO-0015,WE-0015,WM-0004,3,WN-0006,WN-0007,active,6,ductile_iron,1992,34,1,21,0,0,50,55,35,48.0,59.1,0,0.0,29.6,0.0,32.0,routine,16
-WO-0007,WE-0007,WM-0002,3,WN-0011,WN-0016,active,8,ductile_iron,1982,44,1,11,0,0,50,55,35,48.0,13.6,0,100.0,26.8,0.0,31.0,routine,17
-WO-0020,WE-0020,WM-0005,4,WN-0012,WN-0013,active,6,cast_iron,1978,48,0,10,0,0,75,100,0,65.0,9.1,0,0.0,4.6,0.0,30.9,routine,18
-WO-0011,WE-0011,WM-0003,3,WN-0012,WN-0017,active,6,cast_iron,2012,14,1,16,0,0,25,100,35,53.8,36.4,0,0.0,18.2,0.0,30.6,routine,19
-WO-0014,WE-0014,WM-0004,2,WN-0005,WN-0006,active,6,ductile_iron,1992,34,2,14,0,0,50,55,70,56.8,27.3,0,0.0,13.6,0.0,30.3,routine,20
-WO-0024,WE-0024,WM-0006,4,WN-0017,WN-0018,active,8,pvc,1977,49,0,15,0,0,75,25,0,38.8,31.8,0,100.0,35.9,0.0,30.0,routine,21
-WO-0010,WE-0010,WM-0003,2,WN-0007,WN-0012,active,6,cast_iron,2012,14,2,9,0,0,25,100,70,62.5,4.5,0,0.0,2.2,0.0,28.9,routine,22
-WO-0023,WE-0023,WM-0006,3,WN-0016,WN-0017,active,8,pvc,1977,49,1,8,0,0,75,25,35,47.5,0.0,0,100.0,20.0,0.0,28.4,routine,23
-WO-0004,WE-0004,WM-0001,4,WN-0015,WN-0019,active,6,cast_iron,2005,21,0,13,0,0,25,100,0,45.0,22.7,0,0.0,11.4,0.0,24.2,routine,24
+work_order_id,edge_id,asset_id,street_name,road_class,install_year,material,condition,estimated_service_connections,critical_service_count,cross_utility_count,flood_exposure,nearest_stream_m,likelihood_score,consequence_score,coordination_score,priority_score,scenario_project,priority_rank,priority_class
+WO-0116,WE-0116,WM-0116,E MAIN ST,Minor Arterial,1962,cast_iron,poor,10,0,2,False,250.9,96.2,29.4,70,65.6,True,1,high
+WO-0270,WE-0270,WM-0270,BUFORD HWY,Major Arterial,1970,cast_iron,fair,3,1,2,False,47.3,80.2,38.2,85,65.2,False,2,high
+WO-0036,WE-0036,WM-0036,BUFORD HWY,Major Arterial,1995,ductile_iron,fair,8,2,2,True,28.8,51.8,56.0,100,63.1,False,3,high
+WO-0174,WE-0174,WM-0174,BUFORD HWY,Major Arterial,1969,cast_iron,fair,0,0,2,False,16.5,77.2,22.5,85,58.0,False,4,medium
+WO-0256,WE-0256,WM-0256,S HILL ST,Minor Arterial,1975,cast_iron,fair,3,1,2,False,292.6,68.0,34.4,70,55.6,False,5,medium
+WO-0113,WE-0113,WM-0113,HAMILTON MILL RD,Minor Arterial,1975,cast_iron,fair,7,0,2,False,135.8,71.0,26.2,70,53.8,False,6,medium
+WO-0206,WE-0206,WM-0206,HAMILTON MILL RD,Minor Arterial,1970,cast_iron,fair,0,0,2,False,42.3,70.4,18.8,85,53.7,False,7,medium
+WO-0165,WE-0165,WM-0165,E MAIN ST,Minor Arterial,1980,ductile_iron,good,6,2,2,False,119.7,48.8,50.1,70,53.6,False,8,medium
+WO-0252,WE-0252,WM-0252,NEW ST,Secondary Local,1977,ductile_iron,fair,29,4,0,False,21.6,61.1,64.6,15,53.2,False,9,medium
+WO-0189,WE-0189,WM-0189,BUFORD HWY,Major Arterial,1974,cast_iron,good,8,0,2,False,57.2,57.1,31.0,85,52.8,False,10,medium
+WO-0109,WE-0109,WM-0109,BUFORD HWY,Major Arterial,1978,ductile_iron,fair,1,0,2,False,24.3,63.2,23.6,85,52.5,False,11,medium
+WO-0164,WE-0164,WM-0164,S HILL ST,Minor Arterial,1973,cast_iron,good,9,0,2,False,240.6,63.7,28.3,70,51.5,False,12,medium
+WO-0087,WE-0087,WM-0087,ROBERT BELL PKWY,Major Collector,1983,ductile_iron,fair,0,0,2,True,15.9,61.1,15.0,100,51.4,False,13,medium
+WO-0239,WE-0239,WM-0239,S HILL ST,Minor Arterial,1980,ductile_iron,fair,4,1,2,False,166.4,56.3,35.5,70,51.2,False,14,medium
+WO-0094,WE-0094,WM-0094,S HILL ST,Minor Arterial,1972,cast_iron,good,0,0,2,False,201.8,70.8,18.8,70,50.8,False,15,medium
+WO-0114,WE-0114,WM-0114,BUFORD HWY,Major Arterial,1969,cast_iron,good,0,0,2,False,162.6,66.5,22.5,70,50.5,False,16,medium
+WO-0207,WE-0207,WM-0207,POWER AVE,Secondary Local,1971,cast_iron,fair,11,2,0,False,48.3,71.8,45.5,15,50.4,False,17,medium
+WO-0057,WE-0057,WM-0057,S HILL ST,Minor Arterial,1970,cast_iron,good,0,0,2,False,210.8,69.2,18.8,70,50.2,False,18,medium
+WO-0244,WE-0244,WM-0244,E MAIN ST,Minor Arterial,1970,cast_iron,good,0,0,2,False,132.9,69.2,18.8,70,50.2,False,19,medium
+WO-0260,WE-0260,WM-0260,ROBERT BELL PKWY,Major Collector,1987,ductile_iron,fair,0,0,2,True,12.3,57.5,15.0,100,49.8,False,20,medium
+WO-0141,WE-0141,WM-0141,E MAIN ST,Minor Arterial,2012,pvc,fair,9,3,2,False,126.0,35.7,53.3,70,49.2,False,21,medium
+WO-0078,WE-0078,WM-0078,BUFORD HWY,Major Arterial,1995,ductile_iron,fair,1,0,2,False,10.9,53.6,23.6,85,48.5,False,22,medium
+WO-0123,WE-0123,WM-0123,W MAIN ST,Minor Arterial,1977,ductile_iron,poor,0,0,2,False,253.9,65.1,18.8,70,48.5,False,23,medium
+WO-0163,WE-0163,WM-0163,S LEE ST,Minor Arterial,1976,ductile_iron,fair,0,0,2,False,219.6,63.9,18.8,70,48.0,False,24,medium
+WO-0022,WE-0022,WM-0022,E MAIN ST,Minor Arterial,1979,ductile_iron,good,8,0,2,False,132.3,56.2,27.3,70,47.9,False,25,medium
+WO-0288,WE-0288,WM-0288,UNNAMED RD,Minor Arterial,1980,ductile_iron,fair,0,0,2,False,52.3,56.1,18.8,85,47.7,False,26,medium
+WO-0198,WE-0198,WM-0198,HAMILTON MILL RD,Minor Arterial,1987,ductile_iron,poor,0,0,2,False,20.1,54.5,18.8,85,47.0,False,27,medium
+WO-0110,WE-0110,WM-0110,BUFORD HWY,Major Arterial,1984,ductile_iron,good,0,0,2,True,27.4,43.8,22.5,100,46.9,False,28,medium
+WO-0008,WE-0008,WM-0008,EDWARDS ST,Secondary Local,1974,cast_iron,good,9,2,0,False,36.7,64.8,43.3,15,46.7,False,29,medium
+WO-0119,WE-0119,WM-0119,S HILL ST,Minor Arterial,1992,ductile_iron,good,3,1,2,False,292.6,46.6,34.4,70,46.7,False,30,medium
+WO-0245,WE-0245,WM-0245,CHURCH ST,Secondary Local,1971,cast_iron,good,0,0,2,False,87.4,69.3,8.8,70,46.4,False,31,medium
+WO-0209,WE-0209,WM-0209,BUFORD HWY,Major Arterial,1976,ductile_iron,good,0,0,2,False,88.2,56.4,22.5,70,46.2,False,32,medium
+WO-0228,WE-0228,WM-0228,MILL CENTER PKWY,Minor Arterial,1984,ductile_iron,good,0,0,2,False,8.6,51.8,18.8,85,45.9,False,33,medium
+WO-0303,WE-0303,WM-0303,THOMPSON MILL RD,Major Collector,1985,ductile_iron,good,9,1,2,False,160.5,42.4,37.1,70,45.9,False,34,medium
+WO-0103,WE-0103,WM-0103,OLD HAMILTON MILL RD,Minor Arterial,1984,ductile_iron,fair,0,0,2,False,88.5,58.8,18.8,70,45.8,False,35,medium
+WO-0278,WE-0278,WM-0278,S LEE ST,Minor Arterial,1981,ductile_iron,fair,2,0,2,False,298.0,56.8,20.9,70,45.8,False,36,medium
+WO-0060,WE-0060,WM-0060,BRICKTON NORTH DR,Secondary Local,1977,ductile_iron,good,35,1,0,False,7.1,48.1,58.5,15,45.4,False,37,medium
+WO-0243,WE-0243,WM-0243,S LEE ST,Minor Arterial,1977,ductile_iron,fair,3,0,2,False,293.7,54.8,21.9,70,45.4,False,38,medium
+WO-0016,WE-0016,WM-0016,E MORENO ST,Secondary Local,1975,cast_iron,fair,8,1,0,False,28.8,73.5,29.8,15,45.2,False,39,medium
+WO-0034,WE-0034,WM-0034,ACCESS BH3 RD,Major Arterial,1978,ductile_iron,fair,0,0,2,False,238.9,54.0,22.5,70,45.2,False,40,medium
+WO-0061,WE-0061,WM-0061,BUFORD HWY,Major Arterial,1997,ductile_iron,good,3,1,2,False,132.7,39.7,38.2,70,45.2,False,41,medium
+WO-0201,WE-0201,WM-0201,HAMILTON MILL RD,Minor Arterial,1975,cast_iron,good,0,0,2,False,102.3,56.2,18.8,70,44.8,False,42,routine
+WO-0232,WE-0232,WM-0232,E MAIN ST,Minor Arterial,1977,ductile_iron,good,0,0,2,False,169.2,56.3,18.8,70,44.8,False,43,routine
+WO-0269,WE-0269,WM-0269,S HILL ST,Minor Arterial,1979,ductile_iron,good,11,0,2,False,272.4,45.7,30.5,70,44.8,False,44,routine
+WO-0105,WE-0105,WM-0105,BUFORD HWY,Major Arterial,1983,ductile_iron,good,0,0,2,False,186.0,52.8,22.5,70,44.7,False,45,routine
+WO-0059,WE-0059,WM-0059,HAMILTON MILL RD,Minor Arterial,1982,ductile_iron,good,0,0,2,False,179.0,55.4,18.8,70,44.4,False,46,routine
+WO-0279,WE-0279,WM-0279,CHURCH ST,Secondary Local,1970,cast_iron,good,17,1,0,False,321.1,70.2,39.3,0,44.4,False,47,routine
+WO-0108,WE-0108,WM-0108,BUFORD HWY,Major Arterial,1994,ductile_iron,fair,0,0,2,False,59.5,44.2,22.5,85,44.1,False,48,routine
+WO-0085,WE-0085,WM-0085,S HILL ST,Minor Arterial,1977,ductile_iron,fair,0,0,2,False,312.4,54.3,18.8,70,43.9,False,49,routine
+WO-0046,WE-0046,WM-0046,HAMILTON MILL RD,Minor Arterial,1995,ductile_iron,good,2,0,2,False,25.9,44.8,20.9,85,43.8,False,50,routine
+WO-0131,WE-0131,WM-0131,S LEE ST,Minor Arterial,1986,ductile_iron,fair,0,0,2,False,181.8,54.1,18.8,70,43.8,False,51,routine
+WO-0159,WE-0159,WM-0159,BUFORD HWY,Major Arterial,1994,ductile_iron,fair,0,0,2,False,44.3,43.2,22.5,85,43.7,False,52,routine
+WO-0166,WE-0166,WM-0166,JONES ALY,Secondary Local,1990,ductile_iron,fair,17,2,0,False,88.0,57.2,51.8,0,43.7,False,53,routine
+WO-0339,WE-0339,WM-0339,BUFORD VILLAGE WALK,Secondary Local,1975,cast_iron,good,0,0,2,False,114.6,62.2,8.8,70,43.5,False,54,routine
+WO-0287,WE-0287,WM-0287,BUFORD HWY,Major Arterial,1986,ductile_iron,good,0,0,2,False,151.8,49.3,22.5,70,43.3,False,55,routine
+WO-0010,WE-0010,WM-0010,S LEE ST,Minor Arterial,1987,ductile_iron,good,4,0,2,False,338.5,48.2,23.0,70,43.0,False,56,routine
+WO-0112,WE-0112,WM-0112,JACKSON ST,Secondary Local,1971,cast_iron,fair,10,1,0,False,105.8,73.6,31.9,0,43.0,False,57,routine
+WO-0172,WE-0172,WM-0172,BUFORD HWY,Major Arterial,1990,ductile_iron,fair,0,0,2,False,231.9,48.8,22.5,70,43.0,False,58,routine
+WO-0187,WE-0187,WM-0187,W MAIN ST,Minor Arterial,1986,ductile_iron,fair,0,0,2,False,197.3,52.1,18.8,70,43.0,False,59,routine
+WO-0218,WE-0218,WM-0218,S HILL ST,Minor Arterial,1998,ductile_iron,fair,5,0,2,False,180.7,47.3,24.1,70,43.0,False,60,routine
+WO-0070,WE-0070,WM-0070,E PARK ST,Secondary Local,1976,ductile_iron,fair,11,3,0,False,49.1,53.4,45.5,15,42.7,False,61,routine
+WO-0216,WE-0216,WM-0216,BUFORD HWY,Major Arterial,1979,ductile_iron,good,0,0,2,False,245.2,47.7,22.5,70,42.6,False,62,routine
+WO-0203,WE-0203,WM-0203,BUFORD HWY,Major Arterial,1983,ductile_iron,fair,0,0,2,False,260.9,47.3,22.5,70,42.4,False,63,routine
+WO-0058,WE-0058,WM-0058,THOMPSON MILL RD,Major Collector,1985,ductile_iron,good,0,0,2,False,88.5,53.7,15.0,70,42.2,False,64,routine
+WO-0230,WE-0230,WM-0230,HAMILTON MILL RD,Minor Arterial,1987,ductile_iron,fair,3,0,2,False,135.8,46.8,21.9,70,42.0,False,65,routine
+WO-0173,WE-0173,WM-0173,NEW ST,Secondary Local,1979,ductile_iron,good,6,2,0,False,34.0,56.2,40.1,15,41.8,False,66,routine
+WO-0286,WE-0286,WM-0286,W MORENO ST,Secondary Local,1971,cast_iron,fair,7,1,0,False,203.4,73.6,28.7,0,41.8,False,67,routine
+WO-0144,WE-0144,WM-0144,S HILL ST,Minor Arterial,1977,ductile_iron,good,5,0,2,False,142.8,44.1,24.1,70,41.7,False,68,routine
+WO-0337,WE-0337,WM-0337,BUFORD VILLAGE WALK,Secondary Local,1980,ductile_iron,good,0,0,2,False,53.0,50.1,8.8,85,41.4,False,69,routine
+WO-0064,WE-0064,WM-0064,HAMILTON MILL RD,Minor Arterial,1998,ductile_iron,fair,2,0,2,False,112.3,45.8,20.9,70,41.2,False,70,routine
+WO-0285,WE-0285,WM-0285,BUFORD HWY,Major Arterial,1995,ductile_iron,fair,0,0,2,False,72.8,44.3,22.5,70,41.2,False,71,routine
+WO-0214,WE-0214,WM-0214,BUFORD HWY,Major Arterial,1987,ductile_iron,fair,0,0,2,False,581.3,44.2,22.5,70,41.1,False,72,routine
+WO-0179,WE-0179,WM-0179,OLD HAMILTON MILL RD,Minor Arterial,1991,ductile_iron,good,0,0,2,False,21.2,40.2,18.8,85,41.0,False,73,routine
+WO-0272,WE-0272,WM-0272,S HILL ST,Minor Arterial,2000,ductile_iron,poor,0,0,2,False,240.9,46.9,18.8,70,40.8,False,74,routine
+WO-0020,WE-0020,WM-0020,BUFORD TOWN DR,Secondary Local,1985,ductile_iron,good,25,1,0,False,70.1,53.2,47.8,0,40.5,False,75,routine
+WO-0071,WE-0071,WM-0071,E PARK ST,Secondary Local,1973,cast_iron,good,10,1,0,False,17.1,60.2,31.9,15,40.4,False,76,routine
+WO-0067,WE-0067,WM-0067,HAMILTON MILL RD,Minor Arterial,1990,ductile_iron,fair,0,0,2,False,191.3,44.8,18.8,70,39.9,False,77,routine
+WO-0153,WE-0153,WM-0153,S LEE ST,Minor Arterial,1984,ductile_iron,good,2,0,2,False,148.3,42.8,20.9,70,39.9,False,78,routine
+WO-0121,WE-0121,WM-0121,THOMPSON MILL RD,Major Collector,2004,pvc,fair,6,0,2,False,77.6,41.1,21.4,70,39.4,False,79,routine
+WO-0031,WE-0031,WM-0031,BUFORD VILLAGE WALK,Secondary Local,1968,cast_iron,good,4,1,0,True,131.9,60.6,25.5,20,39.1,False,80,routine
+WO-0122,WE-0122,WM-0122,S GARNETT ST,Secondary Local,1977,ductile_iron,fair,12,4,0,False,84.5,50.8,46.5,0,39.0,False,81,routine
+WO-0158,WE-0158,WM-0158,HAMILTON MILL RD,Minor Arterial,1998,ductile_iron,good,0,0,2,False,25.4,35.3,18.8,85,39.0,False,82,routine
+WO-0231,WE-0231,WM-0231,MIMOSA DR,Secondary Local,1990,ductile_iron,fair,19,1,0,False,102.2,55.0,41.5,0,38.9,False,83,routine
+WO-0322,WE-0322,WM-0322,PALE HAWTHORN ST,Secondary Local,1968,cast_iron,fair,0,0,0,True,40.4,67.8,8.8,35,38.8,False,84,routine
+WO-0299,WE-0299,WM-0299,BUFORD HWY,Major Arterial,1996,ductile_iron,fair,0,0,2,False,135.9,38.2,22.5,70,38.6,False,85,routine
+WO-0328,WE-0328,WM-0328,WHITE BUCKEYE DR,Secondary Local,1973,cast_iron,fair,8,0,0,False,48.8,68.9,17.3,15,38.5,False,86,routine
+WO-0336,WE-0336,WM-0336,BUFORD HWY,Major Arterial,2001,pvc,fair,0,0,2,False,222.3,38.1,22.5,70,38.5,False,87,routine
+WO-0311,WE-0311,WM-0311,BUFORD HWY,Major Arterial,2007,pvc,good,0,0,2,True,44.0,23.3,22.5,100,38.4,False,88,routine
+WO-0053,WE-0053,WM-0053,ALLEN ST,Secondary Local,1980,ductile_iron,fair,19,0,0,False,9.5,57.6,29.0,15,38.2,False,89,routine
+WO-0018,WE-0018,WM-0018,HUTCHINS ST,Secondary Local,1968,cast_iron,fair,3,1,0,False,318.1,68.6,24.4,0,38.1,False,90,routine
+WO-0140,WE-0140,WM-0140,SILVER ST,Secondary Local,1996,ductile_iron,fair,11,3,0,False,159.3,49.0,45.5,0,37.9,False,91,routine
+WO-0170,WE-0170,WM-0170,BRICKTON SPUR,Secondary Local,1976,ductile_iron,fair,19,0,0,False,180.9,63.7,29.0,0,37.7,False,92,routine
+WO-0331,WE-0331,WM-0331,OAK BROOK DR,Secondary Local,1999,ductile_iron,fair,8,2,0,False,45.2,44.0,42.3,15,37.5,False,93,routine
+WO-0234,WE-0234,WM-0234,BUFORD HWY,Major Arterial,2002,pvc,good,2,0,2,False,261.2,33.5,24.6,70,37.4,False,94,routine
+WO-0017,WE-0017,WM-0017,S HARRIS ST,Secondary Local,1974,cast_iron,fair,3,1,0,False,95.6,66.6,24.4,0,37.3,False,95,routine
+WO-0220,WE-0220,WM-0220,S LEE ST,Minor Arterial,2001,pvc,fair,1,0,2,False,295.4,37.6,19.8,70,37.3,False,96,routine
+WO-0298,WE-0298,WM-0298,S LEE ST,Minor Arterial,2009,pvc,fair,3,0,2,False,11.3,27.9,21.9,85,37.1,False,97,routine
+WO-0281,WE-0281,WM-0281,BUFORD HWY,Major Arterial,2013,pvc,fair,0,0,2,False,34.2,27.3,22.5,85,37.0,False,98,routine
+WO-0126,WE-0126,WM-0126,S HILL ST,Minor Arterial,2003,pvc,fair,6,0,2,False,177.5,31.7,25.1,70,36.9,False,99,routine
+WO-0050,WE-0050,WM-0050,OLD HAMILTON MILL RD,Secondary Local,1970,cast_iron,fair,5,0,0,False,140.3,74.9,14.1,0,36.8,False,100,routine
+WO-0127,WE-0127,WM-0127,SIGNAL RIDGE CT,Secondary Local,2018,pvc,fair,47,1,0,False,65.7,23.2,71.2,0,36.8,False,101,routine
+WO-0221,WE-0221,WM-0221,MURPHY ST,Secondary Local,1969,cast_iron,fair,11,0,0,False,216.0,69.0,20.5,0,36.8,False,102,routine
+WO-0097,WE-0097,WM-0097,OLD HAMILTON MILL RD,Secondary Local,1969,cast_iron,fair,1,0,0,False,156.4,78.5,9.8,0,36.7,False,103,routine
+WO-0089,WE-0089,WM-0089,HAMILTON MILL RD,Minor Arterial,2007,pvc,good,4,0,2,False,19.5,25.8,23.0,85,36.6,False,104,routine
+WO-0102,WE-0102,WM-0102,FIFTH ST,Secondary Local,1975,cast_iron,fair,13,0,0,False,159.8,66.5,22.6,0,36.5,False,105,routine
+WO-0040,WE-0040,WM-0040,NEW ST,Major Collector,2007,pvc,good,0,0,2,False,31.9,32.3,15.0,85,36.3,False,106,routine
+WO-0065,WE-0065,WM-0065,OLD HAMILTON MILL RD,Secondary Local,1969,cast_iron,good,5,0,0,False,152.3,73.8,14.1,0,36.3,False,107,routine
+WO-0190,WE-0190,WM-0190,S LEE ST,Minor Arterial,2011,pvc,fair,4,0,2,False,125.2,32.0,23.0,70,36.2,False,108,routine
+WO-0334,WE-0334,WM-0334,BUFORD HWY,Major Arterial,2003,pvc,fair,0,0,2,False,214.7,32.4,22.5,70,36.2,False,109,routine
+WO-0015,WE-0015,WM-0015,BUFORD HWY,Major Arterial,2019,pvc,fair,0,0,2,False,184.6,32.3,22.5,70,36.1,False,110,routine
+WO-0321,WE-0321,WM-0321,BUFORD HWY,Major Arterial,2006,pvc,fair,0,0,2,False,152.4,32.2,22.5,70,36.1,False,111,routine
+WO-0155,WE-0155,WM-0155,BUFORD HWY,Major Arterial,2008,pvc,good,0,0,2,False,214.1,32.0,22.5,70,36.0,False,112,routine
+WO-0316,WE-0316,WM-0316,ROBERT BELL PKWY,Major Collector,2020,pvc,good,7,1,2,False,89.9,20.8,34.9,70,36.0,False,113,routine
+WO-0169,WE-0169,WM-0169,E MORENO ST,Secondary Local,1983,ductile_iron,fair,11,1,0,False,140.1,55.3,33.0,0,35.8,False,114,routine
+WO-0289,WE-0289,WM-0289,HAMILTON MILL RD,Minor Arterial,2003,pvc,fair,1,0,2,False,122.7,33.9,19.8,70,35.8,False,115,routine
+WO-0191,WE-0191,WM-0191,E MORENO ST,Secondary Local,1971,cast_iron,fair,0,0,0,False,108.7,76.8,8.8,0,35.6,False,116,routine
+WO-0307,WE-0307,WM-0307,S HARRIS ST,Secondary Local,2006,pvc,fair,13,3,0,False,34.9,34.4,47.6,15,35.5,False,117,routine
+WO-0009,WE-0009,WM-0009,PEEVY ST,Secondary Local,1968,cast_iron,good,2,0,0,False,270.4,74.3,10.9,0,35.4,False,118,routine
+WO-0154,WE-0154,WM-0154,S LEE ST,Minor Arterial,2013,pvc,fair,4,0,2,False,291.1,29.6,23.0,70,35.2,False,119,routine
+WO-0052,WE-0052,WM-0052,BUFORD HWY,Major Arterial,2007,pvc,fair,0,0,2,False,139.4,29.6,22.5,70,35.0,False,120,routine
+WO-0263,WE-0263,WM-0263,MILL CENTER PKWY,Secondary Local,1971,cast_iron,fair,3,0,0,False,126.4,72.6,11.9,0,35.0,False,121,routine
+WO-0055,WE-0055,WM-0055,STERLING CHS,Secondary Local,1974,cast_iron,fair,8,0,0,False,316.1,67.3,17.3,0,34.8,False,122,routine
+WO-0192,WE-0192,WM-0192,BUFORD HWY,Major Arterial,2011,pvc,fair,5,0,2,False,155.6,24.2,27.8,70,34.8,False,123,routine
+WO-0249,WE-0249,WM-0249,BUFORD HWY,Major Arterial,2009,pvc,poor,0,0,2,False,189.8,28.9,22.5,70,34.7,False,124,routine
+WO-0205,WE-0205,WM-0205,S HARRIS ST,Secondary Local,1974,cast_iron,good,7,0,0,False,63.2,67.6,16.2,0,34.5,False,125,routine
+WO-0185,WE-0185,WM-0185,HAMILTON MILL RD,Minor Arterial,2003,pvc,good,0,0,2,False,27.5,24.2,18.8,85,34.3,False,126,routine
+WO-0047,WE-0047,WM-0047,TANNERY ST,Secondary Local,1982,ductile_iron,fair,20,0,0,False,206.0,54.2,30.0,0,34.2,False,127,routine
+WO-0233,WE-0233,WM-0233,ROBERT BELL PKWY,Major Collector,1993,ductile_iron,good,0,0,2,False,86.6,34.5,15.0,70,34.2,False,128,routine
+WO-0241,WE-0241,WM-0241,UNNAMED RD,Minor Arterial,2013,pvc,fair,0,0,2,False,73.3,31.1,18.8,70,34.2,False,129,routine
+WO-0027,WE-0027,WM-0027,WILSON AVE,Secondary Local,1983,ductile_iron,fair,5,0,0,False,15.3,61.3,14.1,15,34.1,False,130,routine
+WO-0259,WE-0259,WM-0259,HAMILTON MILL RD,Minor Arterial,2010,pvc,fair,1,0,2,False,131.4,29.8,19.8,70,34.1,False,131,routine
+WO-0088,WE-0088,WM-0088,S LEE ST,Minor Arterial,2014,pvc,fair,3,0,2,False,414.9,27.8,21.9,70,34.0,False,132,routine
+WO-0077,WE-0077,WM-0077,W SHADBURN AVE,Secondary Local,1971,cast_iron,fair,0,0,0,False,281.7,72.8,8.8,0,33.9,False,133,routine
+WO-0030,WE-0030,WM-0030,BONA RD,Secondary Local,1997,ductile_iron,fair,9,1,0,False,111.4,52.7,30.8,0,33.8,False,134,routine
+WO-0184,WE-0184,WM-0184,ARNOLD ST,Secondary Local,2000,ductile_iron,good,10,2,0,False,92.1,40.4,44.4,0,33.8,False,135,routine
+WO-0035,WE-0035,WM-0035,S LEE ST,Minor Arterial,2019,pvc,fair,2,0,2,False,398.5,28.1,20.9,70,33.7,False,136,routine
+WO-0082,WE-0082,WM-0082,BUFORD HWY,Major Arterial,2016,pvc,good,0,0,2,False,584.3,26.3,22.5,70,33.6,False,137,routine
+WO-0304,WE-0304,WM-0304,HAMILTON MILL RD,Minor Arterial,2006,pvc,good,0,0,2,False,25.8,22.7,18.8,85,33.6,False,138,routine
+WO-0072,WE-0072,WM-0072,CHURCH ST,Secondary Local,1974,cast_iron,fair,2,0,0,False,104.9,69.8,10.9,0,33.5,False,139,routine
+WO-0306,WE-0306,WM-0306,E SHADBURN AVE,Secondary Local,1976,ductile_iron,fair,2,0,0,False,59.9,62.7,10.9,15,33.5,False,140,routine
+WO-0084,WE-0084,WM-0084,W PARK ST,Secondary Local,1974,cast_iron,fair,7,0,0,False,119.4,64.6,16.2,0,33.3,False,141,routine
+WO-0101,WE-0101,WM-0101,BONA RD,Secondary Local,2020,pvc,good,31,10,0,False,108.9,19.0,66.7,0,33.3,False,142,routine
+WO-0117,WE-0117,WM-0117,CHURCH ST,Secondary Local,1982,ductile_iron,good,8,1,0,False,123.9,52.2,29.8,0,33.2,False,143,routine
+WO-0254,WE-0254,WM-0254,W SHADBURN AVE,Secondary Local,1970,cast_iron,fair,2,0,0,False,211.5,69.2,10.9,0,33.2,False,144,routine
+WO-0333,WE-0333,WM-0333,WILSON AVE,Secondary Local,1971,cast_iron,fair,1,0,0,False,231.3,70.1,9.8,0,33.2,False,145,routine
+WO-0029,WE-0029,WM-0029,ACCESS BH4 RD,Major Arterial,2006,pvc,fair,0,0,2,False,188.0,25.2,22.5,70,33.1,False,146,routine
+WO-0188,WE-0188,WM-0188,BUFORD HWY,Major Arterial,2021,pvc,good,0,0,2,False,61.0,25.2,22.5,70,33.1,False,147,routine
+WO-0227,WE-0227,WM-0227,CLOUD ST,Secondary Local,1980,ductile_iron,poor,13,0,0,False,73.3,58.3,22.6,0,33.1,False,148,routine
+WO-0115,WE-0115,WM-0115,HUNTINGTON PL,Major Arterial,2014,pvc,good,0,0,2,False,354.5,25.0,22.5,70,33.0,False,149,routine
+WO-0129,WE-0129,WM-0129,E SHADBURN AVE,Secondary Local,1973,cast_iron,fair,2,0,0,False,166.4,68.7,10.9,0,33.0,False,150,routine
+WO-0076,WE-0076,WM-0076,BRICKTON STA,Secondary Local,1974,cast_iron,fair,5,0,0,False,133.7,65.6,14.1,0,32.9,False,151,routine
+WO-0162,WE-0162,WM-0162,HAMILTON MILL RD,Minor Arterial,2018,pvc,fair,0,0,2,False,44.1,20.7,18.8,85,32.8,False,152,routine
+WO-0310,WE-0310,WM-0310,S GARNETT ST,Secondary Local,1997,ductile_iron,fair,4,1,0,False,10.1,47.9,25.5,15,32.8,False,153,routine
+WO-0194,WE-0194,WM-0194,BUFORD HWY,Major Arterial,2012,pvc,good,0,0,2,False,298.1,24.2,22.5,70,32.7,False,154,routine
+WO-0041,WE-0041,WM-0041,BUFORD HWY,Major Arterial,2021,pvc,good,0,0,2,False,184.8,23.9,22.5,70,32.6,False,155,routine
+WO-0099,WE-0099,WM-0099,S ALEXANDER ST,Secondary Local,1986,ductile_iron,fair,5,0,0,False,58.1,57.8,14.1,15,32.6,False,156,routine
+WO-0242,WE-0242,WM-0242,ROBERT BELL PKWY,Major Collector,2012,pvc,fair,0,0,2,False,68.0,30.2,15.0,70,32.4,False,157,routine
+WO-0186,WE-0186,WM-0186,LEATHER ST,Secondary Local,1975,cast_iron,good,5,0,0,False,326.4,64.0,14.1,0,32.2,False,158,routine
+WO-0290,WE-0290,WM-0290,E SHADBURN AVE,Secondary Local,1993,ductile_iron,poor,7,1,0,False,81.2,50.8,28.7,0,32.2,False,159,routine
+WO-0210,WE-0210,WM-0210,NEW ST,Secondary Local,2004,pvc,fair,12,4,0,False,20.8,27.1,46.5,15,32.1,False,160,routine
+WO-0120,WE-0120,WM-0120,CHURCH ST,Secondary Local,1973,cast_iron,good,1,0,0,False,377.8,66.7,9.8,0,31.7,False,161,routine
+WO-0208,WE-0208,WM-0208,S LEE ST,Minor Arterial,2012,pvc,fair,0,0,2,False,91.0,25.2,18.8,70,31.7,False,162,routine
+WO-0037,WE-0037,WM-0037,FOREST ST,Secondary Local,1983,ductile_iron,fair,3,0,0,False,19.9,56.8,11.9,15,31.4,False,163,routine
+WO-0276,WE-0276,WM-0276,S ALEXANDER ST,Secondary Local,1988,ductile_iron,fair,6,0,0,False,46.7,53.9,15.1,15,31.4,False,164,routine
+WO-0139,WE-0139,WM-0139,POWER AVE,Secondary Local,1991,ductile_iron,good,16,0,0,False,44.1,43.7,25.8,15,31.1,False,165,routine
+WO-0045,WE-0045,WM-0045,N HILL ST,Secondary Local,1990,ductile_iron,fair,7,0,0,False,24.1,52.0,16.2,15,31.0,False,166,routine
+WO-0275,WE-0275,WM-0275,FOREST ST,Secondary Local,1971,cast_iron,good,4,0,0,False,77.5,61.8,13.0,0,30.9,False,167,routine
+WO-0151,WE-0151,WM-0151,POWER AVE,Secondary Local,2011,pvc,fair,20,3,0,False,94.0,23.5,55.0,0,30.8,False,168,routine
+WO-0054,WE-0054,WM-0054,SAINT JAMES ST,Secondary Local,1994,ductile_iron,fair,7,1,0,False,76.9,46.4,28.7,0,30.4,False,169,routine
+WO-0180,WE-0180,WM-0180,TRESTLE WAY,Secondary Local,1987,ductile_iron,good,13,0,0,False,67.2,51.2,22.6,0,30.1,False,170,routine
+WO-0300,WE-0300,WM-0300,S GARNETT ST,Secondary Local,2013,pvc,fair,0,0,2,False,26.3,23.3,8.8,85,30.1,False,171,routine
+WO-0318,WE-0318,WM-0318,POWER AVE,Secondary Local,1998,ductile_iron,fair,7,1,0,False,39.1,38.6,28.7,15,30.1,False,172,routine
+WO-0056,WE-0056,WM-0056,WILLIAMS ST,Secondary Local,1994,ductile_iron,fair,11,0,0,False,157.7,52.7,20.5,0,29.9,False,173,routine
+WO-0237,WE-0237,WM-0237,PEEVY ST,Secondary Local,1977,ductile_iron,poor,3,0,0,False,176.1,60.1,11.9,0,29.8,False,174,routine
+WO-0312,WE-0312,WM-0312,N GWINNETT ST,Secondary Local,1988,ductile_iron,good,18,0,0,False,30.1,38.7,27.9,15,29.8,False,175,routine
+WO-0236,WE-0236,WM-0236,FOREST ST,Secondary Local,2020,pvc,good,27,9,0,False,145.5,14.0,62.5,0,29.6,False,176,routine
+WO-0323,WE-0323,WM-0323,PINK HAWTHORN DR,Secondary Local,1987,ductile_iron,fair,7,0,0,False,119.2,55.8,16.2,0,29.6,False,177,routine
+WO-0257,WE-0257,WM-0257,STERLING PARK,Secondary Local,1991,ductile_iron,fair,9,0,0,False,261.8,53.4,18.3,0,29.4,False,178,routine
+WO-0200,WE-0200,WM-0200,ROBERT BELL PKWY,Major Collector,2004,pvc,good,0,0,2,False,65.8,22.6,15.0,70,29.2,False,179,routine
+WO-0217,WE-0217,WM-0217,SECRET SHOALS WAY,Secondary Local,1998,ductile_iron,good,27,0,0,False,115.7,35.6,37.5,0,29.2,False,180,routine
+WO-0271,WE-0271,WM-0271,TRAIL VIEW DR,Secondary Local,1973,cast_iron,good,0,0,0,False,150.3,61.7,8.8,0,29.2,False,181,routine
+WO-0246,WE-0246,WM-0246,MORNINGSIDE DR,Secondary Local,1990,ductile_iron,fair,11,0,0,False,120.5,50.8,20.5,0,29.1,False,182,routine
+WO-0098,WE-0098,WM-0098,SUDDERTH ST,Secondary Local,1983,ductile_iron,fair,2,0,0,False,256.9,59.1,10.9,0,28.9,False,183,routine
+WO-0212,WE-0212,WM-0212,S GARNETT ST,Secondary Local,1990,ductile_iron,fair,0,0,0,False,22.0,53.8,8.8,15,28.9,False,184,routine
+WO-0325,WE-0325,WM-0325,PALE HAWTHORN ST,Secondary Local,1977,ductile_iron,fair,2,0,0,False,93.1,59.1,10.9,0,28.9,False,185,routine
+WO-0294,WE-0294,WM-0294,BRICKTON STA,Secondary Local,2016,pvc,fair,12,1,0,False,24.7,30.6,34.0,15,28.8,False,186,routine
+WO-0138,WE-0138,WM-0138,WATSON ST,Secondary Local,1994,ductile_iron,fair,11,0,0,False,211.9,49.9,20.5,0,28.7,False,187,routine
+WO-0150,WE-0150,WM-0150,RICHLAND ST,Secondary Local,1989,ductile_iron,fair,6,0,0,False,110.1,54.3,15.1,0,28.6,False,188,routine
+WO-0196,WE-0196,WM-0196,SCOTT ST,Secondary Local,1988,ductile_iron,fair,2,0,0,False,112.5,58.2,10.9,0,28.6,False,189,routine
+WO-0326,WE-0326,WM-0326,PINK HAWTHORN DR,Secondary Local,1990,ductile_iron,fair,9,0,0,True,66.9,42.0,18.3,20,28.6,False,190,routine
+WO-0265,WE-0265,WM-0265,S GARNETT ST,Secondary Local,1986,ductile_iron,fair,2,0,0,False,136.4,58.1,10.9,0,28.5,False,191,routine
+WO-0142,WE-0142,WM-0142,BRICKTON STA,Secondary Local,1986,ductile_iron,good,18,0,0,False,115.6,42.1,27.9,0,28.3,False,192,routine
+WO-0136,WE-0136,WM-0136,NEW ST,Secondary Local,1990,ductile_iron,poor,7,0,0,False,134.5,52.5,16.2,0,28.2,False,193,routine
+WO-0317,WE-0317,WM-0317,E MORENO ST,Secondary Local,2013,pvc,fair,14,1,0,False,21.4,27.3,36.1,15,28.2,False,194,routine
+WO-0069,WE-0069,WM-0069,CHURCH ST,Secondary Local,1983,ductile_iron,fair,8,0,0,False,139.2,51.3,17.3,0,28.1,False,195,routine
+WO-0132,WE-0132,WM-0132,S HARRIS ST,Secondary Local,1985,ductile_iron,good,0,0,0,True,61.0,49.2,8.8,20,28.0,False,196,routine
+WO-0258,WE-0258,WM-0258,SPRING ST,Secondary Local,1984,ductile_iron,fair,3,0,0,False,217.1,55.8,11.9,0,28.0,False,197,routine
+WO-0104,WE-0104,WM-0104,HUTCHINS ST,Secondary Local,1977,ductile_iron,good,2,0,0,False,128.8,56.6,10.9,0,27.9,False,198,routine
+WO-0320,WE-0320,WM-0320,HILLBRIAR CT,Secondary Local,1990,ductile_iron,fair,2,0,0,False,99.3,56.5,10.9,0,27.9,False,199,routine
+WO-0335,WE-0335,WM-0335,HAMILTON MILL RD,Minor Arterial,2012,pvc,good,0,0,2,False,190.2,16.2,18.8,70,27.9,False,200,routine
+WO-0011,WE-0011,WM-0011,S GARNETT ST,Secondary Local,1977,ductile_iron,fair,0,0,0,False,66.8,58.3,8.8,0,27.8,False,201,routine
+WO-0019,WE-0019,WM-0019,CHURCH ST,Secondary Local,1979,ductile_iron,good,2,0,0,False,170.7,56.4,10.9,0,27.8,False,202,routine
+WO-0305,WE-0305,WM-0305,MORNINGSIDE DR,Secondary Local,1993,ductile_iron,fair,3,0,0,False,67.5,55.2,11.9,0,27.7,False,203,routine
+WO-0292,WE-0292,WM-0292,FIFTH ST,Secondary Local,1975,cast_iron,good,0,0,0,False,174.1,57.8,8.8,0,27.6,False,204,routine
+WO-0314,WE-0314,WM-0314,S CHURCH ST,Secondary Local,1997,ductile_iron,good,14,0,0,False,307.4,44.4,23.6,0,27.6,False,205,routine
+WO-0023,WE-0023,WM-0023,OAKBRIAR PL,Secondary Local,1986,ductile_iron,fair,7,0,0,False,115.3,49.6,16.2,0,27.0,False,206,routine
+WO-0240,WE-0240,WM-0240,BONA RD,Secondary Local,1979,ductile_iron,good,3,0,0,False,173.6,53.4,11.9,0,27.0,False,207,routine
+WO-0219,WE-0219,WM-0219,OLD HAMILTON MILL RD,Secondary Local,1990,ductile_iron,fair,2,0,0,False,55.8,47.0,10.9,15,26.9,False,208,routine
+WO-0004,WE-0004,WM-0004,E PARK ST,Secondary Local,1996,ductile_iron,poor,7,0,0,False,84.9,49.2,16.2,0,26.8,False,209,routine
+WO-0302,WE-0302,WM-0302,BUFORD VILLAGE WALK,Secondary Local,1977,ductile_iron,fair,0,0,0,False,127.4,55.1,8.8,0,26.5,False,210,routine
+WO-0080,WE-0080,WM-0080,SOUTH ST,Secondary Local,1995,ductile_iron,fair,6,0,0,False,212.7,49.1,15.1,0,26.4,False,211,routine
+WO-0124,WE-0124,WM-0124,E GARNER ST,Secondary Local,1994,ductile_iron,fair,6,0,0,False,150.3,48.7,15.1,0,26.2,False,212,routine
+WO-0145,WE-0145,WM-0145,SCOTT ST,Secondary Local,1984,ductile_iron,good,0,0,0,False,141.2,54.5,8.8,0,26.2,False,213,routine
+WO-0297,WE-0297,WM-0297,STERLING CLS,Secondary Local,1991,ductile_iron,poor,7,0,0,False,303.0,47.2,16.2,0,26.0,False,214,routine
+WO-0026,WE-0026,WM-0026,CIRCLE VIEW DR,Secondary Local,1977,ductile_iron,fair,0,0,0,False,146.3,53.8,8.8,0,25.9,False,215,routine
+WO-0149,WE-0149,WM-0149,NEW ST,Secondary Local,1993,ductile_iron,fair,2,0,0,False,33.2,44.8,10.9,15,25.9,False,216,routine
+WO-0033,WE-0033,WM-0033,ESPY ST,Secondary Local,1988,ductile_iron,good,12,0,0,False,125.5,41.4,21.5,0,25.6,False,217,routine
+WO-0111,WE-0111,WM-0111,PIRKLE AVE,Secondary Local,2008,pvc,fair,13,1,0,False,101.7,29.2,35.1,0,25.6,False,218,routine
+WO-0193,WE-0193,WM-0193,HILLBRIAR DR,Secondary Local,1988,ductile_iron,good,2,0,0,False,118.1,51.2,10.9,0,25.6,False,219,routine
+WO-0296,WE-0296,WM-0296,TRESTLE WAY,Secondary Local,1989,ductile_iron,good,1,0,0,False,48.7,44.8,9.8,15,25.6,False,220,routine
+WO-0006,WE-0006,WM-0006,SILVER ST,Secondary Local,1998,ductile_iron,good,8,0,0,False,107.7,45.1,17.3,0,25.5,False,221,routine
+WO-0267,WE-0267,WM-0267,NEW ST,Secondary Local,1985,ductile_iron,good,3,0,0,False,53.6,42.7,11.9,15,25.5,False,222,routine
+WO-0146,WE-0146,WM-0146,LEATHER ST,Secondary Local,2000,ductile_iron,fair,9,0,0,False,383.3,43.7,18.3,0,25.3,False,223,routine
+WO-0074,WE-0074,WM-0074,N HARRIS ST,Secondary Local,1993,ductile_iron,fair,8,0,0,False,113.1,44.5,17.3,0,25.2,False,224,routine
+WO-0157,WE-0157,WM-0157,SUDDERTH ST,Secondary Local,1976,ductile_iron,good,7,0,0,False,329.5,45.4,16.2,0,25.2,False,225,routine
+WO-0093,WE-0093,WM-0093,SILAS KING ST,Secondary Local,1994,ductile_iron,fair,0,0,0,False,226.6,51.9,8.8,0,25.1,False,226,routine
+WO-0042,WE-0042,WM-0042,N HARRIS ST,Secondary Local,1977,ductile_iron,good,1,0,0,False,185.8,50.3,9.8,0,24.9,False,227,routine
+WO-0167,WE-0167,WM-0167,BUFORD TOWN DR,Secondary Local,1982,ductile_iron,good,2,0,0,False,70.7,49.4,10.9,0,24.9,False,228,routine
+WO-0178,WE-0178,WM-0178,S GARNETT ST,Secondary Local,1987,ductile_iron,good,2,0,0,False,30.4,42.0,10.9,15,24.8,False,229,routine
+WO-0264,WE-0264,WM-0264,E GARNER ST,Secondary Local,1989,ductile_iron,good,4,0,0,False,260.7,47.3,13.0,0,24.8,False,230,routine
+WO-0096,WE-0096,WM-0096,NEW ST,Secondary Local,1989,ductile_iron,fair,4,0,0,False,89.1,47.1,13.0,0,24.7,False,231,routine
+WO-0222,WE-0222,WM-0222,JONES ST,Secondary Local,1994,ductile_iron,fair,2,0,0,False,101.3,48.7,10.9,0,24.6,False,232,routine
+WO-0248,WE-0248,WM-0248,PIRKLE AVE,Secondary Local,1986,ductile_iron,fair,4,0,0,False,74.7,46.8,13.0,0,24.6,False,233,routine
+WO-0007,WE-0007,WM-0007,SCOTT ST,Secondary Local,1985,ductile_iron,fair,1,0,0,False,85.6,49.2,9.8,0,24.4,False,234,routine
+WO-0049,WE-0049,WM-0049,MORNINGSIDE DR,Secondary Local,1992,ductile_iron,good,12,0,0,False,297.1,38.3,21.5,0,24.3,False,235,routine
+WO-0293,WE-0293,WM-0293,GOLD ST,Secondary Local,1979,ductile_iron,good,5,0,0,False,149.9,44.9,14.1,0,24.2,False,236,routine
+WO-0229,WE-0229,WM-0229,E JACKSON ST,Secondary Local,1979,ductile_iron,fair,0,0,0,False,99.4,49.4,8.8,0,24.1,False,237,routine
+WO-0283,WE-0283,WM-0283,OLD HAMILTON MILL RD,Secondary Local,1991,ductile_iron,good,4,0,0,False,160.1,45.7,13.0,0,24.1,False,238,routine
+WO-0176,WE-0176,WM-0176,PINECREST TER,Secondary Local,1999,ductile_iron,fair,8,0,0,False,119.8,41.5,17.3,0,24.0,False,239,routine
+WO-0081,WE-0081,WM-0081,PIRKLE ALY,Secondary Local,1998,ductile_iron,fair,5,0,0,False,69.5,43.8,14.1,0,23.8,False,240,routine
+WO-0092,WE-0092,WM-0092,S GARNETT ST,Secondary Local,1992,ductile_iron,good,2,0,0,False,96.9,46.6,10.9,0,23.7,False,241,routine
+WO-0066,WE-0066,WM-0066,BONA RD,Secondary Local,1992,ductile_iron,good,4,0,0,False,100.7,44.3,13.0,0,23.6,False,242,routine
+WO-0032,WE-0032,WM-0032,WILSON AVE,Secondary Local,1984,ductile_iron,good,0,0,0,False,194.7,48.0,8.8,0,23.5,False,243,routine
+WO-0051,WE-0051,WM-0051,MORENO ST,Secondary Local,1990,ductile_iron,fair,4,0,0,False,74.0,44.2,13.0,0,23.5,False,244,routine
+WO-0133,WE-0133,WM-0133,PINE L DR,Secondary Local,2006,pvc,fair,10,0,0,False,194.3,38.4,19.4,0,23.5,False,245,routine
+WO-0199,WE-0199,WM-0199,SCOTT ST,Secondary Local,1978,ductile_iron,good,4,0,0,False,138.7,44.2,13.0,0,23.5,False,246,routine
+WO-0211,WE-0211,WM-0211,SCHOOL DR,Secondary Local,1983,ductile_iron,fair,2,0,0,False,239.2,46.1,10.9,0,23.5,False,247,routine
+WO-0330,WE-0330,WM-0330,MOUNTAIN ROSE WALK,Secondary Local,1991,ductile_iron,fair,1,0,0,False,72.0,46.7,9.8,0,23.3,False,248,routine
+WO-0226,WE-0226,WM-0226,S GARNETT ST,Secondary Local,1998,ductile_iron,fair,0,0,0,False,58.8,40.1,8.8,15,23.2,False,249,routine
+WO-0251,WE-0251,WM-0251,BONA RD,Secondary Local,1989,ductile_iron,good,5,0,0,False,93.1,42.6,14.1,0,23.2,False,250,routine
+WO-0295,WE-0295,WM-0295,MILLER RIDGE BLVD,Secondary Local,1985,ductile_iron,good,8,0,0,False,121.5,39.4,17.3,0,23.1,False,251,routine
+WO-0182,WE-0182,WM-0182,NEW ST,Secondary Local,2008,pvc,fair,0,0,0,False,58.7,39.2,8.8,15,22.8,False,252,routine
+WO-0175,WE-0175,WM-0175,CREEKSIDE DR,Secondary Local,1995,ductile_iron,fair,3,0,0,False,89.7,43.3,11.9,0,22.7,False,253,routine
+WO-0161,WE-0161,WM-0161,SUDDERTH ST,Secondary Local,1991,ductile_iron,good,3,0,0,False,157.7,42.4,11.9,0,22.4,False,254,routine
+WO-0313,WE-0313,WM-0313,POWER AVE,Secondary Local,1992,ductile_iron,fair,4,0,0,False,169.4,41.3,13.0,0,22.3,False,255,routine
+WO-0002,WE-0002,WM-0002,WILSON AVE,Secondary Local,2003,pvc,good,11,0,0,False,111.1,33.9,20.5,0,22.0,False,256,routine
+WO-0215,WE-0215,WM-0215,STERLING CHS,Secondary Local,2002,pvc,fair,6,0,0,False,243.3,38.2,15.1,0,21.8,False,257,routine
+WO-0073,WE-0073,WM-0073,WILSON AVE,Secondary Local,1990,ductile_iron,fair,0,0,0,False,202.4,43.8,8.8,0,21.7,False,258,routine
+WO-0063,WE-0063,WM-0063,PIRKLE AVE,Secondary Local,2020,pvc,fair,12,0,0,False,155.2,31.5,21.5,0,21.4,False,259,routine
+WO-0160,WE-0160,WM-0160,STERLING PARK,Secondary Local,2002,pvc,fair,5,0,0,False,301.0,38.2,14.1,0,21.4,False,260,routine
+WO-0319,WE-0319,WM-0319,S HARRIS ST,Secondary Local,2005,pvc,fair,11,0,0,False,60.1,32.5,20.5,0,21.4,False,261,routine
+WO-0148,WE-0148,WM-0148,CLOVER DR,Secondary Local,2020,pvc,fair,11,0,0,False,129.3,32.2,20.5,0,21.3,False,262,routine
+WO-0309,WE-0309,WM-0309,POWER AVE,Secondary Local,2006,pvc,fair,4,0,0,False,138.1,38.4,13.0,0,21.1,False,263,routine
+WO-0001,WE-0001,WM-0001,MILLER HILL RD,Secondary Local,2006,pvc,fair,7,0,0,False,211.7,35.4,16.2,0,21.0,False,264,routine
+WO-0250,WE-0250,WM-0250,E GARNER ST,Secondary Local,2017,pvc,fair,4,1,0,False,62.0,27.0,25.5,0,21.0,False,265,routine
+WO-0068,WE-0068,WM-0068,CHURCH ST,Secondary Local,2006,pvc,poor,1,0,0,False,101.7,40.9,9.8,0,20.9,False,266,routine
+WO-0024,WE-0024,WM-0024,WATSON ST,Secondary Local,1998,ductile_iron,good,0,0,0,False,112.9,41.6,8.8,0,20.8,False,267,routine
+WO-0177,WE-0177,WM-0177,JONES ALY,Secondary Local,2009,pvc,fair,14,0,0,False,218.9,28.2,23.6,0,20.8,False,268,routine
+WO-0125,WE-0125,WM-0125,SILVER ST,Secondary Local,2010,pvc,good,4,1,0,False,40.0,19.1,25.5,15,20.7,False,269,routine
+WO-0262,WE-0262,WM-0262,BUFORD VILLAGE WAY,Secondary Local,1993,ductile_iron,good,2,0,0,False,169.3,39.5,10.9,0,20.7,False,270,routine
+WO-0005,WE-0005,WM-0005,HILLBRIAR DR,Secondary Local,2015,pvc,fair,7,0,0,False,152.1,33.9,16.2,0,20.4,False,271,routine
+WO-0106,WE-0106,WM-0106,MORGAN ST,Secondary Local,2007,pvc,fair,12,0,0,False,229.2,29.1,21.5,0,20.4,False,272,routine
+WO-0308,WE-0308,WM-0308,NEW ST,Secondary Local,2010,pvc,fair,0,0,1,False,138.2,23.8,8.8,35,20.3,False,273,routine
+WO-0171,WE-0171,WM-0171,TANNERY ST,Secondary Local,2015,pvc,fair,4,1,0,False,136.0,24.9,25.5,0,20.2,False,274,routine
+WO-0273,WE-0273,WM-0273,NEW ST,Secondary Local,2010,pvc,good,5,0,0,False,31.0,28.1,14.1,15,20.1,False,275,routine
+WO-0274,WE-0274,WM-0274,WOODBRIAR DR,Secondary Local,2010,pvc,fair,8,0,0,False,106.3,32.3,17.3,0,20.1,False,276,routine
+WO-0301,WE-0301,WM-0301,S GWINNETT ST,Secondary Local,2008,pvc,fair,4,0,0,False,35.2,28.2,13.0,15,19.8,False,277,routine
+WO-0261,WE-0261,WM-0261,E GARNER ST,Secondary Local,2005,pvc,fair,6,0,0,False,193.6,33.0,15.1,0,19.6,False,278,routine
+WO-0062,WE-0062,WM-0062,STERLING PARK,Secondary Local,2020,pvc,poor,6,0,0,False,172.9,32.8,15.1,0,19.5,False,279,routine
+WO-0025,WE-0025,WM-0025,S HARRIS ST,Secondary Local,2021,pvc,fair,3,0,0,False,12.4,28.2,11.9,15,19.4,False,280,routine
+WO-0152,WE-0152,WM-0152,BRICKTON STA,Secondary Local,2011,pvc,good,1,0,0,False,38.5,30.2,9.8,15,19.4,False,281,routine
+WO-0181,WE-0181,WM-0181,PEEVY ST,Secondary Local,2009,pvc,fair,3,0,0,False,100.5,35.2,11.9,0,19.3,False,282,routine
+WO-0048,WE-0048,WM-0048,CHARLES ST,Secondary Local,1995,ductile_iron,good,4,0,0,False,72.0,33.8,13.0,0,19.2,False,283,routine
+WO-0079,WE-0079,WM-0079,PINE L DR,Secondary Local,2011,pvc,fair,6,0,0,False,163.1,32.0,15.1,0,19.2,False,284,routine
+WO-0183,WE-0183,WM-0183,FOREST ST,Secondary Local,2015,pvc,good,8,1,0,False,119.3,18.7,29.8,0,19.1,False,285,routine
+WO-0280,WE-0280,WM-0280,HIGHLAND AVE,Secondary Local,2017,pvc,fair,9,0,0,False,142.8,29.0,18.3,0,19.1,False,286,routine
+WO-0223,WE-0223,WM-0223,SUDDERTH ST,Secondary Local,2004,pvc,fair,7,0,0,False,181.7,30.6,16.2,0,19.0,False,287,routine
+WO-0135,WE-0135,WM-0135,E SHADBURN AVE,Secondary Local,1995,ductile_iron,good,0,0,0,False,126.9,36.8,8.8,0,18.8,False,288,routine
+WO-0204,WE-0204,WM-0204,E SHADBURN AVE,Secondary Local,2003,pvc,fair,0,0,0,False,187.0,36.2,8.8,0,18.5,False,289,routine
+WO-0224,WE-0224,WM-0224,JONES ALY,Secondary Local,2021,pvc,good,3,1,0,False,136.5,21.9,24.4,0,18.5,False,290,routine
+WO-0039,WE-0039,WM-0039,SOUTH ST,Secondary Local,2014,pvc,fair,6,0,0,False,95.2,30.0,15.1,0,18.4,False,291,routine
+WO-0197,WE-0197,WM-0197,W PARK ST,Secondary Local,2009,pvc,fair,1,0,0,False,122.1,34.9,9.8,0,18.4,False,292,routine
+WO-0253,WE-0253,WM-0253,N GWINNETT ST,Secondary Local,1998,ductile_iron,good,2,0,0,False,100.9,33.8,10.9,0,18.3,False,293,routine
+WO-0021,WE-0021,WM-0021,CHURCH ST,Secondary Local,2017,pvc,fair,6,0,0,False,226.5,29.2,15.1,0,18.0,False,294,routine
+WO-0282,WE-0282,WM-0282,SCHOOL DR,Secondary Local,2003,pvc,fair,3,0,0,False,98.3,31.9,11.9,0,17.9,False,295,routine
+WO-0091,WE-0091,WM-0091,STERLING PARK,Secondary Local,2005,pvc,good,9,0,0,False,350.7,25.8,18.3,0,17.8,False,296,routine
+WO-0147,WE-0147,WM-0147,HERITAGE CT,Secondary Local,2008,pvc,fair,7,0,0,False,151.8,27.8,16.2,0,17.8,False,297,routine
+WO-0107,WE-0107,WM-0107,S GARNETT ST,Secondary Local,2013,pvc,fair,3,0,0,False,93.8,31.1,11.9,0,17.6,False,298,routine
+WO-0130,WE-0130,WM-0130,CHARLES ST,Secondary Local,2001,pvc,fair,4,0,0,False,67.2,30.1,13.0,0,17.6,False,299,routine
+WO-0327,WE-0327,WM-0327,HAWTHORN ROSE LN,Secondary Local,2008,pvc,fair,2,0,0,False,76.0,32.0,10.9,0,17.6,False,300,routine
+WO-0213,WE-0213,WM-0213,E MORENO ST,Secondary Local,2001,pvc,good,4,0,0,False,186.1,29.8,13.0,0,17.5,False,301,routine
+WO-0013,WE-0013,WM-0013,SUDDERTH ST,Secondary Local,2009,pvc,fair,1,0,0,False,208.7,32.4,9.8,0,17.3,False,302,routine
+WO-0247,WE-0247,WM-0247,JONES ALY,Secondary Local,2003,pvc,good,8,0,0,False,112.3,25.7,17.3,0,17.3,False,303,routine
+WO-0338,WE-0338,WM-0338,W PARK ST,Secondary Local,2009,pvc,fair,2,0,0,False,77.8,30.9,10.9,0,17.1,False,304,routine
+WO-0315,WE-0315,WM-0315,WILLIAMS ST,Secondary Local,2020,pvc,fair,6,0,0,False,192.8,26.8,15.1,0,17.0,False,305,routine
+WO-0202,WE-0202,WM-0202,OLD HAMILTON MILL RD,Secondary Local,2019,pvc,fair,4,0,0,False,158.9,27.8,13.0,0,16.6,False,306,routine
+WO-0100,WE-0100,WM-0100,COLE ST,Secondary Local,2019,pvc,good,8,0,0,False,221.5,23.6,17.3,0,16.5,False,307,routine
+WO-0225,WE-0225,WM-0225,S ALEXANDER ST,Secondary Local,2007,pvc,poor,1,0,0,False,234.9,30.3,9.8,0,16.5,False,308,routine
+WO-0324,WE-0324,WM-0324,HAWTHORN ROSE LN,Secondary Local,2005,pvc,fair,4,0,0,False,94.1,27.5,13.0,0,16.5,False,309,routine
+WO-0329,WE-0329,WM-0329,MOUNTAIN ROSE WALK,Secondary Local,2021,pvc,fair,4,0,0,False,67.5,27.4,13.0,0,16.5,False,310,routine
+WO-0086,WE-0086,WM-0086,W MORENO ST,Secondary Local,2011,pvc,good,3,0,0,False,214.7,27.8,11.9,0,16.2,False,311,routine
+WO-0095,WE-0095,WM-0095,HUNTINGTON PL,Secondary Local,2015,pvc,poor,0,0,0,False,382.2,30.4,8.8,0,16.1,False,312,routine
+WO-0156,WE-0156,WM-0156,BRICKTON STA,Secondary Local,2006,pvc,fair,5,0,0,False,120.1,25.7,14.1,0,16.1,False,313,routine
+WO-0266,WE-0266,WM-0266,CITY WALK DR,Secondary Local,2018,pvc,good,8,0,0,False,140.8,22.7,17.3,0,16.1,False,314,routine
+WO-0143,WE-0143,WM-0143,CIRCLE VIEW DR,Secondary Local,2018,pvc,fair,1,0,0,False,220.7,28.7,9.8,0,15.8,False,315,routine
+WO-0134,WE-0134,WM-0134,NEW ST,Secondary Local,2014,pvc,fair,0,0,0,False,61.2,29.2,8.8,0,15.6,False,316,routine
+WO-0255,WE-0255,WM-0255,HOGAN ST,Secondary Local,2016,pvc,good,4,0,0,False,393.0,25.1,13.0,0,15.5,False,317,routine
+WO-0291,WE-0291,WM-0291,SILAS KING ST,Secondary Local,2010,pvc,good,2,0,0,False,267.0,27.1,10.9,0,15.5,False,318,routine
+WO-0277,WE-0277,WM-0277,SPRING ST,Secondary Local,2012,pvc,fair,4,0,0,False,181.0,24.9,13.0,0,15.4,False,319,routine
+WO-0235,WE-0235,WM-0235,S ALEXANDER ST,Secondary Local,2021,pvc,good,7,0,0,False,6.7,14.4,16.2,15,15.2,False,320,routine
+WO-0137,WE-0137,WM-0137,S HARRIS ST,Secondary Local,2019,pvc,fair,3,0,0,False,134.6,25.1,11.9,0,15.1,False,321,routine
+WO-0083,WE-0083,WM-0083,SCOTT ST,Secondary Local,2008,pvc,fair,0,0,0,False,170.1,27.8,8.8,0,15.0,False,322,routine
+WO-0028,WE-0028,WM-0028,N GWINNETT ST,Secondary Local,2019,pvc,good,1,0,0,False,96.1,26.6,9.8,0,14.9,False,323,routine
+WO-0075,WE-0075,WM-0075,E JACKSON ST,Secondary Local,2014,pvc,good,3,0,0,False,147.6,24.8,11.9,0,14.9,False,324,routine
+WO-0038,WE-0038,WM-0038,WOODBRIAR DR,Secondary Local,2017,pvc,good,11,0,0,False,91.4,16.8,20.5,0,14.8,False,325,routine
+WO-0043,WE-0043,WM-0043,E SHADBURN AVE,Secondary Local,2012,pvc,good,1,0,0,False,285.7,26.2,9.8,0,14.7,False,326,routine
+WO-0118,WE-0118,WM-0118,S ALEXANDER ST,Secondary Local,2005,pvc,good,5,0,0,False,138.4,22.2,14.1,0,14.7,False,327,routine
+WO-0003,WE-0003,WM-0003,NEW ST,Secondary Local,2005,pvc,good,2,0,0,False,103.0,24.2,10.9,0,14.3,False,328,routine
+WO-0044,WE-0044,WM-0044,TANNERY ST,Secondary Local,2016,pvc,good,7,0,0,False,82.5,19.3,16.2,0,14.3,False,329,routine
+WO-0332,WE-0332,WM-0332,TRAIL VIEW DR,Secondary Local,2021,pvc,fair,0,0,0,False,118.4,25.7,8.8,0,14.1,False,330,routine
+WO-0195,WE-0195,WM-0195,CIRCLE VIEW DR,Secondary Local,2018,pvc,fair,0,0,0,False,220.0,24.9,8.8,0,13.8,False,331,routine
+WO-0268,WE-0268,WM-0268,CHURCH ST,Secondary Local,2007,pvc,good,3,0,0,False,156.9,22.1,11.9,0,13.8,False,332,routine
+WO-0128,WE-0128,WM-0128,W PARK ST,Secondary Local,2020,pvc,good,7,0,0,False,97.7,17.8,16.2,0,13.6,False,333,routine
+WO-0090,WE-0090,WM-0090,WILLIAMS ST,Secondary Local,2019,pvc,fair,3,0,0,False,120.9,20.8,11.9,0,13.3,False,334,routine
+WO-0238,WE-0238,WM-0238,VALENTINE ST,Secondary Local,2012,pvc,fair,3,0,0,False,166.9,20.9,11.9,0,13.3,False,335,routine
+WO-0284,WE-0284,WM-0284,CIRCLE VIEW DR,Secondary Local,2002,pvc,good,0,0,0,False,111.0,23.8,8.8,0,13.3,False,336,routine
+WO-0014,WE-0014,WM-0014,POWER AVE,Secondary Local,2011,pvc,good,1,0,0,False,122.5,21.0,9.8,0,12.5,False,337,routine
+WO-0168,WE-0168,WM-0168,CHURCH ST,Secondary Local,2015,pvc,fair,0,0,0,False,113.0,20.9,8.8,0,12.1,False,338,routine
+WO-0012,WE-0012,WM-0012,CIRCLE VIEW DR,Secondary Local,2013,pvc,good,0,0,0,False,86.4,17.8,8.8,0,10.8,False,339,routine

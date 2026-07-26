@@ -1,0 +1,45 @@
+{
+  "project": "Buford Multi-Utility Asset Management and Capital Planning",
+  "study_area": "Downtown Buford utility-planning study area",
+  "accessed_on": "2026-07-26",
+  "spatial_reference": "EPSG:4326",
+  "privacy_note": "Parcel owner, mailing-address, tax-value, and street-address fields were not requested or retained.",
+  "modeling_note": "Utility assets and operating attributes are modeled and must not be used for locating, excavation, engineering design, or emergency response.",
+  "sources": {
+    "roads": {
+      "authority": "Gwinnett County GIS",
+      "service_url": "https://gis3.gwinnettcounty.com/mapvis/rest/services/GISDataBrowser/GC_Roads/MapServer/2",
+      "where": "1=1",
+      "requested_fields": "CENTERLINEID,FULLNAME,ROADCLASS,OWNEDBY,MAINTBY,SPEED_LIMIT,STATUS",
+      "feature_count": 350
+    },
+    "parcels": {
+      "authority": "Gwinnett County GIS",
+      "service_url": "https://gis3.gwinnettcounty.com/mapvis/rest/services/GISDataBrowser/GC_Parcel/MapServer/6",
+      "where": "1=1",
+      "requested_fields": "PCDESC,CALCULATEDACREAGE,ZONING,PROPCLAS",
+      "feature_count": 1367
+    },
+    "city_boundary": {
+      "authority": "Gwinnett County GIS",
+      "service_url": "https://dwrarcgis.gwinnettcounty.com/server/rest/services/Gwinnett_Services/BackgroundData/MapServer/11",
+      "where": "CITY_NAME='BUFORD'",
+      "requested_fields": "CITY_NAME",
+      "feature_count": 1
+    },
+    "flood_zones": {
+      "authority": "Gwinnett County GIS / FEMA flood mapping",
+      "service_url": "https://dwrarcgis.gwinnettcounty.com/server/rest/services/Gwinnett_Services/BackgroundData/MapServer/6",
+      "where": "1=1",
+      "requested_fields": "FLD_ZONE,FLOODWAY,SFHA_TF",
+      "feature_count": 21
+    },
+    "streams": {
+      "authority": "Gwinnett County GIS",
+      "service_url": "https://dwrarcgis.gwinnettcounty.com/server/rest/services/Gwinnett_Services/BackgroundData/MapServer/13",
+      "where": "1=1",
+      "requested_fields": "NAME,ORDER_,BASIN,STRAHLER",
+      "feature_count": 151
+    }
+  }
+}

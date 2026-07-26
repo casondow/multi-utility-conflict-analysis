@@ -1,0 +1,6 @@
+metric,value
+public road centerlines evaluated,350
+modeled water mains in connected graph,339
+modeled gas mains,105
+modeled electric distribution segments,105
+modeled service connections,1637

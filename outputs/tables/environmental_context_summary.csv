@@ -1,0 +1,2 @@
+project_id,work_area_inside_mapped_flood_zone,work_area_inside_special_flood_hazard_area,containing_flood_zone_labels,intersecting_flood_zone_labels,nearest_stream_distance_m,environmental_review_flag
+CIP-2027-014,True,False,X,X,250.9,False

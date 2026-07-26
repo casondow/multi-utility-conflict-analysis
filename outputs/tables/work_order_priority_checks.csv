@@ -1,7 +1,5 @@
-check,passed
-all 24 work orders were scored,True
-all component scores are bounded 0 to 100,True
-all priority scores are bounded 0 to 100,True
-priority ranks are unique,True
-scenario repair ranks first,True
-scenario repair is robust across weight tests,True
+check,passed,detail
+all modeled water edges received a work-order score,True,339 work orders
+all component and priority scores are bounded,True,all scores within 0–100
+priority ranks are unique,True,339 unique ranks
+scenario rehabilitation ranks in the top ten,True,WE-0116 ranks 1

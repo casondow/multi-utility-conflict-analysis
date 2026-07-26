@@ -8,30 +8,53 @@
         "type": "LineString",
         "coordinates": [
           [
-            -83.9871,
-            33.9512
+            -84.000865,
+            34.124086
           ],
           [
-            -83.9871,
-            33.960800000000006
+            -84.000849,
+            34.124124
+          ],
+          [
+            -84.000824,
+            34.124196
+          ],
+          [
+            -84.000723,
+            34.124512
+          ],
+          [
+            -84.000441,
+            34.125364
+          ],
+          [
+            -84.000425,
+            34.125411
           ]
         ]
       },
       "properties": {
-        "asset_id": "GM-0002",
+        "asset_id": "GM-0034",
         "utility": "gas",
-        "street_name": "Central Avenue",
+        "street_name": "E MAIN ST",
+        "road_class": "Minor Arterial",
+        "owner": "City of Buford (modeled)",
         "status": "active",
-        "install_year": 2009,
-        "condition": "poor",
+        "install_year": 2018,
+        "condition_score": 74,
+        "condition": "fair",
+        "length_m": 152.8,
+        "data_class": "planning_grade_modeled_asset",
+        "location_confidence": "conceptual—not for field locating",
         "diameter_in": 4,
-        "material": "steel",
+        "material": "polyethylene",
         "pressure_class": "distribution",
-        "distance_m": 0.0,
+        "modeled_depth_ft": 3.0,
+        "distance_m": 1.0,
         "direct_intersection": true,
-        "screening_result": "direct_conflict",
+        "screening_result": "direct conflict",
         "planning_priority": "critical",
-        "planning_action": "utility locate and owner coordination required before excavation"
+        "planning_action": "811 locate request, owner coordination, and field verification"
       }
     },
     {
@@ -40,61 +63,52 @@
         "type": "LineString",
         "coordinates": [
           [
-            -83.99340000000001,
-            33.9559
+            -84.000865,
+            34.124156
           ],
           [
-            -83.98059999999998,
-            33.9559
+            -84.000849,
+            34.124194
+          ],
+          [
+            -84.000824,
+            34.124266
+          ],
+          [
+            -84.000723,
+            34.124582
+          ],
+          [
+            -84.000441,
+            34.125434
+          ],
+          [
+            -84.000425,
+            34.125481
           ]
         ]
       },
       "properties": {
-        "asset_id": "GM-0005",
-        "utility": "gas",
-        "street_name": "200 Block Street",
-        "status": "active",
-        "install_year": 2019,
-        "condition": "fair",
-        "diameter_in": 6,
-        "material": "steel",
-        "pressure_class": "distribution",
-        "distance_m": 0.0,
-        "direct_intersection": true,
-        "screening_result": "direct_conflict",
-        "planning_priority": "critical",
-        "planning_action": "utility locate and owner coordination required before excavation"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -83.98678,
-            33.9512
-          ],
-          [
-            -83.98678,
-            33.960800000000006
-          ]
-        ]
-      },
-      "properties": {
-        "asset_id": "EL-0002",
+        "asset_id": "EL-0034",
         "utility": "electric",
-        "street_name": "Central Avenue",
+        "street_name": "E MAIN ST",
+        "road_class": "Minor Arterial",
+        "owner": "City of Buford (modeled)",
         "status": "active",
-        "install_year": 1989,
-        "condition": "good",
-        "placement": "underground",
+        "install_year": 1993,
+        "condition_score": 55,
+        "condition": "fair",
+        "length_m": 152.8,
+        "data_class": "planning_grade_modeled_asset",
+        "location_confidence": "conceptual—not for field locating",
+        "placement": "overhead",
         "voltage_class": "primary_distribution",
-        "distance_m": 0.0,
+        "modeled_voltage_kv": 12.47,
+        "distance_m": 1.0,
         "direct_intersection": true,
-        "screening_result": "direct_conflict",
+        "screening_result": "direct conflict",
         "planning_priority": "critical",
-        "planning_action": "utility locate and owner coordination required before excavation"
+        "planning_action": "811 locate request, owner coordination, and field verification"
       }
     },
     {
@@ -103,29 +117,124 @@
         "type": "LineString",
         "coordinates": [
           [
-            -83.99340000000001,
-            33.95622
+            -84.001989,
+            34.122663
           ],
           [
-            -83.98059999999998,
-            33.95622
+            -84.0019,
+            34.12272
+          ],
+          [
+            -84.001843,
+            34.122754
+          ],
+          [
+            -84.001813,
+            34.122775
+          ],
+          [
+            -84.001774,
+            34.122807
+          ],
+          [
+            -84.001749,
+            34.122833
+          ],
+          [
+            -84.001733,
+            34.12285
+          ],
+          [
+            -84.00172,
+            34.122868
+          ],
+          [
+            -84.001684,
+            34.122921
+          ],
+          [
+            -84.001673,
+            34.122939
+          ],
+          [
+            -84.001622,
+            34.123033
+          ],
+          [
+            -84.001573,
+            34.123124
+          ],
+          [
+            -84.001465,
+            34.123332
+          ],
+          [
+            -84.001417,
+            34.123416
+          ],
+          [
+            -84.001371,
+            34.12349
+          ],
+          [
+            -84.001344,
+            34.123531
+          ],
+          [
+            -84.001318,
+            34.123566
+          ],
+          [
+            -84.001255,
+            34.123648
+          ],
+          [
+            -84.001033,
+            34.123909
+          ],
+          [
+            -84.000954,
+            34.124012
+          ],
+          [
+            -84.000922,
+            34.124056
+          ],
+          [
+            -84.000903,
+            34.124083
+          ],
+          [
+            -84.000892,
+            34.124102
+          ],
+          [
+            -84.000865,
+            34.124156
           ]
         ]
       },
       "properties": {
-        "asset_id": "EL-0005",
+        "asset_id": "EL-0040",
         "utility": "electric",
-        "street_name": "200 Block Street",
+        "street_name": "E MAIN ST",
+        "road_class": "Minor Arterial",
+        "owner": "City of Buford (modeled)",
         "status": "active",
-        "install_year": 2001,
+        "install_year": 1968,
+        "condition_score": 54,
         "condition": "fair",
-        "placement": "underground",
+        "length_m": 197.9,
+        "data_class": "planning_grade_modeled_asset",
+        "location_confidence": "conceptual—not for field locating",
+        "placement": "overhead",
         "voltage_class": "primary_distribution",
-        "distance_m": 0.0,
-        "direct_intersection": true,
-        "screening_result": "direct_conflict",
-        "planning_priority": "critical",
-        "planning_action": "utility locate and owner coordination required before excavation"
+        "modeled_voltage_kv": 12.47,
+        "distance_m": 72.3,
+        "direct_intersection": false,
+        "screening_result": "nearby coordination",
+        "planning_priority": "review",
+        "planning_action": "review during 30 percent design"
       }
     }
   ]

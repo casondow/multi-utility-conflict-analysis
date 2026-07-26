@@ -1,0 +1,41 @@
+{
+  "type": "FeatureCollection",
+  "name": "study_area",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -84.0072,
+              34.1046
+            ],
+            [
+              -83.9823,
+              34.1046
+            ],
+            [
+              -83.9823,
+              34.1252
+            ],
+            [
+              -84.0072,
+              34.1252
+            ],
+            [
+              -84.0072,
+              34.1046
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "study_area": "Downtown Buford utility-planning study area",
+        "area_sq_miles": 2.02,
+        "data_class": "analyst_defined_boundary"
+      }
+    }
+  ]
+}

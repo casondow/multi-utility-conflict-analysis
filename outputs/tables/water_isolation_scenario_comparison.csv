@@ -1,3 +1,3 @@
-scenario,valve_count,affected_edges,affected_customers
-fewest valve operations,1,23,434
-least service disruption,2,2,31
+scenario,valves_to_close,modeled_edges_out_of_service,estimated_connections_affected,critical_services_affected
+targeted two-valve isolation,2,1,10,0
+downtown pressure-zone shutdown proxy,1,339,1637,96
